@@ -1,0 +1,2001 @@
+Bill Id,Admission Id,Insurance Provider,Billing Amount,Medication,Test Results
+50000,201,Blue Cross,18856.28131,Paracetamol,Normal
+50001,202,Medicare,33643.32729,Ibuprofen,Inconclusive
+50002,203,Aetna,27955.09608,Aspirin,Normal
+50003,204,Medicare,37909.78241,Ibuprofen,Abnormal
+50004,205,Aetna,14238.31781,Penicillin,Abnormal
+50005,206,UnitedHealthcare,48145.11095,Ibuprofen,Normal
+50006,207,Medicare,19580.87234,Paracetamol,Inconclusive
+50007,208,Cigna,45820.46272,Paracetamol,Inconclusive
+50008,209,Cigna,50119.22279,Aspirin,Abnormal
+50009,210,UnitedHealthcare,19784.63106,Paracetamol,Inconclusive
+50010,211,Medicare,12576.79561,Paracetamol,Normal
+50011,212,Medicare,7999.58688,Lipitor,Inconclusive
+50012,213,Cigna,43282.28336,Penicillin,Abnormal
+50013,214,UnitedHealthcare,33207.70663,Lipitor,Normal
+50014,215,UnitedHealthcare,40701.59923,Paracetamol,Normal
+50015,216,Blue Cross,12263.35743,Aspirin,Inconclusive
+50016,217,UnitedHealthcare,24499.8479,Paracetamol,Normal
+50017,218,Cigna,17440.46544,Paracetamol,Abnormal
+50018,219,Blue Cross,18843.02302,Aspirin,Abnormal
+50019,220,Cigna,23762.20358,Penicillin,Normal
+50020,221,Blue Cross,42.51458855,Aspirin,Normal
+50021,222,Aetna,17695.91162,Lipitor,Normal
+50022,223,Aetna,5998.102908,Lipitor,Inconclusive
+50023,224,Aetna,25250.05243,Lipitor,Inconclusive
+50024,225,Medicare,33211.29542,Paracetamol,Inconclusive
+50025,226,Medicare,19746.83201,Aspirin,Abnormal
+50026,227,Blue Cross,26786.52956,Ibuprofen,Normal
+50027,228,UnitedHealthcare,18834.80134,Lipitor,Abnormal
+50028,229,Cigna,32643.29935,Penicillin,Normal
+50029,230,Aetna,5767.011054,Paracetamol,Abnormal
+50030,231,Cigna,47909.12881,Ibuprofen,Inconclusive
+50031,232,UnitedHealthcare,25835.32359,Penicillin,Abnormal
+50032,233,Medicare,17993.2262,Penicillin,Normal
+50033,234,Medicare,21185.95353,Ibuprofen,Normal
+50034,235,Blue Cross,8408.949354,Lipitor,Normal
+50035,236,Medicare,45453.41855,Lipitor,Abnormal
+50036,237,Aetna,4397.776995,Paracetamol,Inconclusive
+50037,238,Aetna,9380.325968,Ibuprofen,Normal
+50038,239,Cigna,48290.69341,Lipitor,Abnormal
+50039,240,Medicare,32973.94083,Penicillin,Abnormal
+50040,241,Cigna,49943.2785,Lipitor,Normal
+50041,242,Cigna,35633.95545,Aspirin,Normal
+50042,243,Cigna,25966.32861,Paracetamol,Normal
+50043,244,UnitedHealthcare,21784.44507,Paracetamol,Normal
+50044,245,Medicare,42684.55888,Penicillin,Abnormal
+50045,246,Medicare,45585.88656,Penicillin,Normal
+50046,247,Cigna,29615.44186,Paracetamol,Normal
+50047,248,Cigna,36992.27369,Aspirin,Normal
+50048,249,UnitedHealthcare,28051.49948,Ibuprofen,Abnormal
+50049,250,Cigna,16320.23245,Ibuprofen,Abnormal
+50050,251,Medicare,30590.54181,Paracetamol,Inconclusive
+50051,252,Aetna,14681.01636,Ibuprofen,Abnormal
+50052,253,Aetna,21879.53191,Penicillin,Inconclusive
+50053,254,UnitedHealthcare,6767.634397,Lipitor,Abnormal
+50054,255,Cigna,19973.46293,Ibuprofen,Inconclusive
+50055,256,UnitedHealthcare,14362.31449,Paracetamol,Inconclusive
+50056,257,Cigna,10300.65731,Paracetamol,Normal
+50057,258,Aetna,37951.66491,Ibuprofen,Inconclusive
+50058,259,Aetna,6733.990947,Ibuprofen,Normal
+50059,260,Aetna,17839.74565,Paracetamol,Abnormal
+50060,261,Aetna,24637.09006,Paracetamol,Inconclusive
+50061,262,UnitedHealthcare,39723.16605,Ibuprofen,Inconclusive
+50062,263,UnitedHealthcare,48407.38629,Aspirin,Normal
+50063,264,Cigna,5517.393642,Aspirin,Inconclusive
+50064,265,Medicare,19183.16889,Aspirin,Abnormal
+50065,266,Medicare,8320.660803,Lipitor,Abnormal
+50066,267,Medicare,10107.18765,Penicillin,Abnormal
+50067,268,Cigna,49402.29837,Lipitor,Inconclusive
+50068,269,UnitedHealthcare,35776.81511,Penicillin,Normal
+50069,270,Medicare,20227.86373,Penicillin,Normal
+50070,271,Blue Cross,19328.11858,Ibuprofen,Normal
+50071,272,Aetna,46956.54573,Aspirin,Inconclusive
+50072,273,Cigna,10709.69039,Paracetamol,Abnormal
+50073,274,Aetna,45353.99078,Penicillin,Abnormal
+50074,275,Aetna,8451.001758,Paracetamol,Abnormal
+50075,276,UnitedHealthcare,29850.87973,Paracetamol,Inconclusive
+50076,277,Blue Cross,42696.52116,Penicillin,Normal
+50077,278,Cigna,2305.13914,Penicillin,Inconclusive
+50078,279,UnitedHealthcare,44437.47067,Penicillin,Inconclusive
+50079,280,UnitedHealthcare,29504.38744,Ibuprofen,Inconclusive
+50080,281,Blue Cross,34617.78834,Ibuprofen,Abnormal
+50081,282,Aetna,46814.0112,Penicillin,Abnormal
+50082,283,Blue Cross,20257.54428,Penicillin,Abnormal
+50083,284,Cigna,22841.36388,Aspirin,Inconclusive
+50084,285,Medicare,10283.71686,Ibuprofen,Abnormal
+50085,286,UnitedHealthcare,1586.476601,Ibuprofen,Normal
+50086,287,Aetna,34774.35113,Penicillin,Inconclusive
+50087,288,UnitedHealthcare,24870.10366,Ibuprofen,Inconclusive
+50088,289,Cigna,39476.94751,Aspirin,Abnormal
+50089,290,Blue Cross,26062.43432,Paracetamol,Inconclusive
+50090,291,Medicare,25302.11263,Penicillin,Abnormal
+50091,292,UnitedHealthcare,10661.51065,Lipitor,Abnormal
+50092,293,Blue Cross,30358.19458,Ibuprofen,Inconclusive
+50093,294,Cigna,23684.52547,Ibuprofen,Inconclusive
+50094,295,Aetna,3908.946568,Lipitor,Inconclusive
+50095,296,Medicare,25503.67381,Lipitor,Abnormal
+50096,297,Aetna,6312.607691,Aspirin,Abnormal
+50097,298,UnitedHealthcare,21772.3414,Ibuprofen,Normal
+50098,299,Blue Cross,30437.00179,Aspirin,Normal
+50099,300,UnitedHealthcare,28837.67705,Aspirin,Abnormal
+50100,301,Cigna,25425.72786,Aspirin,Normal
+50101,302,Aetna,7187.272346,Aspirin,Normal
+50102,303,UnitedHealthcare,3125.736477,Ibuprofen,Normal
+50103,304,Medicare,31516.10073,Penicillin,Inconclusive
+50104,305,UnitedHealthcare,40014.76235,Aspirin,Abnormal
+50105,306,Medicare,40782.92781,Ibuprofen,Abnormal
+50106,307,Cigna,3879.084602,Aspirin,Inconclusive
+50107,308,Medicare,24948.47782,Penicillin,Abnormal
+50108,309,Cigna,37734.74218,Penicillin,Abnormal
+50109,310,UnitedHealthcare,27360.46189,Ibuprofen,Abnormal
+50110,311,Aetna,37405.69653,Paracetamol,Normal
+50111,312,Medicare,31485.97316,Ibuprofen,Normal
+50112,313,Medicare,23737.39932,Lipitor,Normal
+50113,314,Aetna,3326.382675,Lipitor,Inconclusive
+50114,315,Medicare,23067.67217,Ibuprofen,Normal
+50115,316,Aetna,8521.214253,Penicillin,Abnormal
+50116,317,Cigna,47985.16734,Penicillin,Inconclusive
+50117,318,UnitedHealthcare,25230.24688,Ibuprofen,Inconclusive
+50118,319,Blue Cross,10352.20849,Aspirin,Abnormal
+50119,320,Medicare,6175.867249,Aspirin,Abnormal
+50120,321,Blue Cross,23499.93625,Penicillin,Normal
+50121,322,Medicare,33681.57264,Ibuprofen,Abnormal
+50122,323,Aetna,39957.94062,Ibuprofen,Normal
+50123,324,UnitedHealthcare,49833.70772,Lipitor,Inconclusive
+50124,325,Aetna,48175.46612,Paracetamol,Inconclusive
+50125,326,UnitedHealthcare,40133.96739,Ibuprofen,Normal
+50126,327,Aetna,9585.952128,Lipitor,Inconclusive
+50127,328,Medicare,40693.35422,Aspirin,Abnormal
+50128,329,UnitedHealthcare,16399.26576,Penicillin,Abnormal
+50129,330,Blue Cross,44939.56552,Ibuprofen,Inconclusive
+50130,331,Blue Cross,10663.91001,Aspirin,Normal
+50131,332,Cigna,22564.78798,Paracetamol,Normal
+50132,333,Aetna,-502.5078127,Penicillin,Normal
+50133,334,Cigna,34758.25675,Aspirin,Normal
+50134,335,UnitedHealthcare,46377.86515,Lipitor,Normal
+50135,336,Blue Cross,7555.772965,Paracetamol,Abnormal
+50136,337,UnitedHealthcare,14299.99345,Lipitor,Abnormal
+50137,338,Cigna,46429.5082,Paracetamol,Inconclusive
+50138,339,Medicare,17978.95074,Ibuprofen,Abnormal
+50139,340,Medicare,32629.06775,Paracetamol,Normal
+50140,341,Medicare,22356.22649,Aspirin,Inconclusive
+50141,342,Medicare,48995.98059,Lipitor,Normal
+50142,343,UnitedHealthcare,4532.483554,Lipitor,Inconclusive
+50143,344,Medicare,35521.58215,Paracetamol,Normal
+50144,345,Aetna,1589.503523,Aspirin,Inconclusive
+50145,346,Medicare,22950.65114,Ibuprofen,Abnormal
+50146,347,Aetna,2678.953936,Paracetamol,Abnormal
+50147,348,UnitedHealthcare,39615.60066,Penicillin,Inconclusive
+50148,349,Medicare,13355.78209,Ibuprofen,Inconclusive
+50149,350,Aetna,32561.53041,Ibuprofen,Inconclusive
+50150,351,Medicare,29221.34021,Paracetamol,Inconclusive
+50151,352,Medicare,12880.65241,Penicillin,Normal
+50152,353,Aetna,15475.40324,Ibuprofen,Abnormal
+50153,354,Medicare,27309.43676,Aspirin,Abnormal
+50154,355,Medicare,1897.891727,Ibuprofen,Abnormal
+50155,356,Aetna,31308.20601,Penicillin,Normal
+50156,357,Medicare,42792.24128,Ibuprofen,Abnormal
+50157,358,Cigna,14377.33432,Penicillin,Abnormal
+50158,359,UnitedHealthcare,1150.874986,Penicillin,Abnormal
+50159,360,Medicare,41939.11994,Ibuprofen,Normal
+50160,361,UnitedHealthcare,41982.3744,Aspirin,Abnormal
+50161,362,Cigna,33861.01863,Aspirin,Normal
+50162,363,Aetna,49321.15763,Penicillin,Abnormal
+50163,364,Cigna,47433.27865,Penicillin,Inconclusive
+50164,365,Medicare,19065.06089,Paracetamol,Abnormal
+50165,366,Cigna,50142.02695,Ibuprofen,Abnormal
+50166,367,Aetna,12081.67903,Lipitor,Abnormal
+50167,368,Aetna,18030.79078,Lipitor,Inconclusive
+50168,369,Medicare,5142.163763,Paracetamol,Abnormal
+50169,370,UnitedHealthcare,19851.24293,Penicillin,Normal
+50170,371,Cigna,20545.87176,Penicillin,Abnormal
+50171,372,Cigna,36869.72574,Penicillin,Normal
+50172,373,Cigna,40598.42257,Paracetamol,Normal
+50173,374,Aetna,18198.05852,Ibuprofen,Normal
+50174,375,Blue Cross,4920.041189,Paracetamol,Normal
+50175,376,UnitedHealthcare,3864.139499,Aspirin,Inconclusive
+50176,377,Blue Cross,21562.86105,Paracetamol,Normal
+50177,378,Medicare,11815.20274,Ibuprofen,Abnormal
+50178,379,Cigna,25796.86967,Lipitor,Abnormal
+50179,380,UnitedHealthcare,4266.784307,Lipitor,Normal
+50180,381,Cigna,4751.162741,Penicillin,Inconclusive
+50181,382,Aetna,17968.49599,Lipitor,Inconclusive
+50182,383,Cigna,11311.32735,Lipitor,Normal
+50183,384,Blue Cross,47242.2243,Ibuprofen,Inconclusive
+50184,385,Cigna,17670.50522,Paracetamol,Inconclusive
+50185,386,Medicare,5714.748018,Lipitor,Abnormal
+50186,387,Cigna,5985.978487,Penicillin,Normal
+50187,388,Blue Cross,27385.73623,Penicillin,Inconclusive
+50188,389,UnitedHealthcare,3730.002191,Ibuprofen,Abnormal
+50189,390,Blue Cross,22480.96593,Ibuprofen,Inconclusive
+50190,391,Aetna,35022.31671,Aspirin,Inconclusive
+50191,392,Blue Cross,45072.41826,Lipitor,Inconclusive
+50192,393,UnitedHealthcare,45902.70764,Aspirin,Normal
+50193,394,Medicare,28899.18576,Paracetamol,Abnormal
+50194,395,Blue Cross,39003.18144,Lipitor,Normal
+50195,396,Blue Cross,10348.81852,Ibuprofen,Inconclusive
+50196,397,UnitedHealthcare,14371.5397,Paracetamol,Inconclusive
+50197,398,UnitedHealthcare,13769.40313,Ibuprofen,Abnormal
+50198,399,Aetna,35868.53864,Lipitor,Abnormal
+50199,400,Blue Cross,35205.2846,Lipitor,Abnormal
+50200,401,Blue Cross,21576.50235,Ibuprofen,Abnormal
+50201,402,Aetna,18771.01069,Lipitor,Abnormal
+50202,403,Blue Cross,21668.56451,Lipitor,Abnormal
+50203,404,Cigna,36339.81908,Lipitor,Inconclusive
+50204,405,Cigna,40825.18442,Aspirin,Abnormal
+50205,406,Blue Cross,40469.56626,Penicillin,Normal
+50206,407,Medicare,25749.52084,Ibuprofen,Inconclusive
+50207,408,Aetna,15841.20168,Ibuprofen,Abnormal
+50208,409,Medicare,36086.57208,Paracetamol,Normal
+50209,410,Blue Cross,32085.22765,Penicillin,Inconclusive
+50210,411,Cigna,12356.56065,Aspirin,Inconclusive
+50211,412,Aetna,15367.41132,Ibuprofen,Inconclusive
+50212,413,Medicare,40190.20292,Penicillin,Abnormal
+50213,414,Aetna,3872.096985,Penicillin,Inconclusive
+50214,415,Cigna,3311.589106,Lipitor,Normal
+50215,416,UnitedHealthcare,18524.86664,Lipitor,Abnormal
+50216,417,UnitedHealthcare,30107.48704,Ibuprofen,Inconclusive
+50217,418,UnitedHealthcare,15826.10128,Paracetamol,Normal
+50218,419,Blue Cross,26437.77463,Ibuprofen,Abnormal
+50219,420,Aetna,49663.45287,Paracetamol,Normal
+50220,421,Aetna,27278.23689,Ibuprofen,Abnormal
+50221,422,Cigna,33170.43674,Paracetamol,Abnormal
+50222,423,Medicare,1791.389001,Paracetamol,Normal
+50223,424,Blue Cross,31188.04149,Ibuprofen,Normal
+50224,425,Medicare,13854.64576,Penicillin,Inconclusive
+50225,426,Blue Cross,11870.90838,Ibuprofen,Abnormal
+50226,427,UnitedHealthcare,25574.12762,Aspirin,Inconclusive
+50227,428,Aetna,6132.404095,Paracetamol,Normal
+50228,429,Medicare,33343.90249,Lipitor,Inconclusive
+50229,430,Medicare,43484.24975,Penicillin,Abnormal
+50230,431,UnitedHealthcare,7858.92686,Penicillin,Normal
+50231,432,Cigna,33161.9384,Paracetamol,Inconclusive
+50232,433,Cigna,2879.460532,Ibuprofen,Normal
+50233,434,Aetna,46492.86177,Aspirin,Inconclusive
+50234,435,Aetna,5259.27305,Paracetamol,Abnormal
+50235,436,UnitedHealthcare,2784.58249,Aspirin,Inconclusive
+50236,437,Aetna,13418.21637,Penicillin,Abnormal
+50237,438,Blue Cross,36990.45578,Aspirin,Normal
+50238,439,Aetna,43567.14416,Paracetamol,Normal
+50239,440,UnitedHealthcare,35570.07656,Ibuprofen,Inconclusive
+50240,441,Blue Cross,6848.130427,Aspirin,Normal
+50241,442,Aetna,4677.595847,Lipitor,Inconclusive
+50242,443,Aetna,35157.17027,Penicillin,Normal
+50243,444,UnitedHealthcare,34719.17385,Lipitor,Normal
+50244,445,Aetna,23775.44901,Aspirin,Normal
+50245,446,UnitedHealthcare,17732.46937,Ibuprofen,Normal
+50246,447,Cigna,3845.397496,Penicillin,Normal
+50247,448,Blue Cross,22401.55035,Lipitor,Inconclusive
+50248,449,UnitedHealthcare,23340.30472,Aspirin,Normal
+50249,450,Blue Cross,3042.409184,Aspirin,Abnormal
+50250,451,Blue Cross,41817.67918,Paracetamol,Inconclusive
+50251,452,Cigna,49700.32421,Paracetamol,Abnormal
+50252,453,Blue Cross,45157.47112,Lipitor,Normal
+50253,454,Cigna,18832.10034,Ibuprofen,Abnormal
+50254,455,Aetna,31732.13008,Lipitor,Normal
+50255,456,Blue Cross,42214.9797,Paracetamol,Abnormal
+50256,457,Medicare,12400.2051,Aspirin,Normal
+50257,458,Blue Cross,1133.586476,Penicillin,Abnormal
+50258,459,Blue Cross,24340.32286,Aspirin,Inconclusive
+50259,460,Blue Cross,39390.93555,Aspirin,Abnormal
+50260,461,Medicare,17012.5074,Penicillin,Normal
+50261,462,Cigna,14493.6139,Penicillin,Inconclusive
+50262,463,Aetna,32679.26859,Paracetamol,Normal
+50263,464,UnitedHealthcare,6232.001787,Ibuprofen,Inconclusive
+50264,465,Cigna,22982.25212,Ibuprofen,Abnormal
+50265,466,Aetna,28213.81547,Aspirin,Abnormal
+50266,467,Cigna,10645.56585,Ibuprofen,Normal
+50267,468,Blue Cross,35041.03097,Lipitor,Normal
+50268,469,Cigna,45980.29229,Aspirin,Inconclusive
+50269,470,UnitedHealthcare,25163.82248,Ibuprofen,Normal
+50270,471,UnitedHealthcare,43670.37819,Aspirin,Normal
+50271,472,UnitedHealthcare,33706.59767,Aspirin,Inconclusive
+50272,473,Medicare,5549.785436,Ibuprofen,Inconclusive
+50273,474,Blue Cross,49078.46901,Penicillin,Abnormal
+50274,475,UnitedHealthcare,23687.99364,Ibuprofen,Normal
+50275,476,UnitedHealthcare,17720.31873,Paracetamol,Abnormal
+50276,477,UnitedHealthcare,27361.24968,Paracetamol,Normal
+50277,478,UnitedHealthcare,39265.64605,Ibuprofen,Normal
+50278,479,Aetna,32868.08277,Paracetamol,Inconclusive
+50279,480,Blue Cross,22032.38959,Ibuprofen,Normal
+50280,481,Blue Cross,43165.69409,Ibuprofen,Abnormal
+50281,482,Blue Cross,1870.60844,Penicillin,Inconclusive
+50282,483,Blue Cross,50254.20183,Aspirin,Inconclusive
+50283,484,Aetna,23159.66303,Penicillin,Inconclusive
+50284,485,Aetna,11469.39059,Paracetamol,Abnormal
+50285,486,Aetna,35435.17015,Ibuprofen,Abnormal
+50286,487,UnitedHealthcare,26139.78595,Paracetamol,Abnormal
+50287,488,UnitedHealthcare,21296.51873,Paracetamol,Abnormal
+50288,489,UnitedHealthcare,8421.915385,Paracetamol,Inconclusive
+50289,490,Cigna,23892.55267,Aspirin,Normal
+50290,491,Blue Cross,8171.462615,Ibuprofen,Inconclusive
+50291,492,UnitedHealthcare,23457.30929,Lipitor,Normal
+50292,493,Cigna,25787.43914,Paracetamol,Normal
+50293,494,Blue Cross,28525.52477,Aspirin,Abnormal
+50294,495,UnitedHealthcare,17182.86981,Lipitor,Abnormal
+50295,496,Cigna,20980.30306,Aspirin,Inconclusive
+50296,497,Medicare,4243.202644,Ibuprofen,Abnormal
+50297,498,Cigna,40137.78917,Ibuprofen,Normal
+50298,499,Medicare,30676.44176,Ibuprofen,Normal
+50299,500,Aetna,45594.88907,Paracetamol,Abnormal
+50300,501,Medicare,29076.62961,Ibuprofen,Abnormal
+50301,502,Cigna,5223.502081,Paracetamol,Abnormal
+50302,503,Blue Cross,41840.65803,Penicillin,Abnormal
+50303,504,Blue Cross,26504.86591,Aspirin,Normal
+50304,505,Cigna,7946.129113,Ibuprofen,Inconclusive
+50305,506,Cigna,18689.13845,Lipitor,Normal
+50306,507,Blue Cross,30051.97507,Ibuprofen,Abnormal
+50307,508,Medicare,22913.55425,Paracetamol,Normal
+50308,509,UnitedHealthcare,36238.57685,Ibuprofen,Inconclusive
+50309,510,Medicare,25217.45618,Aspirin,Normal
+50310,511,Aetna,41548.40831,Aspirin,Normal
+50311,512,Aetna,7562.39438,Ibuprofen,Abnormal
+50312,513,UnitedHealthcare,386.0540547,Aspirin,Normal
+50313,514,Cigna,31491.61471,Ibuprofen,Abnormal
+50314,515,UnitedHealthcare,34224.34834,Lipitor,Abnormal
+50315,516,Medicare,23673.72174,Ibuprofen,Abnormal
+50316,517,UnitedHealthcare,40301.99731,Ibuprofen,Inconclusive
+50317,518,Medicare,37116.16381,Lipitor,Abnormal
+50318,519,Aetna,38606.9638,Aspirin,Inconclusive
+50319,520,Cigna,17813.9305,Penicillin,Inconclusive
+50320,521,Aetna,20773.02332,Ibuprofen,Normal
+50321,522,Blue Cross,9609.522307,Lipitor,Normal
+50322,523,Blue Cross,3771.237166,Penicillin,Abnormal
+50323,524,Medicare,51587.93682,Ibuprofen,Abnormal
+50324,525,Medicare,28456.69856,Lipitor,Inconclusive
+50325,526,Cigna,33870.1209,Ibuprofen,Abnormal
+50326,527,Medicare,2303.998423,Paracetamol,Normal
+50327,528,Aetna,1878.007302,Paracetamol,Abnormal
+50328,529,Blue Cross,19160.99373,Penicillin,Normal
+50329,530,Blue Cross,5811.629851,Paracetamol,Normal
+50330,531,Medicare,22868.53034,Ibuprofen,Abnormal
+50331,532,Blue Cross,48281.91194,Ibuprofen,Abnormal
+50332,533,Medicare,30562.56763,Paracetamol,Abnormal
+50333,534,Medicare,24293.63303,Ibuprofen,Normal
+50334,535,Aetna,5878.778853,Ibuprofen,Abnormal
+50335,536,UnitedHealthcare,28410.43877,Ibuprofen,Abnormal
+50336,537,Medicare,27414.0188,Ibuprofen,Normal
+50337,538,Aetna,5826.244027,Penicillin,Abnormal
+50338,539,Cigna,2133.737202,Ibuprofen,Normal
+50339,540,Blue Cross,34262.60947,Penicillin,Inconclusive
+50340,541,Aetna,44897.04901,Paracetamol,Normal
+50341,542,Cigna,22230.12276,Penicillin,Normal
+50342,543,Cigna,32895.10189,Aspirin,Abnormal
+50343,544,Medicare,5349.056116,Paracetamol,Normal
+50344,545,Cigna,23235.85441,Aspirin,Inconclusive
+50345,546,Aetna,25683.27986,Paracetamol,Inconclusive
+50346,547,Cigna,45560.28184,Ibuprofen,Normal
+50347,548,UnitedHealthcare,16850.88631,Penicillin,Abnormal
+50348,549,Aetna,34365.99712,Ibuprofen,Inconclusive
+50349,550,UnitedHealthcare,11968.02382,Paracetamol,Inconclusive
+50350,551,Cigna,10076.89253,Penicillin,Inconclusive
+50351,552,Blue Cross,44582.81736,Penicillin,Abnormal
+50352,553,Medicare,30334.98907,Aspirin,Abnormal
+50353,554,Cigna,6196.635136,Penicillin,Normal
+50354,555,Cigna,45438.90695,Lipitor,Normal
+50355,556,Aetna,43707.17924,Lipitor,Normal
+50356,557,Blue Cross,20105.02993,Penicillin,Normal
+50357,558,UnitedHealthcare,11938.06769,Penicillin,Normal
+50358,559,Cigna,10836.21122,Lipitor,Abnormal
+50359,560,Cigna,40037.47999,Ibuprofen,Inconclusive
+50360,561,Medicare,42959.29981,Paracetamol,Abnormal
+50361,562,Medicare,40196.82528,Paracetamol,Abnormal
+50362,563,Aetna,39827.66342,Ibuprofen,Inconclusive
+50363,564,Aetna,3516.84785,Aspirin,Inconclusive
+50364,565,Cigna,25414.79593,Aspirin,Abnormal
+50365,566,Cigna,36230.38776,Paracetamol,Inconclusive
+50366,567,UnitedHealthcare,22427.17414,Lipitor,Inconclusive
+50367,568,Cigna,39250.44744,Aspirin,Normal
+50368,569,UnitedHealthcare,5226.001297,Penicillin,Normal
+50369,570,Cigna,7732.672265,Paracetamol,Abnormal
+50370,571,Medicare,11304.00258,Aspirin,Abnormal
+50371,572,UnitedHealthcare,38403.57658,Lipitor,Abnormal
+50372,573,UnitedHealthcare,14039.88614,Ibuprofen,Inconclusive
+50373,574,UnitedHealthcare,6958.697671,Paracetamol,Abnormal
+50374,575,Medicare,3254.03222,Lipitor,Normal
+50375,576,Aetna,11855.95202,Ibuprofen,Inconclusive
+50376,577,Blue Cross,22368.37594,Ibuprofen,Inconclusive
+50377,578,Medicare,48511.65473,Lipitor,Inconclusive
+50378,579,Aetna,10126.50257,Ibuprofen,Abnormal
+50379,580,UnitedHealthcare,8470.6413,Penicillin,Inconclusive
+50380,581,Medicare,25086.01392,Lipitor,Inconclusive
+50381,582,Cigna,36524.37725,Ibuprofen,Abnormal
+50382,583,UnitedHealthcare,5945.011816,Paracetamol,Inconclusive
+50383,584,Blue Cross,3601.681679,Lipitor,Inconclusive
+50384,585,Cigna,4920.190418,Aspirin,Abnormal
+50385,586,UnitedHealthcare,48887.23452,Ibuprofen,Inconclusive
+50386,587,Blue Cross,48826.38706,Paracetamol,Normal
+50387,588,UnitedHealthcare,5509.595801,Lipitor,Abnormal
+50388,589,Medicare,37636.44166,Ibuprofen,Normal
+50389,590,Cigna,20885.91951,Ibuprofen,Inconclusive
+50390,591,Aetna,35114.48997,Paracetamol,Normal
+50391,592,Blue Cross,6191.392656,Lipitor,Normal
+50392,593,Blue Cross,40697.96895,Ibuprofen,Normal
+50393,594,Aetna,43465.95278,Lipitor,Normal
+50394,595,Cigna,16866.06882,Ibuprofen,Normal
+50395,596,Aetna,41454.68526,Ibuprofen,Inconclusive
+50396,597,Cigna,47735.38424,Penicillin,Normal
+50397,598,UnitedHealthcare,2826.812981,Lipitor,Normal
+50398,599,Blue Cross,26524.1728,Penicillin,Inconclusive
+50399,600,UnitedHealthcare,36727.58101,Ibuprofen,Normal
+50400,601,Blue Cross,4509.403061,Paracetamol,Abnormal
+50401,602,Aetna,25709.58443,Aspirin,Abnormal
+50402,603,Medicare,20086.2171,Aspirin,Abnormal
+50403,604,UnitedHealthcare,36862.1718,Aspirin,Inconclusive
+50404,605,Blue Cross,40065.33889,Paracetamol,Normal
+50405,606,UnitedHealthcare,41997.35456,Lipitor,Abnormal
+50406,607,Blue Cross,22601.56745,Paracetamol,Abnormal
+50407,608,UnitedHealthcare,36204.73233,Penicillin,Normal
+50408,609,Cigna,41311.2939,Lipitor,Inconclusive
+50409,610,Aetna,36890.26905,Lipitor,Normal
+50410,611,Aetna,5716.104208,Aspirin,Abnormal
+50411,612,Blue Cross,10461.98069,Aspirin,Abnormal
+50412,613,Blue Cross,37879.97903,Aspirin,Abnormal
+50413,614,UnitedHealthcare,44355.20415,Aspirin,Inconclusive
+50414,615,Medicare,28355.45246,Penicillin,Normal
+50415,616,Blue Cross,22935.41171,Ibuprofen,Normal
+50416,617,Medicare,42605.63534,Lipitor,Normal
+50417,618,UnitedHealthcare,24023.95612,Ibuprofen,Inconclusive
+50418,619,UnitedHealthcare,20577.70893,Penicillin,Normal
+50419,620,Aetna,7264.885037,Aspirin,Normal
+50420,621,Cigna,29913.84933,Ibuprofen,Normal
+50421,622,Cigna,43353.40395,Lipitor,Normal
+50422,623,Blue Cross,18382.66405,Lipitor,Abnormal
+50423,624,Blue Cross,49419.86801,Ibuprofen,Inconclusive
+50424,625,Aetna,9958.023901,Penicillin,Inconclusive
+50425,626,Blue Cross,21438.27899,Aspirin,Abnormal
+50426,627,Aetna,1820.015821,Aspirin,Abnormal
+50427,628,Cigna,32760.46876,Aspirin,Normal
+50428,629,Medicare,35421.82583,Paracetamol,Abnormal
+50429,630,Medicare,44393.18053,Aspirin,Inconclusive
+50430,631,Blue Cross,16578.90584,Penicillin,Inconclusive
+50431,632,Medicare,33749.85877,Paracetamol,Abnormal
+50432,633,UnitedHealthcare,3903.756243,Penicillin,Abnormal
+50433,634,Medicare,22720.3337,Lipitor,Abnormal
+50434,635,Medicare,35411.47137,Paracetamol,Abnormal
+50435,636,Medicare,27342.22674,Aspirin,Normal
+50436,637,Blue Cross,27971.28036,Lipitor,Abnormal
+50437,638,Cigna,26894.07493,Aspirin,Normal
+50438,639,Medicare,36551.05475,Ibuprofen,Abnormal
+50439,640,Medicare,10693.38926,Ibuprofen,Abnormal
+50440,641,UnitedHealthcare,28835.44119,Lipitor,Inconclusive
+50441,642,Medicare,7083.614266,Lipitor,Inconclusive
+50442,643,Medicare,2068.429204,Penicillin,Inconclusive
+50443,644,Blue Cross,42956.12895,Aspirin,Normal
+50444,645,Aetna,17307.36622,Penicillin,Abnormal
+50445,646,Aetna,41492.12759,Aspirin,Normal
+50446,647,UnitedHealthcare,16097.76216,Paracetamol,Normal
+50447,648,Blue Cross,44495.73104,Paracetamol,Inconclusive
+50448,649,Blue Cross,2936.894499,Aspirin,Abnormal
+50449,650,UnitedHealthcare,43374.01146,Lipitor,Inconclusive
+50450,651,Aetna,6949.875645,Paracetamol,Inconclusive
+50451,652,Blue Cross,15449.06397,Lipitor,Abnormal
+50452,653,Blue Cross,37458.15928,Paracetamol,Abnormal
+50453,654,Medicare,5919.300084,Ibuprofen,Normal
+50454,655,Cigna,21534.71557,Penicillin,Normal
+50455,656,Cigna,43393.92292,Penicillin,Inconclusive
+50456,657,Medicare,50332.93241,Aspirin,Abnormal
+50457,658,Aetna,18062.59684,Paracetamol,Inconclusive
+50458,659,UnitedHealthcare,30064.18079,Paracetamol,Normal
+50459,660,Blue Cross,45440.79281,Ibuprofen,Inconclusive
+50460,661,Aetna,12073.06727,Paracetamol,Normal
+50461,662,UnitedHealthcare,48065.46239,Paracetamol,Abnormal
+50462,663,Aetna,16342.36373,Lipitor,Inconclusive
+50463,664,Cigna,21767.23167,Lipitor,Normal
+50464,665,Blue Cross,16055.9304,Aspirin,Inconclusive
+50465,666,UnitedHealthcare,30123.53857,Aspirin,Normal
+50466,667,UnitedHealthcare,38572.16948,Ibuprofen,Inconclusive
+50467,668,Blue Cross,37798.95059,Ibuprofen,Abnormal
+50468,669,Medicare,38716.35593,Ibuprofen,Normal
+50469,670,Aetna,13666.28337,Paracetamol,Inconclusive
+50470,671,Cigna,30753.68882,Lipitor,Abnormal
+50471,672,UnitedHealthcare,44278.23166,Aspirin,Inconclusive
+50472,673,Aetna,6267.540562,Ibuprofen,Normal
+50473,674,Aetna,26276.79266,Ibuprofen,Normal
+50474,675,Blue Cross,33171.03009,Aspirin,Inconclusive
+50475,676,UnitedHealthcare,44984.24156,Paracetamol,Normal
+50476,677,Cigna,27091.86037,Ibuprofen,Inconclusive
+50477,678,UnitedHealthcare,32387.92515,Ibuprofen,Normal
+50478,679,Cigna,32905.47679,Lipitor,Abnormal
+50479,680,Blue Cross,1332.338433,Aspirin,Abnormal
+50480,681,Aetna,17702.56939,Ibuprofen,Inconclusive
+50481,682,UnitedHealthcare,33443.55249,Penicillin,Normal
+50482,683,Cigna,23175.49703,Ibuprofen,Normal
+50483,684,Medicare,14224.31229,Paracetamol,Abnormal
+50484,685,Medicare,23483.49684,Paracetamol,Normal
+50485,686,UnitedHealthcare,31326.72672,Paracetamol,Abnormal
+50486,687,Aetna,48651.73666,Penicillin,Inconclusive
+50487,688,Aetna,18932.31467,Penicillin,Inconclusive
+50488,689,Blue Cross,22063.22903,Paracetamol,Inconclusive
+50489,690,Medicare,20714.70673,Lipitor,Inconclusive
+50490,691,UnitedHealthcare,34510.8849,Ibuprofen,Inconclusive
+50491,692,Blue Cross,42200.51465,Lipitor,Inconclusive
+50492,693,Cigna,24451.28948,Paracetamol,Abnormal
+50493,694,UnitedHealthcare,30289.70491,Paracetamol,Normal
+50494,695,Medicare,35317.49304,Lipitor,Normal
+50495,696,Cigna,8033.611655,Lipitor,Inconclusive
+50496,697,Medicare,7391.534745,Aspirin,Inconclusive
+50497,698,Aetna,35945.88447,Ibuprofen,Inconclusive
+50498,699,Medicare,10780.74201,Ibuprofen,Inconclusive
+50499,700,Aetna,28743.00384,Penicillin,Normal
+50500,701,Blue Cross,47270.24574,Aspirin,Abnormal
+50501,702,Aetna,37846.35221,Ibuprofen,Abnormal
+50502,703,Aetna,46502.76579,Paracetamol,Inconclusive
+50503,704,Aetna,27660.28505,Lipitor,Normal
+50504,705,UnitedHealthcare,36686.65593,Paracetamol,Normal
+50505,706,Aetna,19563.20303,Penicillin,Normal
+50506,707,Aetna,23523.59682,Aspirin,Inconclusive
+50507,708,Cigna,50563.79858,Penicillin,Inconclusive
+50508,709,UnitedHealthcare,15518.45778,Penicillin,Abnormal
+50509,710,Cigna,42150.70379,Paracetamol,Abnormal
+50510,711,Cigna,42192.98687,Paracetamol,Abnormal
+50511,712,Blue Cross,3925.933841,Lipitor,Normal
+50512,713,Aetna,12605.74744,Paracetamol,Inconclusive
+50513,714,Blue Cross,7421.176732,Penicillin,Inconclusive
+50514,715,Cigna,24561.73719,Aspirin,Abnormal
+50515,716,Cigna,32854.15326,Lipitor,Abnormal
+50516,717,Aetna,18828.76413,Ibuprofen,Abnormal
+50517,718,Aetna,34381.68871,Lipitor,Inconclusive
+50518,719,Aetna,31501.71986,Ibuprofen,Inconclusive
+50519,720,Medicare,12098.03322,Lipitor,Abnormal
+50520,721,UnitedHealthcare,39547.38119,Paracetamol,Inconclusive
+50521,722,Aetna,6486.235726,Aspirin,Abnormal
+50522,723,Medicare,46657.68608,Penicillin,Inconclusive
+50523,724,Aetna,31709.46503,Paracetamol,Abnormal
+50524,725,Blue Cross,9894.809407,Ibuprofen,Inconclusive
+50525,726,Blue Cross,29995.42856,Paracetamol,Abnormal
+50526,727,Medicare,7796.259614,Ibuprofen,Inconclusive
+50527,728,Blue Cross,48965.1758,Aspirin,Abnormal
+50528,729,Aetna,16128.25262,Penicillin,Inconclusive
+50529,730,Medicare,16920.16153,Lipitor,Abnormal
+50530,731,Aetna,49861.87424,Ibuprofen,Abnormal
+50531,732,Blue Cross,36287.38506,Lipitor,Inconclusive
+50532,733,Medicare,48035.36933,Ibuprofen,Abnormal
+50533,734,Aetna,22030.69335,Lipitor,Normal
+50534,735,UnitedHealthcare,45665.85089,Penicillin,Inconclusive
+50535,736,Aetna,4415.754867,Lipitor,Inconclusive
+50536,737,Blue Cross,41122.28914,Paracetamol,Normal
+50537,738,Cigna,28401.55693,Ibuprofen,Inconclusive
+50538,739,UnitedHealthcare,28228.69472,Paracetamol,Inconclusive
+50539,740,UnitedHealthcare,2106.393757,Penicillin,Inconclusive
+50540,741,Blue Cross,47398.58621,Ibuprofen,Normal
+50541,742,Aetna,47454.59468,Aspirin,Abnormal
+50542,743,Cigna,22257.60937,Ibuprofen,Abnormal
+50543,744,Blue Cross,30324.06598,Penicillin,Abnormal
+50544,745,Medicare,10053.92458,Aspirin,Abnormal
+50545,746,Medicare,9823.303433,Lipitor,Normal
+50546,747,Medicare,17862.69225,Paracetamol,Inconclusive
+50547,748,Blue Cross,17855.80107,Ibuprofen,Inconclusive
+50548,749,Cigna,40178.46329,Penicillin,Inconclusive
+50549,750,Cigna,24690.22218,Ibuprofen,Abnormal
+50550,751,UnitedHealthcare,21862.05636,Aspirin,Normal
+50551,752,Aetna,29790.84684,Ibuprofen,Normal
+50552,753,Cigna,6539.760332,Aspirin,Abnormal
+50553,754,Aetna,20453.3175,Paracetamol,Inconclusive
+50554,755,Cigna,6827.697955,Paracetamol,Normal
+50555,756,Cigna,7557.59915,Aspirin,Inconclusive
+50556,757,Aetna,15364.48479,Ibuprofen,Abnormal
+50557,758,Aetna,6664.216917,Lipitor,Abnormal
+50558,759,Cigna,7235.19069,Penicillin,Inconclusive
+50559,760,Aetna,20336.49292,Penicillin,Normal
+50560,761,UnitedHealthcare,38668.69459,Lipitor,Normal
+50561,762,Aetna,41222.00587,Lipitor,Abnormal
+50562,763,Medicare,38520.01119,Lipitor,Abnormal
+50563,764,Cigna,44411.12453,Aspirin,Normal
+50564,765,Aetna,26044.25094,Aspirin,Inconclusive
+50565,766,Aetna,7902.420483,Ibuprofen,Abnormal
+50566,767,Medicare,46245.58395,Paracetamol,Abnormal
+50567,768,Aetna,40448.96917,Paracetamol,Abnormal
+50568,769,Medicare,20914.94741,Paracetamol,Normal
+50569,770,Medicare,46682.44679,Paracetamol,Inconclusive
+50570,771,UnitedHealthcare,10965.69575,Penicillin,Normal
+50571,772,Aetna,27507.04298,Ibuprofen,Normal
+50572,773,UnitedHealthcare,12678.09623,Penicillin,Normal
+50573,774,Aetna,38395.52996,Ibuprofen,Inconclusive
+50574,775,Medicare,28510.80722,Lipitor,Inconclusive
+50575,776,Medicare,43400.66659,Aspirin,Abnormal
+50576,777,Aetna,46890.42601,Aspirin,Abnormal
+50577,778,Cigna,48491.64321,Penicillin,Normal
+50578,779,Blue Cross,13643.73085,Lipitor,Normal
+50579,780,Cigna,5415.28351,Aspirin,Inconclusive
+50580,781,Aetna,44008.05021,Lipitor,Abnormal
+50581,782,UnitedHealthcare,43866.65848,Aspirin,Normal
+50582,783,Blue Cross,45242.85699,Penicillin,Abnormal
+50583,784,Aetna,13550.12449,Paracetamol,Normal
+50584,785,Blue Cross,34963.63898,Aspirin,Inconclusive
+50585,786,UnitedHealthcare,48890.44782,Penicillin,Abnormal
+50586,787,Medicare,17159.58153,Ibuprofen,Normal
+50587,788,Cigna,7192.628178,Penicillin,Abnormal
+50588,789,Medicare,44982.85247,Lipitor,Normal
+50589,790,Medicare,16004.46908,Ibuprofen,Inconclusive
+50590,791,UnitedHealthcare,7320.042617,Ibuprofen,Normal
+50591,792,Blue Cross,28329.82407,Aspirin,Normal
+50592,793,UnitedHealthcare,24130.51675,Paracetamol,Inconclusive
+50593,794,Cigna,22361.1476,Paracetamol,Normal
+50594,795,Blue Cross,19650.00179,Lipitor,Inconclusive
+50595,796,Aetna,30986.93252,Paracetamol,Abnormal
+50596,797,UnitedHealthcare,45987.15678,Penicillin,Normal
+50597,798,Medicare,11086.73048,Lipitor,Inconclusive
+50598,799,Medicare,28483.87694,Lipitor,Abnormal
+50599,800,Cigna,37905.95518,Lipitor,Inconclusive
+50600,801,Medicare,27878.85084,Ibuprofen,Normal
+50601,802,Aetna,13900.05426,Ibuprofen,Inconclusive
+50602,803,Aetna,30575.7646,Paracetamol,Abnormal
+50603,804,Medicare,11941.6313,Lipitor,Normal
+50604,805,Medicare,7422.72526,Lipitor,Abnormal
+50605,806,Medicare,34005.547,Ibuprofen,Inconclusive
+50606,807,UnitedHealthcare,48574.83244,Penicillin,Inconclusive
+50607,808,Cigna,45010.79764,Lipitor,Abnormal
+50608,809,UnitedHealthcare,7409.336546,Aspirin,Normal
+50609,810,Cigna,34968.07645,Paracetamol,Abnormal
+50610,811,Aetna,5648.175526,Aspirin,Inconclusive
+50611,812,UnitedHealthcare,14227.32116,Paracetamol,Normal
+50612,813,Medicare,47551.57014,Ibuprofen,Inconclusive
+50613,814,Aetna,42301.91462,Aspirin,Abnormal
+50614,815,Aetna,2275.636632,Aspirin,Normal
+50615,816,Cigna,10003.67103,Paracetamol,Normal
+50616,817,Aetna,42653.76534,Lipitor,Normal
+50617,818,Cigna,10722.49507,Penicillin,Inconclusive
+50618,819,Blue Cross,47516.52055,Lipitor,Normal
+50619,820,Cigna,41379.38261,Lipitor,Inconclusive
+50620,821,UnitedHealthcare,27481.33148,Paracetamol,Abnormal
+50621,822,Cigna,32006.03157,Penicillin,Normal
+50622,823,UnitedHealthcare,14405.93924,Lipitor,Inconclusive
+50623,824,UnitedHealthcare,24691.24905,Penicillin,Normal
+50624,825,Blue Cross,47491.39239,Ibuprofen,Abnormal
+50625,826,Blue Cross,37861.50911,Lipitor,Normal
+50626,827,Aetna,22952.72982,Penicillin,Normal
+50627,828,UnitedHealthcare,2735.031575,Penicillin,Inconclusive
+50628,829,Medicare,37755.48078,Paracetamol,Normal
+50629,830,Medicare,2691.049064,Penicillin,Inconclusive
+50630,831,Aetna,7897.287485,Lipitor,Normal
+50631,832,Medicare,4446.342917,Lipitor,Inconclusive
+50632,833,Blue Cross,20852.14637,Penicillin,Normal
+50633,834,UnitedHealthcare,47701.47743,Lipitor,Inconclusive
+50634,835,Aetna,49934.13796,Aspirin,Abnormal
+50635,836,Medicare,17263.94898,Penicillin,Abnormal
+50636,837,Aetna,45274.39656,Penicillin,Inconclusive
+50637,838,Medicare,10057.91558,Paracetamol,Abnormal
+50638,839,Medicare,36369.09117,Aspirin,Normal
+50639,840,Blue Cross,3548.051648,Lipitor,Abnormal
+50640,841,UnitedHealthcare,10011.29075,Lipitor,Inconclusive
+50641,842,Blue Cross,14876.33422,Lipitor,Inconclusive
+50642,843,Medicare,30294.65138,Penicillin,Normal
+50643,844,Blue Cross,45888.70486,Paracetamol,Abnormal
+50644,845,UnitedHealthcare,31958.39662,Lipitor,Normal
+50645,846,Medicare,22645.7861,Paracetamol,Normal
+50646,847,Medicare,21297.40651,Paracetamol,Abnormal
+50647,848,Cigna,26432.16099,Aspirin,Inconclusive
+50648,849,Cigna,6336.708014,Ibuprofen,Normal
+50649,850,Medicare,31063.55679,Penicillin,Normal
+50650,851,UnitedHealthcare,10710.32572,Penicillin,Abnormal
+50651,852,Blue Cross,25066.52145,Ibuprofen,Abnormal
+50652,853,Cigna,13396.90017,Paracetamol,Normal
+50653,854,Blue Cross,29822.09786,Lipitor,Normal
+50654,855,Medicare,12025.3473,Aspirin,Abnormal
+50655,856,Aetna,33708.85754,Lipitor,Abnormal
+50656,857,Cigna,40825.08467,Ibuprofen,Normal
+50657,858,Aetna,27345.4552,Aspirin,Inconclusive
+50658,859,Aetna,38751.79652,Ibuprofen,Inconclusive
+50659,860,Aetna,6252.083557,Penicillin,Inconclusive
+50660,861,UnitedHealthcare,18714.337,Penicillin,Abnormal
+50661,862,Blue Cross,14291.69892,Ibuprofen,Inconclusive
+50662,863,Blue Cross,38210.96495,Lipitor,Inconclusive
+50663,864,Aetna,7074.792709,Paracetamol,Inconclusive
+50664,865,UnitedHealthcare,35419.51297,Penicillin,Abnormal
+50665,866,Medicare,3852.947112,Paracetamol,Abnormal
+50666,867,Cigna,48747.54519,Paracetamol,Normal
+50667,868,Aetna,40577.6012,Penicillin,Abnormal
+50668,869,UnitedHealthcare,16648.5474,Aspirin,Normal
+50669,870,UnitedHealthcare,38588.97256,Penicillin,Abnormal
+50670,871,Cigna,32990.19439,Ibuprofen,Normal
+50671,872,Medicare,20115.75587,Paracetamol,Abnormal
+50672,873,Medicare,5947.68965,Aspirin,Inconclusive
+50673,874,Cigna,28281.34838,Penicillin,Abnormal
+50674,875,Medicare,30873.61991,Ibuprofen,Inconclusive
+50675,876,Cigna,9542.739709,Paracetamol,Abnormal
+50676,877,Blue Cross,32429.61913,Ibuprofen,Inconclusive
+50677,878,Cigna,5588.993885,Penicillin,Normal
+50678,879,UnitedHealthcare,31497.55488,Lipitor,Inconclusive
+50679,880,Cigna,14283.01595,Ibuprofen,Inconclusive
+50680,881,Cigna,15422.04289,Ibuprofen,Inconclusive
+50681,882,Cigna,40309.27742,Penicillin,Inconclusive
+50682,883,Aetna,45916.32483,Penicillin,Abnormal
+50683,884,Blue Cross,41632.52485,Penicillin,Normal
+50684,885,Medicare,7437.418708,Paracetamol,Inconclusive
+50685,886,Medicare,38860.02088,Aspirin,Abnormal
+50686,887,Cigna,6662.242854,Ibuprofen,Inconclusive
+50687,888,Cigna,13074.21528,Aspirin,Inconclusive
+50688,889,Aetna,10443.2069,Aspirin,Inconclusive
+50689,890,Blue Cross,20227.0394,Aspirin,Abnormal
+50690,891,Medicare,38779.20787,Paracetamol,Abnormal
+50691,892,Aetna,4561.664207,Lipitor,Abnormal
+50692,893,Medicare,1656.548217,Lipitor,Abnormal
+50693,894,Aetna,28463.86099,Penicillin,Inconclusive
+50694,895,UnitedHealthcare,5268.690457,Ibuprofen,Inconclusive
+50695,896,Cigna,24011.70225,Paracetamol,Inconclusive
+50696,897,Medicare,18467.07945,Penicillin,Abnormal
+50697,898,Aetna,3782.741416,Paracetamol,Abnormal
+50698,899,Aetna,11921.65951,Ibuprofen,Inconclusive
+50699,900,Cigna,16725.97959,Lipitor,Abnormal
+50700,901,Cigna,39700.82412,Paracetamol,Inconclusive
+50701,902,Medicare,2568.011967,Lipitor,Abnormal
+50702,903,Medicare,15242.38718,Paracetamol,Abnormal
+50703,904,UnitedHealthcare,31054.04606,Lipitor,Normal
+50704,905,Blue Cross,49118.59126,Lipitor,Inconclusive
+50705,906,Medicare,3235.581156,Aspirin,Normal
+50706,907,Medicare,26052.02416,Aspirin,Abnormal
+50707,908,Blue Cross,11095.40185,Paracetamol,Inconclusive
+50708,909,Aetna,10725.82546,Ibuprofen,Abnormal
+50709,910,UnitedHealthcare,30038.27598,Ibuprofen,Abnormal
+50710,911,UnitedHealthcare,49446.45818,Lipitor,Abnormal
+50711,912,Cigna,5315.705616,Penicillin,Abnormal
+50712,913,Blue Cross,13928.28013,Penicillin,Inconclusive
+50713,914,Aetna,2744.40891,Ibuprofen,Abnormal
+50714,915,Cigna,27512.91317,Aspirin,Normal
+50715,916,Blue Cross,35854.08642,Lipitor,Abnormal
+50716,917,Cigna,2784.020531,Penicillin,Abnormal
+50717,918,UnitedHealthcare,2547.912531,Penicillin,Inconclusive
+50718,919,Aetna,29992.53616,Aspirin,Normal
+50719,920,Aetna,4018.016876,Ibuprofen,Abnormal
+50720,921,Aetna,20508.58896,Ibuprofen,Inconclusive
+50721,922,Blue Cross,25648.04376,Paracetamol,Normal
+50722,923,Blue Cross,19691.42069,Aspirin,Inconclusive
+50723,924,Cigna,10311.93617,Penicillin,Inconclusive
+50724,925,Medicare,17733.95499,Lipitor,Normal
+50725,926,Cigna,10521.47193,Lipitor,Inconclusive
+50726,927,Blue Cross,29910.9055,Penicillin,Abnormal
+50727,928,Cigna,26612.00845,Aspirin,Normal
+50728,929,Aetna,25858.43752,Penicillin,Normal
+50729,930,Aetna,22069.59657,Paracetamol,Normal
+50730,931,Cigna,43117.65848,Penicillin,Abnormal
+50731,932,Cigna,3718.54817,Aspirin,Normal
+50732,933,Blue Cross,18788.14423,Lipitor,Inconclusive
+50733,934,Cigna,39089.86606,Penicillin,Abnormal
+50734,935,Blue Cross,47594.47484,Paracetamol,Abnormal
+50735,936,Aetna,19261.51085,Paracetamol,Normal
+50736,937,Medicare,6578.029058,Ibuprofen,Inconclusive
+50737,938,Blue Cross,38435.44776,Penicillin,Abnormal
+50738,939,Aetna,29810.04692,Penicillin,Normal
+50739,940,Blue Cross,4808.820312,Ibuprofen,Normal
+50740,941,Cigna,38365.87278,Lipitor,Abnormal
+50741,942,Blue Cross,45540.09554,Lipitor,Inconclusive
+50742,943,Cigna,31444.08804,Penicillin,Abnormal
+50743,944,Medicare,37194.26398,Ibuprofen,Abnormal
+50744,945,Blue Cross,12422.75542,Lipitor,Normal
+50745,946,Aetna,8024.410053,Aspirin,Inconclusive
+50746,947,Blue Cross,13034.0755,Penicillin,Normal
+50747,948,Cigna,37903.29004,Lipitor,Normal
+50748,949,Blue Cross,45913.16591,Paracetamol,Abnormal
+50749,950,UnitedHealthcare,30468.26338,Lipitor,Normal
+50750,951,Blue Cross,50202.20785,Aspirin,Abnormal
+50751,952,Cigna,2104.377396,Penicillin,Normal
+50752,953,Aetna,43206.22411,Aspirin,Inconclusive
+50753,954,Blue Cross,10622.28254,Lipitor,Abnormal
+50754,955,Medicare,10659.60881,Ibuprofen,Abnormal
+50755,956,Cigna,10919.11095,Penicillin,Normal
+50756,957,Medicare,8407.488792,Ibuprofen,Abnormal
+50757,958,Aetna,32926.23354,Lipitor,Inconclusive
+50758,959,Aetna,48004.97468,Paracetamol,Normal
+50759,960,Cigna,28452.78349,Aspirin,Inconclusive
+50760,961,Medicare,20651.61484,Aspirin,Abnormal
+50761,962,Cigna,31822.73085,Lipitor,Abnormal
+50762,963,UnitedHealthcare,21856.73825,Paracetamol,Inconclusive
+50763,964,Medicare,45326.91486,Ibuprofen,Abnormal
+50764,965,UnitedHealthcare,25152.29389,Lipitor,Abnormal
+50765,966,Cigna,37544.80371,Lipitor,Inconclusive
+50766,967,UnitedHealthcare,35487.51241,Penicillin,Abnormal
+50767,968,Blue Cross,2076.325536,Aspirin,Inconclusive
+50768,969,Medicare,35312.30148,Penicillin,Normal
+50769,970,Cigna,13869.78852,Aspirin,Abnormal
+50770,971,Aetna,36107.40314,Ibuprofen,Normal
+50771,972,Blue Cross,41208.16759,Paracetamol,Normal
+50772,973,Aetna,14292.06579,Ibuprofen,Abnormal
+50773,974,Aetna,17722.96108,Ibuprofen,Abnormal
+50774,975,Aetna,21125.32198,Lipitor,Normal
+50775,976,UnitedHealthcare,5164.553856,Paracetamol,Abnormal
+50776,977,UnitedHealthcare,2162.607297,Ibuprofen,Abnormal
+50777,978,Blue Cross,2675.230609,Penicillin,Normal
+50778,979,Aetna,44918.3238,Lipitor,Abnormal
+50779,980,Medicare,6327.801026,Aspirin,Abnormal
+50780,981,Blue Cross,29526.32153,Aspirin,Inconclusive
+50781,982,Medicare,38989.53376,Penicillin,Inconclusive
+50782,983,Blue Cross,33395.10366,Ibuprofen,Normal
+50783,984,Cigna,20258.78032,Paracetamol,Abnormal
+50784,985,Medicare,43050.83138,Penicillin,Abnormal
+50785,986,Cigna,37284.04971,Paracetamol,Abnormal
+50786,987,Blue Cross,42434.77686,Lipitor,Abnormal
+50787,988,UnitedHealthcare,38570.12641,Penicillin,Abnormal
+50788,989,Medicare,22108.972,Paracetamol,Inconclusive
+50789,990,UnitedHealthcare,40783.1503,Penicillin,Inconclusive
+50790,991,Cigna,28296.1835,Ibuprofen,Normal
+50791,992,Cigna,46950.58326,Penicillin,Inconclusive
+50792,993,UnitedHealthcare,41548.15083,Lipitor,Inconclusive
+50793,994,Cigna,43277.56449,Penicillin,Inconclusive
+50794,995,Cigna,41248.13084,Lipitor,Abnormal
+50795,996,UnitedHealthcare,6162.345959,Aspirin,Inconclusive
+50796,997,Blue Cross,45208.33769,Lipitor,Abnormal
+50797,998,Aetna,36324.52348,Paracetamol,Normal
+50798,999,Medicare,46084.67377,Penicillin,Abnormal
+50799,1000,Aetna,-1018.245371,Penicillin,Inconclusive
+50800,1001,Aetna,6657.347141,Penicillin,Abnormal
+50801,1002,UnitedHealthcare,39357.45974,Lipitor,Normal
+50802,1003,Cigna,23154.6385,Aspirin,Normal
+50803,1004,UnitedHealthcare,6653.59156,Penicillin,Normal
+50804,1005,Cigna,15327.74216,Penicillin,Inconclusive
+50805,1006,Cigna,31457.79731,Aspirin,Normal
+50806,1007,Aetna,21875.08332,Penicillin,Inconclusive
+50807,1008,Aetna,49635.30652,Lipitor,Normal
+50808,1009,Medicare,41413.80939,Ibuprofen,Inconclusive
+50809,1010,Aetna,16352.58628,Aspirin,Normal
+50810,1011,UnitedHealthcare,1805.522806,Penicillin,Normal
+50811,1012,Blue Cross,38363.26127,Penicillin,Inconclusive
+50812,1013,Cigna,32746.55637,Ibuprofen,Normal
+50813,1014,Cigna,36649.32428,Aspirin,Inconclusive
+50814,1015,UnitedHealthcare,3288.125879,Paracetamol,Abnormal
+50815,1016,UnitedHealthcare,32993.4924,Lipitor,Normal
+50816,1017,UnitedHealthcare,3338.215511,Lipitor,Normal
+50817,1018,Blue Cross,21401.52106,Penicillin,Abnormal
+50818,1019,Blue Cross,35828.3195,Aspirin,Inconclusive
+50819,1020,UnitedHealthcare,14171.98971,Paracetamol,Inconclusive
+50820,1021,Medicare,30283.17459,Lipitor,Abnormal
+50821,1022,Cigna,31419.11937,Penicillin,Normal
+50822,1023,Aetna,23734.85401,Penicillin,Normal
+50823,1024,Aetna,45417.64235,Lipitor,Inconclusive
+50824,1025,Blue Cross,12822.78329,Lipitor,Inconclusive
+50825,1026,Aetna,25856.2202,Lipitor,Abnormal
+50826,1027,UnitedHealthcare,10443.67777,Penicillin,Normal
+50827,1028,Blue Cross,40606.45848,Paracetamol,Inconclusive
+50828,1029,Medicare,32535.44837,Lipitor,Normal
+50829,1030,UnitedHealthcare,34557.28864,Lipitor,Normal
+50830,1031,Aetna,35116.71047,Paracetamol,Normal
+50831,1032,Blue Cross,28270.30357,Ibuprofen,Inconclusive
+50832,1033,Blue Cross,47734.98787,Aspirin,Abnormal
+50833,1034,Cigna,19176.2617,Penicillin,Inconclusive
+50834,1035,Blue Cross,8731.482275,Ibuprofen,Normal
+50835,1036,Medicare,19249.68719,Aspirin,Abnormal
+50836,1037,Aetna,22758.6376,Aspirin,Inconclusive
+50837,1038,Blue Cross,20929.06654,Aspirin,Normal
+50838,1039,Cigna,3899.863641,Penicillin,Abnormal
+50839,1040,Blue Cross,19698.00074,Paracetamol,Abnormal
+50840,1041,Aetna,34060.27295,Lipitor,Inconclusive
+50841,1042,UnitedHealthcare,40367.63417,Aspirin,Inconclusive
+50842,1043,Cigna,3638.246196,Aspirin,Abnormal
+50843,1044,Cigna,46134.92598,Aspirin,Inconclusive
+50844,1045,Medicare,14549.49467,Penicillin,Abnormal
+50845,1046,Aetna,30549.65332,Paracetamol,Inconclusive
+50846,1047,Medicare,13666.17587,Lipitor,Normal
+50847,1048,Aetna,45199.27331,Lipitor,Abnormal
+50848,1049,Medicare,20514.40018,Ibuprofen,Abnormal
+50849,1050,Blue Cross,47700.53753,Penicillin,Normal
+50850,1051,Medicare,2462.21032,Paracetamol,Inconclusive
+50851,1052,Aetna,31401.50185,Lipitor,Inconclusive
+50852,1053,UnitedHealthcare,20749.86282,Paracetamol,Inconclusive
+50853,1054,Blue Cross,47297.41907,Lipitor,Normal
+50854,1055,Aetna,26223.16583,Penicillin,Normal
+50855,1056,Cigna,35821.64934,Paracetamol,Normal
+50856,1057,Medicare,21633.32776,Paracetamol,Inconclusive
+50857,1058,Blue Cross,39448.88651,Aspirin,Inconclusive
+50858,1059,Medicare,8867.746669,Lipitor,Inconclusive
+50859,1060,Cigna,5571.235246,Paracetamol,Normal
+50860,1061,Aetna,13014.33,Aspirin,Abnormal
+50861,1062,Aetna,27828.93952,Ibuprofen,Abnormal
+50862,1063,Aetna,36931.48285,Paracetamol,Normal
+50863,1064,Medicare,41307.89583,Penicillin,Normal
+50864,1065,Medicare,36632.31835,Penicillin,Inconclusive
+50865,1066,Blue Cross,17658.4724,Penicillin,Inconclusive
+50866,1067,Blue Cross,10034.72126,Paracetamol,Abnormal
+50867,1068,Cigna,7383.383359,Paracetamol,Normal
+50868,1069,Blue Cross,28974.45533,Paracetamol,Normal
+50869,1070,Blue Cross,4697.234334,Aspirin,Abnormal
+50870,1071,Cigna,41150.19069,Lipitor,Abnormal
+50871,1072,Cigna,30324.45091,Penicillin,Normal
+50872,1073,Medicare,33646.11409,Penicillin,Normal
+50873,1074,Cigna,46717.95011,Penicillin,Inconclusive
+50874,1075,Aetna,49997.32637,Aspirin,Normal
+50875,1076,Blue Cross,38397.02332,Penicillin,Abnormal
+50876,1077,UnitedHealthcare,10135.86552,Paracetamol,Inconclusive
+50877,1078,Aetna,25685.62576,Paracetamol,Abnormal
+50878,1079,Blue Cross,6007.693943,Aspirin,Inconclusive
+50879,1080,Blue Cross,7609.436017,Ibuprofen,Abnormal
+50880,1081,Medicare,46287.04931,Paracetamol,Inconclusive
+50881,1082,Medicare,19204.91778,Lipitor,Inconclusive
+50882,1083,UnitedHealthcare,45019.02631,Paracetamol,Abnormal
+50883,1084,Blue Cross,44581.1535,Penicillin,Abnormal
+50884,1085,Medicare,8726.699006,Penicillin,Inconclusive
+50885,1086,Cigna,41966.56891,Ibuprofen,Inconclusive
+50886,1087,Blue Cross,44255.32601,Lipitor,Inconclusive
+50887,1088,UnitedHealthcare,43644.33708,Paracetamol,Abnormal
+50888,1089,Blue Cross,45304.3895,Penicillin,Inconclusive
+50889,1090,UnitedHealthcare,18891.92099,Paracetamol,Inconclusive
+50890,1091,Aetna,18381.58295,Ibuprofen,Normal
+50891,1092,Cigna,42316.12427,Paracetamol,Inconclusive
+50892,1093,Medicare,15072.57093,Penicillin,Abnormal
+50893,1094,Cigna,7380.731298,Aspirin,Normal
+50894,1095,UnitedHealthcare,5936.363411,Lipitor,Abnormal
+50895,1096,Cigna,7704.300991,Penicillin,Abnormal
+50896,1097,Blue Cross,12099.7931,Penicillin,Normal
+50897,1098,Blue Cross,17202.89964,Ibuprofen,Inconclusive
+50898,1099,UnitedHealthcare,25275.94423,Ibuprofen,Inconclusive
+50899,1100,Aetna,17002.30327,Ibuprofen,Normal
+50900,1101,Medicare,4794.751355,Paracetamol,Inconclusive
+50901,1102,Cigna,7241.195989,Penicillin,Normal
+50902,1103,Aetna,45218.74105,Aspirin,Abnormal
+50903,1104,Cigna,32052.05646,Ibuprofen,Abnormal
+50904,1105,Medicare,30718.54628,Ibuprofen,Normal
+50905,1106,UnitedHealthcare,51441.72905,Aspirin,Abnormal
+50906,1107,Blue Cross,1821.347946,Penicillin,Inconclusive
+50907,1108,Aetna,23857.49948,Paracetamol,Inconclusive
+50908,1109,Cigna,4795.513439,Penicillin,Abnormal
+50909,1110,UnitedHealthcare,25500.707,Ibuprofen,Normal
+50910,1111,Aetna,10837.61458,Aspirin,Normal
+50911,1112,Aetna,46836.7059,Paracetamol,Normal
+50912,1113,UnitedHealthcare,11426.01213,Aspirin,Abnormal
+50913,1114,Cigna,20590.5154,Penicillin,Normal
+50914,1115,Aetna,28100.09253,Lipitor,Normal
+50915,1116,Cigna,33188.92655,Penicillin,Abnormal
+50916,1117,UnitedHealthcare,47130.0256,Lipitor,Abnormal
+50917,1118,Cigna,20361.86552,Lipitor,Abnormal
+50918,1119,Aetna,11229.75549,Penicillin,Abnormal
+50919,1120,Medicare,6969.091522,Penicillin,Normal
+50920,1121,Blue Cross,31405.58063,Aspirin,Inconclusive
+50921,1122,Cigna,22976.90758,Aspirin,Abnormal
+50922,1123,Aetna,32136.51041,Penicillin,Inconclusive
+50923,1124,UnitedHealthcare,39313.88983,Lipitor,Normal
+50924,1125,Cigna,5624.288669,Paracetamol,Inconclusive
+50925,1126,Blue Cross,5823.048061,Lipitor,Inconclusive
+50926,1127,Aetna,11628.61734,Lipitor,Inconclusive
+50927,1128,Medicare,8104.667977,Lipitor,Inconclusive
+50928,1129,Cigna,12093.08681,Aspirin,Inconclusive
+50929,1130,Medicare,29465.81709,Lipitor,Abnormal
+50930,1131,Cigna,22545.92923,Penicillin,Inconclusive
+50931,1132,Medicare,2641.016179,Aspirin,Normal
+50932,1133,Cigna,16527.25787,Penicillin,Inconclusive
+50933,1134,Medicare,13624.82928,Paracetamol,Inconclusive
+50934,1135,Aetna,39570.06896,Aspirin,Inconclusive
+50935,1136,Aetna,13256.41456,Paracetamol,Normal
+50936,1137,Medicare,32633.20307,Aspirin,Normal
+50937,1138,Blue Cross,19720.0359,Lipitor,Normal
+50938,1139,Blue Cross,46421.26125,Paracetamol,Abnormal
+50939,1140,Blue Cross,10767.37667,Aspirin,Normal
+50940,1141,Blue Cross,47656.51701,Penicillin,Inconclusive
+50941,1142,Cigna,46186.16325,Ibuprofen,Abnormal
+50942,1143,UnitedHealthcare,44148.54288,Paracetamol,Abnormal
+50943,1144,Cigna,12447.26512,Paracetamol,Abnormal
+50944,1145,Cigna,43298.4337,Paracetamol,Abnormal
+50945,1146,Cigna,33379.54547,Ibuprofen,Abnormal
+50946,1147,Blue Cross,37553.16097,Aspirin,Inconclusive
+50947,1148,Aetna,44931.12877,Penicillin,Normal
+50948,1149,Medicare,44595.97086,Lipitor,Abnormal
+50949,1150,Cigna,10243.97206,Penicillin,Inconclusive
+50950,1151,Blue Cross,8762.503072,Penicillin,Abnormal
+50951,1152,Medicare,10363.66893,Ibuprofen,Normal
+50952,1153,Medicare,22827.8109,Paracetamol,Abnormal
+50953,1154,UnitedHealthcare,22913.34873,Ibuprofen,Inconclusive
+50954,1155,Aetna,33800.90849,Penicillin,Abnormal
+50955,1156,Aetna,23713.92381,Ibuprofen,Inconclusive
+50956,1157,Medicare,41794.35543,Aspirin,Abnormal
+50957,1158,Blue Cross,40304.38007,Paracetamol,Inconclusive
+50958,1159,Medicare,43825.05667,Paracetamol,Normal
+50959,1160,Medicare,16509.89323,Lipitor,Inconclusive
+50960,1161,Medicare,46268.72904,Aspirin,Normal
+50961,1162,UnitedHealthcare,36272.75182,Paracetamol,Normal
+50962,1163,Medicare,5614.518227,Aspirin,Abnormal
+50963,1164,UnitedHealthcare,21429.67391,Ibuprofen,Abnormal
+50964,1165,Cigna,24057.47093,Paracetamol,Normal
+50965,1166,Blue Cross,22775.47094,Penicillin,Abnormal
+50966,1167,Cigna,30953.78226,Penicillin,Normal
+50967,1168,Medicare,12101.13066,Aspirin,Abnormal
+50968,1169,Blue Cross,1478.181139,Ibuprofen,Normal
+50969,1170,Aetna,37197.85565,Penicillin,Abnormal
+50970,1171,Medicare,5407.728755,Paracetamol,Normal
+50971,1172,Medicare,6035.458069,Lipitor,Normal
+50972,1173,Blue Cross,5778.245819,Aspirin,Normal
+50973,1174,UnitedHealthcare,46602.69268,Ibuprofen,Abnormal
+50974,1175,Medicare,47789.82597,Paracetamol,Abnormal
+50975,1176,Aetna,46608.39289,Penicillin,Abnormal
+50976,1177,UnitedHealthcare,8709.035963,Lipitor,Normal
+50977,1178,UnitedHealthcare,18270.99527,Ibuprofen,Abnormal
+50978,1179,Medicare,17679.02668,Penicillin,Normal
+50979,1180,Cigna,21965.1474,Penicillin,Inconclusive
+50980,1181,Cigna,27309.70788,Penicillin,Inconclusive
+50981,1182,Cigna,4437.95635,Penicillin,Normal
+50982,1183,UnitedHealthcare,15704.08922,Ibuprofen,Inconclusive
+50983,1184,Medicare,16528.80182,Paracetamol,Abnormal
+50984,1185,Cigna,3621.161691,Penicillin,Inconclusive
+50985,1186,UnitedHealthcare,47863.02392,Ibuprofen,Normal
+50986,1187,Medicare,46772.5812,Ibuprofen,Abnormal
+50987,1188,Medicare,18479.74328,Ibuprofen,Inconclusive
+50988,1189,Blue Cross,7285.489592,Lipitor,Normal
+50989,1190,Blue Cross,6818.72448,Lipitor,Normal
+50990,1191,Blue Cross,14374.313,Lipitor,Abnormal
+50991,1192,UnitedHealthcare,5936.177145,Aspirin,Normal
+50992,1193,Cigna,32897.26731,Ibuprofen,Inconclusive
+50993,1194,Cigna,3963.121128,Aspirin,Abnormal
+50994,1195,Blue Cross,16057.82016,Ibuprofen,Normal
+50995,1196,Medicare,44041.57374,Ibuprofen,Normal
+50996,1197,Medicare,15086.15878,Lipitor,Abnormal
+50997,1198,UnitedHealthcare,16377.52313,Penicillin,Inconclusive
+50998,1199,UnitedHealthcare,43488.83863,Lipitor,Inconclusive
+50999,1200,Cigna,43108.88806,Ibuprofen,Inconclusive
+51000,1201,Medicare,21585.24342,Penicillin,Abnormal
+51001,1202,Medicare,28922.86052,Penicillin,Inconclusive
+51002,1203,UnitedHealthcare,14808.74759,Aspirin,Normal
+51003,1204,UnitedHealthcare,26824.00264,Ibuprofen,Inconclusive
+51004,1205,Blue Cross,49741.76823,Paracetamol,Inconclusive
+51005,1206,Aetna,14687.49995,Aspirin,Normal
+51006,1207,Blue Cross,30770.32271,Aspirin,Inconclusive
+51007,1208,Blue Cross,32173.35154,Penicillin,Abnormal
+51008,1209,Medicare,28009.03341,Paracetamol,Abnormal
+51009,1210,Medicare,14657.57329,Lipitor,Abnormal
+51010,1211,UnitedHealthcare,49492.13632,Lipitor,Normal
+51011,1212,UnitedHealthcare,7647.467841,Penicillin,Inconclusive
+51012,1213,Cigna,37340.17187,Ibuprofen,Abnormal
+51013,1214,Cigna,23743.09829,Aspirin,Inconclusive
+51014,1215,Aetna,10322.73695,Paracetamol,Inconclusive
+51015,1216,Medicare,5009.974996,Paracetamol,Inconclusive
+51016,1217,Blue Cross,22823.92438,Ibuprofen,Inconclusive
+51017,1218,Medicare,27854.68007,Lipitor,Abnormal
+51018,1219,Aetna,-306.3649251,Ibuprofen,Normal
+51019,1220,Blue Cross,2223.609989,Aspirin,Abnormal
+51020,1221,Medicare,13534.10945,Ibuprofen,Abnormal
+51021,1222,Medicare,5851.030625,Ibuprofen,Inconclusive
+51022,1223,Blue Cross,20831.13595,Paracetamol,Inconclusive
+51023,1224,Aetna,10556.97519,Penicillin,Abnormal
+51024,1225,Blue Cross,29831.51574,Lipitor,Normal
+51025,1226,Aetna,30143.30118,Ibuprofen,Normal
+51026,1227,Aetna,34555.17166,Aspirin,Normal
+51027,1228,Cigna,3915.229618,Penicillin,Abnormal
+51028,1229,Aetna,36541.89485,Paracetamol,Abnormal
+51029,1230,Cigna,6709.755375,Aspirin,Abnormal
+51030,1231,Cigna,5078.627303,Paracetamol,Abnormal
+51031,1232,Cigna,36247.04392,Ibuprofen,Inconclusive
+51032,1233,UnitedHealthcare,24786.21802,Aspirin,Abnormal
+51033,1234,Blue Cross,28652.03903,Aspirin,Abnormal
+51034,1235,UnitedHealthcare,9824.840766,Ibuprofen,Abnormal
+51035,1236,UnitedHealthcare,3763.772427,Paracetamol,Abnormal
+51036,1237,UnitedHealthcare,31043.20634,Ibuprofen,Inconclusive
+51037,1238,Aetna,14033.54521,Ibuprofen,Abnormal
+51038,1239,Medicare,28978.374,Ibuprofen,Normal
+51039,1240,Blue Cross,46467.77081,Paracetamol,Inconclusive
+51040,1241,UnitedHealthcare,19095.52451,Penicillin,Inconclusive
+51041,1242,Cigna,13302.22991,Penicillin,Abnormal
+51042,1243,Aetna,47701.5277,Paracetamol,Normal
+51043,1244,Cigna,3311.874195,Aspirin,Abnormal
+51044,1245,Cigna,3553.896471,Aspirin,Abnormal
+51045,1246,UnitedHealthcare,41320.70858,Paracetamol,Abnormal
+51046,1247,Blue Cross,14150.51155,Penicillin,Abnormal
+51047,1248,Medicare,34903.67037,Aspirin,Abnormal
+51048,1249,Cigna,47641.69925,Paracetamol,Abnormal
+51049,1250,Aetna,4440.423373,Ibuprofen,Normal
+51050,1251,Aetna,19936.65975,Penicillin,Normal
+51051,1252,UnitedHealthcare,44863.65089,Aspirin,Normal
+51052,1253,Medicare,6877.477401,Penicillin,Normal
+51053,1254,Cigna,17036.10858,Lipitor,Abnormal
+51054,1255,Blue Cross,19825.21712,Lipitor,Abnormal
+51055,1256,Cigna,47624.24846,Lipitor,Abnormal
+51056,1257,Cigna,22014.56051,Ibuprofen,Abnormal
+51057,1258,Aetna,17621.51913,Penicillin,Abnormal
+51058,1259,Blue Cross,47742.58882,Penicillin,Abnormal
+51059,1260,Cigna,40960.95747,Penicillin,Normal
+51060,1261,Blue Cross,45977.38137,Ibuprofen,Inconclusive
+51061,1262,UnitedHealthcare,29685.10982,Ibuprofen,Abnormal
+51062,1263,UnitedHealthcare,11418.62217,Lipitor,Abnormal
+51063,1264,Cigna,20578.29571,Penicillin,Normal
+51064,1265,Cigna,7068.913984,Penicillin,Inconclusive
+51065,1266,UnitedHealthcare,16964.06034,Penicillin,Inconclusive
+51066,1267,UnitedHealthcare,16428.99224,Penicillin,Normal
+51067,1268,UnitedHealthcare,49241.69058,Lipitor,Abnormal
+51068,1269,Cigna,28954.26139,Aspirin,Inconclusive
+51069,1270,Cigna,2329.108093,Lipitor,Abnormal
+51070,1271,UnitedHealthcare,17327.9845,Penicillin,Abnormal
+51071,1272,Cigna,22475.88372,Ibuprofen,Abnormal
+51072,1273,Blue Cross,32773.81627,Lipitor,Abnormal
+51073,1274,Aetna,17202.04638,Aspirin,Normal
+51074,1275,Medicare,43801.72709,Lipitor,Abnormal
+51075,1276,Medicare,8042.612464,Lipitor,Inconclusive
+51076,1277,Medicare,26660.4482,Aspirin,Normal
+51077,1278,Medicare,33071.26657,Penicillin,Abnormal
+51078,1279,Medicare,36923.54008,Lipitor,Abnormal
+51079,1280,UnitedHealthcare,34455.47548,Penicillin,Normal
+51080,1281,UnitedHealthcare,29993.37901,Paracetamol,Inconclusive
+51081,1282,Blue Cross,9736.464738,Lipitor,Abnormal
+51082,1283,Blue Cross,43625.56217,Penicillin,Abnormal
+51083,1284,Cigna,33864.95313,Ibuprofen,Abnormal
+51084,1285,UnitedHealthcare,12004.40476,Paracetamol,Normal
+51085,1286,Blue Cross,1910.77855,Paracetamol,Abnormal
+51086,1287,Blue Cross,9594.886274,Paracetamol,Normal
+51087,1288,Medicare,3770.637381,Paracetamol,Inconclusive
+51088,1289,Aetna,12950.75958,Paracetamol,Inconclusive
+51089,1290,Aetna,14564.74608,Paracetamol,Normal
+51090,1291,Blue Cross,38276.35622,Lipitor,Normal
+51091,1292,Medicare,12586.42218,Penicillin,Normal
+51092,1293,Medicare,34251.2201,Penicillin,Normal
+51093,1294,Medicare,23812.42448,Lipitor,Normal
+51094,1295,Aetna,26378.97927,Ibuprofen,Inconclusive
+51095,1296,Medicare,34587.80723,Lipitor,Inconclusive
+51096,1297,Aetna,14945.32806,Penicillin,Normal
+51097,1298,Cigna,11023.28747,Paracetamol,Abnormal
+51098,1299,Medicare,36841.60061,Lipitor,Abnormal
+51099,1300,Aetna,25894.00998,Ibuprofen,Normal
+51100,1301,Medicare,33631.41767,Lipitor,Normal
+51101,1302,Aetna,32879.087,Aspirin,Inconclusive
+51102,1303,Blue Cross,30502.46141,Ibuprofen,Abnormal
+51103,1304,UnitedHealthcare,6576.085125,Lipitor,Inconclusive
+51104,1305,Aetna,41392.78012,Aspirin,Abnormal
+51105,1306,Medicare,30714.82456,Aspirin,Abnormal
+51106,1307,Aetna,30627.20862,Lipitor,Abnormal
+51107,1308,Medicare,32482.15576,Aspirin,Inconclusive
+51108,1309,Blue Cross,7238.963312,Lipitor,Normal
+51109,1310,UnitedHealthcare,41210.76572,Paracetamol,Normal
+51110,1311,Cigna,1114.411559,Paracetamol,Inconclusive
+51111,1312,UnitedHealthcare,11162.42502,Aspirin,Normal
+51112,1313,UnitedHealthcare,1990.269053,Lipitor,Normal
+51113,1314,Medicare,32363.64418,Penicillin,Inconclusive
+51114,1315,Blue Cross,7949.353564,Ibuprofen,Inconclusive
+51115,1316,Blue Cross,36760.48329,Lipitor,Abnormal
+51116,1317,Cigna,24416.37602,Paracetamol,Normal
+51117,1318,Aetna,25821.26488,Paracetamol,Abnormal
+51118,1319,Cigna,29427.51412,Lipitor,Normal
+51119,1320,Blue Cross,13763.98316,Lipitor,Normal
+51120,1321,UnitedHealthcare,36135.23051,Paracetamol,Normal
+51121,1322,Aetna,1933.237943,Aspirin,Normal
+51122,1323,Medicare,48723.70848,Penicillin,Abnormal
+51123,1324,Cigna,37114.41168,Paracetamol,Normal
+51124,1325,Aetna,19190.26499,Ibuprofen,Abnormal
+51125,1326,Cigna,42247.34252,Penicillin,Inconclusive
+51126,1327,Cigna,12068.76035,Ibuprofen,Abnormal
+51127,1328,UnitedHealthcare,33834.65942,Ibuprofen,Inconclusive
+51128,1329,Cigna,13924.72386,Lipitor,Normal
+51129,1330,Medicare,37323.43729,Lipitor,Abnormal
+51130,1331,Cigna,32540.97415,Ibuprofen,Abnormal
+51131,1332,Blue Cross,1538.394317,Lipitor,Normal
+51132,1333,Cigna,33449.559,Aspirin,Normal
+51133,1334,Blue Cross,18187.77166,Ibuprofen,Inconclusive
+51134,1335,Medicare,943.1165335,Lipitor,Abnormal
+51135,1336,Cigna,45777.4365,Penicillin,Normal
+51136,1337,Cigna,20840.24292,Lipitor,Inconclusive
+51137,1338,Aetna,38625.54343,Penicillin,Normal
+51138,1339,UnitedHealthcare,7837.564863,Penicillin,Normal
+51139,1340,UnitedHealthcare,30299.19679,Paracetamol,Normal
+51140,1341,Blue Cross,13795.00468,Paracetamol,Inconclusive
+51141,1342,Blue Cross,15645.72078,Paracetamol,Abnormal
+51142,1343,Cigna,47559.87976,Lipitor,Inconclusive
+51143,1344,UnitedHealthcare,33991.20176,Paracetamol,Normal
+51144,1345,Medicare,48437.87959,Ibuprofen,Inconclusive
+51145,1346,Medicare,20070.13948,Lipitor,Abnormal
+51146,1347,Blue Cross,39180.29909,Ibuprofen,Inconclusive
+51147,1348,Cigna,25474.50125,Paracetamol,Abnormal
+51148,1349,UnitedHealthcare,18510.33015,Lipitor,Normal
+51149,1350,Medicare,11884.32793,Paracetamol,Normal
+51150,1351,Cigna,3573.016429,Aspirin,Normal
+51151,1352,Blue Cross,4084.515472,Lipitor,Inconclusive
+51152,1353,Cigna,10649.32841,Penicillin,Inconclusive
+51153,1354,Medicare,28756.2281,Aspirin,Abnormal
+51154,1355,Blue Cross,26424.34812,Lipitor,Normal
+51155,1356,Cigna,34602.10194,Paracetamol,Normal
+51156,1357,Aetna,6216.406228,Paracetamol,Inconclusive
+51157,1358,Medicare,34770.74796,Aspirin,Normal
+51158,1359,Cigna,27378.98791,Lipitor,Inconclusive
+51159,1360,UnitedHealthcare,12297.0257,Paracetamol,Abnormal
+51160,1361,UnitedHealthcare,43863.48441,Paracetamol,Normal
+51161,1362,Blue Cross,21690.79797,Lipitor,Abnormal
+51162,1363,Medicare,41134.78762,Paracetamol,Abnormal
+51163,1364,UnitedHealthcare,4980.387475,Paracetamol,Normal
+51164,1365,Cigna,4152.864724,Penicillin,Normal
+51165,1366,Blue Cross,26459.13383,Penicillin,Normal
+51166,1367,Blue Cross,22549.37964,Penicillin,Normal
+51167,1368,Cigna,45870.56019,Penicillin,Abnormal
+51168,1369,Blue Cross,43131.25218,Penicillin,Inconclusive
+51169,1370,Blue Cross,16828.05197,Paracetamol,Inconclusive
+51170,1371,Aetna,38270.26967,Penicillin,Abnormal
+51171,1372,Aetna,40078.82105,Paracetamol,Inconclusive
+51172,1373,UnitedHealthcare,22757.58718,Ibuprofen,Abnormal
+51173,1374,Medicare,9028.98361,Aspirin,Abnormal
+51174,1375,Medicare,23436.74159,Aspirin,Inconclusive
+51175,1376,Cigna,45177.87574,Lipitor,Abnormal
+51176,1377,Medicare,17353.78781,Penicillin,Abnormal
+51177,1378,Medicare,16670.01256,Aspirin,Normal
+51178,1379,Aetna,22059.35976,Ibuprofen,Inconclusive
+51179,1380,Aetna,34934.93538,Paracetamol,Abnormal
+51180,1381,Medicare,45625.23811,Ibuprofen,Inconclusive
+51181,1382,Blue Cross,11641.62885,Penicillin,Inconclusive
+51182,1383,Aetna,16267.12661,Paracetamol,Normal
+51183,1384,Aetna,48038.21697,Aspirin,Normal
+51184,1385,Blue Cross,33118.52902,Paracetamol,Inconclusive
+51185,1386,Blue Cross,28087.59444,Paracetamol,Normal
+51186,1387,Medicare,42500.59067,Penicillin,Abnormal
+51187,1388,Cigna,47980.91717,Ibuprofen,Inconclusive
+51188,1389,UnitedHealthcare,27191.41891,Penicillin,Normal
+51189,1390,Medicare,11425.8885,Penicillin,Inconclusive
+51190,1391,Blue Cross,30414.76633,Ibuprofen,Abnormal
+51191,1392,Aetna,7566.859307,Penicillin,Normal
+51192,1393,UnitedHealthcare,34815.75497,Aspirin,Normal
+51193,1394,Medicare,18609.89817,Lipitor,Inconclusive
+51194,1395,UnitedHealthcare,25233.8924,Lipitor,Inconclusive
+51195,1396,Blue Cross,12339.95861,Aspirin,Inconclusive
+51196,1397,Cigna,38440.92707,Lipitor,Inconclusive
+51197,1398,Aetna,7147.966202,Paracetamol,Normal
+51198,1399,Aetna,24755.02643,Paracetamol,Inconclusive
+51199,1400,Medicare,39553.11649,Aspirin,Abnormal
+51200,1401,Medicare,48590.77273,Penicillin,Inconclusive
+51201,1402,Medicare,32806.48774,Paracetamol,Normal
+51202,1403,Aetna,18647.82144,Penicillin,Normal
+51203,1404,UnitedHealthcare,50378.30056,Ibuprofen,Normal
+51204,1405,Medicare,31263.32985,Ibuprofen,Normal
+51205,1406,Aetna,14273.01116,Lipitor,Inconclusive
+51206,1407,UnitedHealthcare,20549.25907,Aspirin,Inconclusive
+51207,1408,Cigna,48799.38533,Paracetamol,Inconclusive
+51208,1409,Cigna,16572.9003,Aspirin,Inconclusive
+51209,1410,Medicare,4224.21845,Paracetamol,Normal
+51210,1411,Blue Cross,39053.04523,Paracetamol,Abnormal
+51211,1412,Aetna,35554.17155,Lipitor,Abnormal
+51212,1413,Aetna,7613.45094,Penicillin,Normal
+51213,1414,Blue Cross,18798.1153,Penicillin,Normal
+51214,1415,Blue Cross,35740.55032,Ibuprofen,Abnormal
+51215,1416,Aetna,15415.38808,Aspirin,Abnormal
+51216,1417,UnitedHealthcare,18628.70184,Aspirin,Normal
+51217,1418,Medicare,30451.23586,Lipitor,Abnormal
+51218,1419,Blue Cross,5471.729817,Lipitor,Inconclusive
+51219,1420,Medicare,22348.1071,Penicillin,Inconclusive
+51220,1421,Blue Cross,36307.54118,Lipitor,Inconclusive
+51221,1422,Cigna,37941.37825,Aspirin,Abnormal
+51222,1423,Medicare,15648.78728,Aspirin,Abnormal
+51223,1424,Aetna,14572.19984,Penicillin,Normal
+51224,1425,Cigna,35789.99459,Penicillin,Inconclusive
+51225,1426,Cigna,26911.22299,Paracetamol,Normal
+51226,1427,Blue Cross,37571.3757,Penicillin,Normal
+51227,1428,Blue Cross,17370.82595,Penicillin,Normal
+51228,1429,Cigna,35489.4586,Penicillin,Normal
+51229,1430,UnitedHealthcare,47443.61136,Aspirin,Abnormal
+51230,1431,UnitedHealthcare,49376.06353,Aspirin,Inconclusive
+51231,1432,Medicare,27601.5494,Penicillin,Normal
+51232,1433,Medicare,20455.45829,Lipitor,Abnormal
+51233,1434,Aetna,11492.78839,Lipitor,Inconclusive
+51234,1435,UnitedHealthcare,46094.97544,Penicillin,Abnormal
+51235,1436,Blue Cross,17616.10084,Paracetamol,Normal
+51236,1437,Medicare,46961.57544,Paracetamol,Normal
+51237,1438,Medicare,21951.53638,Ibuprofen,Abnormal
+51238,1439,Medicare,29003.53535,Ibuprofen,Inconclusive
+51239,1440,UnitedHealthcare,18561.27058,Ibuprofen,Inconclusive
+51240,1441,Medicare,50081.1319,Ibuprofen,Normal
+51241,1442,Cigna,39018.76747,Ibuprofen,Abnormal
+51242,1443,Cigna,20071.99922,Penicillin,Inconclusive
+51243,1444,Medicare,30828.63361,Lipitor,Abnormal
+51244,1445,Cigna,47337.95535,Paracetamol,Abnormal
+51245,1446,UnitedHealthcare,45053.27038,Paracetamol,Abnormal
+51246,1447,Medicare,32095.92606,Penicillin,Inconclusive
+51247,1448,Blue Cross,12150.46721,Ibuprofen,Inconclusive
+51248,1449,Medicare,43474.51877,Lipitor,Normal
+51249,1450,Blue Cross,10830.60839,Paracetamol,Abnormal
+51250,1451,Cigna,18251.21188,Paracetamol,Abnormal
+51251,1452,Medicare,44731.27088,Ibuprofen,Normal
+51252,1453,Medicare,32574.83723,Penicillin,Normal
+51253,1454,Cigna,19479.44701,Paracetamol,Abnormal
+51254,1455,UnitedHealthcare,44981.16665,Paracetamol,Abnormal
+51255,1456,UnitedHealthcare,20198.74274,Lipitor,Inconclusive
+51256,1457,Cigna,40055.59415,Lipitor,Abnormal
+51257,1458,Cigna,8906.669679,Ibuprofen,Normal
+51258,1459,Cigna,14590.35376,Penicillin,Inconclusive
+51259,1460,Medicare,42853.98906,Ibuprofen,Normal
+51260,1461,Cigna,41102.28023,Penicillin,Normal
+51261,1462,Cigna,21513.52658,Lipitor,Normal
+51262,1463,Medicare,37330.16092,Aspirin,Abnormal
+51263,1464,Blue Cross,4250.200821,Paracetamol,Inconclusive
+51264,1465,Medicare,22561.88367,Aspirin,Abnormal
+51265,1466,Cigna,35662.19842,Lipitor,Abnormal
+51266,1467,Cigna,34961.90671,Aspirin,Normal
+51267,1468,UnitedHealthcare,25999.13335,Penicillin,Inconclusive
+51268,1469,UnitedHealthcare,25594.55847,Ibuprofen,Normal
+51269,1470,Medicare,21380.19723,Lipitor,Inconclusive
+51270,1471,Aetna,12063.94848,Lipitor,Normal
+51271,1472,Medicare,25702.29961,Aspirin,Abnormal
+51272,1473,Blue Cross,35252.89353,Aspirin,Abnormal
+51273,1474,Medicare,11175.23087,Paracetamol,Normal
+51274,1475,Medicare,42510.68779,Aspirin,Inconclusive
+51275,1476,UnitedHealthcare,7475.740733,Penicillin,Abnormal
+51276,1477,Blue Cross,6117.893628,Aspirin,Normal
+51277,1478,Cigna,15092.0751,Lipitor,Abnormal
+51278,1479,Cigna,13354.51423,Ibuprofen,Abnormal
+51279,1480,Medicare,9911.678076,Aspirin,Abnormal
+51280,1481,Blue Cross,37095.59318,Penicillin,Normal
+51281,1482,UnitedHealthcare,20737.6363,Paracetamol,Inconclusive
+51282,1483,UnitedHealthcare,24809.71744,Penicillin,Abnormal
+51283,1484,Cigna,31511.11965,Ibuprofen,Inconclusive
+51284,1485,UnitedHealthcare,23498.4548,Aspirin,Inconclusive
+51285,1486,UnitedHealthcare,21915.77878,Aspirin,Abnormal
+51286,1487,UnitedHealthcare,7868.688582,Paracetamol,Inconclusive
+51287,1488,Medicare,21747.8298,Aspirin,Abnormal
+51288,1489,Aetna,26036.67356,Lipitor,Inconclusive
+51289,1490,Aetna,27480.23809,Aspirin,Normal
+51290,1491,Cigna,31266.8353,Ibuprofen,Normal
+51291,1492,Aetna,36081.22098,Ibuprofen,Abnormal
+51292,1493,Cigna,24346.51943,Penicillin,Normal
+51293,1494,Medicare,4022.198689,Aspirin,Normal
+51294,1495,Medicare,31632.73898,Ibuprofen,Normal
+51295,1496,Aetna,29806.71822,Paracetamol,Normal
+51296,1497,Cigna,5956.234238,Penicillin,Normal
+51297,1498,Aetna,1493.077679,Ibuprofen,Normal
+51298,1499,UnitedHealthcare,6257.128988,Ibuprofen,Abnormal
+51299,1500,Aetna,32968.23319,Aspirin,Normal
+51300,1501,Medicare,35732.34535,Penicillin,Abnormal
+51301,1502,Medicare,13975.26996,Ibuprofen,Normal
+51302,1503,Aetna,14108.6624,Aspirin,Inconclusive
+51303,1504,Blue Cross,44253.71985,Paracetamol,Normal
+51304,1505,Cigna,23136.6674,Penicillin,Normal
+51305,1506,Cigna,38101.6256,Lipitor,Abnormal
+51306,1507,Cigna,24947.58794,Aspirin,Abnormal
+51307,1508,UnitedHealthcare,9632.876199,Lipitor,Inconclusive
+51308,1509,Medicare,11209.41585,Lipitor,Abnormal
+51309,1510,Aetna,15850.20524,Aspirin,Abnormal
+51310,1511,Medicare,28367.19225,Lipitor,Abnormal
+51311,1512,UnitedHealthcare,49784.88625,Penicillin,Inconclusive
+51312,1513,Aetna,16155.88013,Ibuprofen,Inconclusive
+51313,1514,Cigna,5352.549488,Ibuprofen,Abnormal
+51314,1515,Aetna,44693.69114,Paracetamol,Abnormal
+51315,1516,Medicare,8656.283524,Penicillin,Normal
+51316,1517,Aetna,27009.21241,Paracetamol,Normal
+51317,1518,Medicare,24977.26728,Lipitor,Inconclusive
+51318,1519,Cigna,12282.27946,Aspirin,Abnormal
+51319,1520,Blue Cross,12989.2451,Aspirin,Normal
+51320,1521,Blue Cross,22805.14825,Lipitor,Abnormal
+51321,1522,Medicare,8194.526805,Penicillin,Abnormal
+51322,1523,Cigna,39605.89074,Penicillin,Normal
+51323,1524,Medicare,50838.48296,Lipitor,Abnormal
+51324,1525,Aetna,34020.24959,Ibuprofen,Abnormal
+51325,1526,UnitedHealthcare,43940.13607,Penicillin,Abnormal
+51326,1527,Blue Cross,6789.917912,Paracetamol,Abnormal
+51327,1528,Medicare,12073.32874,Paracetamol,Abnormal
+51328,1529,UnitedHealthcare,29283.60403,Ibuprofen,Normal
+51329,1530,Medicare,14265.93681,Aspirin,Abnormal
+51330,1531,Blue Cross,25664.35254,Lipitor,Inconclusive
+51331,1532,Aetna,29245.2546,Penicillin,Inconclusive
+51332,1533,Aetna,24557.9354,Aspirin,Normal
+51333,1534,Aetna,23437.29608,Penicillin,Inconclusive
+51334,1535,UnitedHealthcare,12074.06857,Ibuprofen,Abnormal
+51335,1536,UnitedHealthcare,26434.27121,Lipitor,Normal
+51336,1537,UnitedHealthcare,38142.10968,Penicillin,Abnormal
+51337,1538,Medicare,3825.092545,Lipitor,Normal
+51338,1539,Cigna,28157.61795,Aspirin,Inconclusive
+51339,1540,Medicare,44211.0167,Ibuprofen,Abnormal
+51340,1541,Aetna,21072.76747,Paracetamol,Inconclusive
+51341,1542,Aetna,25100.38028,Ibuprofen,Normal
+51342,1543,Medicare,34006.63002,Paracetamol,Abnormal
+51343,1544,Cigna,15343.04277,Paracetamol,Normal
+51344,1545,Medicare,39934.84129,Ibuprofen,Abnormal
+51345,1546,Aetna,42829.63252,Lipitor,Abnormal
+51346,1547,Blue Cross,26499.41643,Aspirin,Normal
+51347,1548,Blue Cross,47839.77039,Penicillin,Normal
+51348,1549,UnitedHealthcare,45412.65981,Paracetamol,Abnormal
+51349,1550,Medicare,45476.56159,Penicillin,Abnormal
+51350,1551,UnitedHealthcare,44926.67392,Paracetamol,Inconclusive
+51351,1552,Aetna,8017.510404,Lipitor,Abnormal
+51352,1553,UnitedHealthcare,27565.26066,Paracetamol,Normal
+51353,1554,Cigna,44442.61096,Ibuprofen,Abnormal
+51354,1555,Cigna,27643.3234,Aspirin,Normal
+51355,1556,Aetna,27530.22948,Paracetamol,Inconclusive
+51356,1557,Aetna,47601.55168,Lipitor,Inconclusive
+51357,1558,Aetna,36680.26971,Paracetamol,Inconclusive
+51358,1559,Medicare,29560.98617,Penicillin,Normal
+51359,1560,Blue Cross,49121.41107,Penicillin,Inconclusive
+51360,1561,Blue Cross,35722.02235,Paracetamol,Inconclusive
+51361,1562,UnitedHealthcare,11202.34669,Aspirin,Abnormal
+51362,1563,Medicare,31555.50057,Aspirin,Normal
+51363,1564,Medicare,44075.25208,Penicillin,Abnormal
+51364,1565,UnitedHealthcare,26408.46916,Paracetamol,Abnormal
+51365,1566,Medicare,43770.11791,Lipitor,Abnormal
+51366,1567,Aetna,3353.635419,Lipitor,Abnormal
+51367,1568,Aetna,34469.85259,Ibuprofen,Abnormal
+51368,1569,Medicare,30304.55838,Ibuprofen,Normal
+51369,1570,Cigna,20022.79446,Paracetamol,Inconclusive
+51370,1571,Aetna,19993.53849,Penicillin,Normal
+51371,1572,UnitedHealthcare,29921.44307,Ibuprofen,Normal
+51372,1573,Cigna,36508.84805,Lipitor,Normal
+51373,1574,Aetna,26697.18254,Aspirin,Abnormal
+51374,1575,Blue Cross,4289.026756,Ibuprofen,Inconclusive
+51375,1576,Cigna,34804.88396,Ibuprofen,Abnormal
+51376,1577,Cigna,2280.744969,Lipitor,Abnormal
+51377,1578,UnitedHealthcare,3290.147401,Ibuprofen,Normal
+51378,1579,Blue Cross,44839.30594,Penicillin,Abnormal
+51379,1580,Medicare,15018.44215,Aspirin,Abnormal
+51380,1581,Cigna,23094.17705,Ibuprofen,Abnormal
+51381,1582,Aetna,49032.03427,Ibuprofen,Normal
+51382,1583,Cigna,27783.86721,Penicillin,Inconclusive
+51383,1584,Medicare,16660.53007,Paracetamol,Inconclusive
+51384,1585,Aetna,28921.58546,Lipitor,Abnormal
+51385,1586,Aetna,27100.22247,Ibuprofen,Inconclusive
+51386,1587,Blue Cross,37309.35216,Penicillin,Inconclusive
+51387,1588,Cigna,23995.1474,Aspirin,Inconclusive
+51388,1589,UnitedHealthcare,43882.30153,Aspirin,Normal
+51389,1590,UnitedHealthcare,21561.77239,Lipitor,Abnormal
+51390,1591,Blue Cross,44206.1349,Paracetamol,Normal
+51391,1592,Blue Cross,17463.2424,Aspirin,Normal
+51392,1593,Aetna,45885.54827,Aspirin,Inconclusive
+51393,1594,UnitedHealthcare,7538.411978,Ibuprofen,Abnormal
+51394,1595,Medicare,7138.206761,Lipitor,Abnormal
+51395,1596,Blue Cross,17338.24645,Ibuprofen,Normal
+51396,1597,Aetna,7093.997462,Aspirin,Normal
+51397,1598,Blue Cross,32956.18445,Penicillin,Inconclusive
+51398,1599,Cigna,17765.6837,Penicillin,Inconclusive
+51399,1600,UnitedHealthcare,30988.29632,Ibuprofen,Abnormal
+51400,1601,Aetna,14168.50089,Lipitor,Inconclusive
+51401,1602,UnitedHealthcare,11167.10926,Lipitor,Normal
+51402,1603,Aetna,16972.59548,Ibuprofen,Normal
+51403,1604,Aetna,44867.88629,Lipitor,Inconclusive
+51404,1605,Medicare,7754.756924,Lipitor,Normal
+51405,1606,Blue Cross,28356.68597,Paracetamol,Abnormal
+51406,1607,UnitedHealthcare,12869.42849,Aspirin,Inconclusive
+51407,1608,Medicare,49125.37574,Penicillin,Inconclusive
+51408,1609,Cigna,19950.75547,Lipitor,Inconclusive
+51409,1610,Aetna,9747.668093,Ibuprofen,Inconclusive
+51410,1611,Aetna,44452.66811,Paracetamol,Inconclusive
+51411,1612,UnitedHealthcare,40786.35448,Paracetamol,Abnormal
+51412,1613,UnitedHealthcare,28062.07813,Ibuprofen,Abnormal
+51413,1614,Aetna,1061.078137,Lipitor,Abnormal
+51414,1615,UnitedHealthcare,13670.11031,Lipitor,Normal
+51415,1616,Cigna,20161.43741,Lipitor,Abnormal
+51416,1617,UnitedHealthcare,2080.255947,Paracetamol,Inconclusive
+51417,1618,Aetna,30322.53267,Paracetamol,Inconclusive
+51418,1619,Blue Cross,33256.48914,Paracetamol,Inconclusive
+51419,1620,Medicare,47469.17733,Ibuprofen,Abnormal
+51420,1621,Aetna,17150.15843,Ibuprofen,Abnormal
+51421,1622,Blue Cross,-109.097122,Ibuprofen,Abnormal
+51422,1623,Cigna,44695.26174,Paracetamol,Abnormal
+51423,1624,Aetna,15157.87703,Lipitor,Inconclusive
+51424,1625,Medicare,23545.37994,Lipitor,Normal
+51425,1626,Medicare,17461.85469,Aspirin,Inconclusive
+51426,1627,Cigna,21623.03531,Ibuprofen,Inconclusive
+51427,1628,Cigna,2810.262624,Penicillin,Inconclusive
+51428,1629,Cigna,31420.52747,Aspirin,Abnormal
+51429,1630,Aetna,49675.00926,Ibuprofen,Normal
+51430,1631,UnitedHealthcare,18598.20178,Lipitor,Normal
+51431,1632,Cigna,22810.13596,Aspirin,Abnormal
+51432,1633,UnitedHealthcare,35251.71977,Penicillin,Abnormal
+51433,1634,Medicare,39611.23922,Penicillin,Abnormal
+51434,1635,UnitedHealthcare,26350.00344,Aspirin,Inconclusive
+51435,1636,Cigna,1934.751642,Aspirin,Inconclusive
+51436,1637,Blue Cross,23771.68922,Penicillin,Abnormal
+51437,1638,UnitedHealthcare,28761.3627,Aspirin,Abnormal
+51438,1639,Blue Cross,47629.61502,Paracetamol,Normal
+51439,1640,Medicare,2851.515446,Paracetamol,Normal
+51440,1641,Cigna,9829.914582,Aspirin,Inconclusive
+51441,1642,Aetna,22039.67764,Ibuprofen,Abnormal
+51442,1643,Aetna,25487.49167,Paracetamol,Abnormal
+51443,1644,Cigna,22506.85995,Paracetamol,Inconclusive
+51444,1645,Cigna,30659.37583,Lipitor,Normal
+51445,1646,Blue Cross,30046.27894,Aspirin,Inconclusive
+51446,1647,UnitedHealthcare,42966.49937,Lipitor,Inconclusive
+51447,1648,Aetna,49899.94595,Lipitor,Normal
+51448,1649,Medicare,2924.472824,Ibuprofen,Normal
+51449,1650,Cigna,12412.10833,Ibuprofen,Inconclusive
+51450,1651,Blue Cross,752.0328994,Aspirin,Abnormal
+51451,1652,Blue Cross,26023.36131,Paracetamol,Abnormal
+51452,1653,UnitedHealthcare,14917.96281,Penicillin,Abnormal
+51453,1654,Aetna,43838.29198,Aspirin,Abnormal
+51454,1655,Cigna,38136.61348,Penicillin,Abnormal
+51455,1656,Medicare,48413.77488,Ibuprofen,Inconclusive
+51456,1657,Blue Cross,37669.6891,Aspirin,Normal
+51457,1658,Medicare,34789.05006,Paracetamol,Normal
+51458,1659,Cigna,13907.10713,Aspirin,Abnormal
+51459,1660,UnitedHealthcare,41270.61338,Paracetamol,Inconclusive
+51460,1661,Cigna,6239.649914,Penicillin,Abnormal
+51461,1662,Medicare,14265.81162,Paracetamol,Normal
+51462,1663,Cigna,16520.92307,Ibuprofen,Inconclusive
+51463,1664,UnitedHealthcare,35057.11283,Aspirin,Inconclusive
+51464,1665,UnitedHealthcare,4218.549435,Penicillin,Abnormal
+51465,1666,Medicare,36771.41218,Ibuprofen,Inconclusive
+51466,1667,Cigna,35520.39682,Aspirin,Normal
+51467,1668,Blue Cross,7656.635668,Ibuprofen,Normal
+51468,1669,Medicare,34599.40943,Lipitor,Inconclusive
+51469,1670,Aetna,2436.52059,Paracetamol,Abnormal
+51470,1671,Blue Cross,32680.60699,Paracetamol,Abnormal
+51471,1672,Cigna,1790.315235,Paracetamol,Normal
+51472,1673,Medicare,2284.429475,Ibuprofen,Inconclusive
+51473,1674,UnitedHealthcare,37152.64529,Paracetamol,Abnormal
+51474,1675,Medicare,21169.11422,Lipitor,Normal
+51475,1676,Blue Cross,31028.00119,Ibuprofen,Normal
+51476,1677,Aetna,1468.243831,Penicillin,Abnormal
+51477,1678,Medicare,35284.16727,Lipitor,Normal
+51478,1679,Aetna,4288.608248,Ibuprofen,Normal
+51479,1680,UnitedHealthcare,19769.29293,Ibuprofen,Inconclusive
+51480,1681,UnitedHealthcare,30430.10013,Paracetamol,Normal
+51481,1682,Blue Cross,38716.05419,Penicillin,Abnormal
+51482,1683,UnitedHealthcare,15563.56602,Paracetamol,Inconclusive
+51483,1684,Cigna,27670.952,Ibuprofen,Abnormal
+51484,1685,Aetna,10757.12292,Penicillin,Inconclusive
+51485,1686,Medicare,43582.94096,Paracetamol,Normal
+51486,1687,Blue Cross,27005.53429,Lipitor,Normal
+51487,1688,Medicare,6078.838575,Ibuprofen,Inconclusive
+51488,1689,Aetna,49343.01703,Aspirin,Normal
+51489,1690,UnitedHealthcare,16515.75591,Aspirin,Inconclusive
+51490,1691,Blue Cross,49000.22655,Ibuprofen,Inconclusive
+51491,1692,Blue Cross,31484.41349,Aspirin,Normal
+51492,1693,Medicare,24701.86616,Ibuprofen,Inconclusive
+51493,1694,Medicare,18831.83241,Penicillin,Abnormal
+51494,1695,Blue Cross,44439.43189,Aspirin,Abnormal
+51495,1696,Cigna,6899.394974,Paracetamol,Inconclusive
+51496,1697,Cigna,44516.09119,Penicillin,Inconclusive
+51497,1698,UnitedHealthcare,16396.32384,Ibuprofen,Normal
+51498,1699,Medicare,3916.004572,Penicillin,Abnormal
+51499,1700,Medicare,28106.0821,Aspirin,Inconclusive
+51500,1701,Medicare,11561.48253,Ibuprofen,Inconclusive
+51501,1702,UnitedHealthcare,11685.03608,Ibuprofen,Abnormal
+51502,1703,UnitedHealthcare,6684.896408,Lipitor,Inconclusive
+51503,1704,Aetna,6609.77009,Aspirin,Normal
+51504,1705,Blue Cross,42291.40388,Penicillin,Abnormal
+51505,1706,Cigna,2450.625131,Lipitor,Inconclusive
+51506,1707,Cigna,2268.459261,Penicillin,Normal
+51507,1708,Medicare,16321.00301,Aspirin,Inconclusive
+51508,1709,UnitedHealthcare,40829.49365,Ibuprofen,Abnormal
+51509,1710,Cigna,13276.70177,Lipitor,Normal
+51510,1711,Medicare,9690.560105,Lipitor,Normal
+51511,1712,Aetna,49167.76295,Lipitor,Inconclusive
+51512,1713,UnitedHealthcare,1499.047071,Ibuprofen,Inconclusive
+51513,1714,Cigna,31580.29302,Aspirin,Abnormal
+51514,1715,Blue Cross,16243.24289,Aspirin,Inconclusive
+51515,1716,Cigna,36569.66516,Lipitor,Abnormal
+51516,1717,Medicare,34498.20939,Ibuprofen,Normal
+51517,1718,Medicare,1771.290514,Lipitor,Abnormal
+51518,1719,Cigna,10898.20876,Penicillin,Inconclusive
+51519,1720,UnitedHealthcare,17144.73599,Lipitor,Normal
+51520,1721,Cigna,40809.5093,Lipitor,Abnormal
+51521,1722,Medicare,36836.3534,Lipitor,Inconclusive
+51522,1723,Aetna,45321.37346,Ibuprofen,Abnormal
+51523,1724,UnitedHealthcare,43545.51978,Aspirin,Inconclusive
+51524,1725,Blue Cross,11731.62459,Aspirin,Normal
+51525,1726,UnitedHealthcare,45775.20385,Ibuprofen,Normal
+51526,1727,Medicare,39979.24389,Ibuprofen,Abnormal
+51527,1728,Blue Cross,25170.01735,Lipitor,Inconclusive
+51528,1729,Medicare,14962.73036,Lipitor,Normal
+51529,1730,Blue Cross,20909.85333,Paracetamol,Inconclusive
+51530,1731,Aetna,18654.94603,Lipitor,Abnormal
+51531,1732,Aetna,20964.48853,Aspirin,Abnormal
+51532,1733,Cigna,48775.04569,Lipitor,Inconclusive
+51533,1734,Cigna,21109.36044,Penicillin,Normal
+51534,1735,UnitedHealthcare,47964.49831,Ibuprofen,Abnormal
+51535,1736,Medicare,17544.29102,Penicillin,Abnormal
+51536,1737,Aetna,45811.58091,Paracetamol,Abnormal
+51537,1738,Blue Cross,31820.01527,Lipitor,Abnormal
+51538,1739,Aetna,29063.26619,Ibuprofen,Inconclusive
+51539,1740,Blue Cross,18515.73793,Ibuprofen,Abnormal
+51540,1741,Cigna,39445.07026,Penicillin,Normal
+51541,1742,Blue Cross,4754.22588,Ibuprofen,Inconclusive
+51542,1743,Medicare,43054.80297,Lipitor,Normal
+51543,1744,Blue Cross,48225.8041,Paracetamol,Inconclusive
+51544,1745,UnitedHealthcare,18448.53967,Aspirin,Normal
+51545,1746,Aetna,6406.177232,Lipitor,Inconclusive
+51546,1747,Blue Cross,28958.31266,Penicillin,Normal
+51547,1748,UnitedHealthcare,20670.70363,Paracetamol,Normal
+51548,1749,Aetna,30933.27476,Ibuprofen,Normal
+51549,1750,UnitedHealthcare,20951.77791,Ibuprofen,Abnormal
+51550,1751,Blue Cross,33215.97776,Ibuprofen,Abnormal
+51551,1752,Blue Cross,46504.81821,Aspirin,Normal
+51552,1753,Medicare,21622.5931,Ibuprofen,Inconclusive
+51553,1754,Blue Cross,11114.20462,Lipitor,Inconclusive
+51554,1755,Medicare,21718.19237,Lipitor,Abnormal
+51555,1756,Cigna,11605.19195,Paracetamol,Abnormal
+51556,1757,Aetna,21388.67254,Aspirin,Normal
+51557,1758,UnitedHealthcare,25804.59834,Aspirin,Normal
+51558,1759,Medicare,37907.06425,Penicillin,Inconclusive
+51559,1760,Cigna,13253.75686,Lipitor,Inconclusive
+51560,1761,Blue Cross,11820.11077,Ibuprofen,Inconclusive
+51561,1762,Medicare,43262.89435,Aspirin,Normal
+51562,1763,Blue Cross,42030.88098,Aspirin,Inconclusive
+51563,1764,Cigna,27081.57452,Aspirin,Abnormal
+51564,1765,Medicare,12129.81976,Paracetamol,Inconclusive
+51565,1766,Cigna,44377.8605,Ibuprofen,Abnormal
+51566,1767,Cigna,18031.98064,Paracetamol,Inconclusive
+51567,1768,Aetna,41646.05199,Paracetamol,Normal
+51568,1769,Medicare,28858.72085,Penicillin,Abnormal
+51569,1770,Cigna,8997.032386,Paracetamol,Abnormal
+51570,1771,Aetna,32780.30769,Paracetamol,Abnormal
+51571,1772,Medicare,42492.1126,Lipitor,Normal
+51572,1773,Blue Cross,49126.26668,Ibuprofen,Inconclusive
+51573,1774,Cigna,15289.19474,Aspirin,Normal
+51574,1775,Aetna,52181.83779,Penicillin,Inconclusive
+51575,1776,Aetna,4512.484708,Penicillin,Abnormal
+51576,1777,UnitedHealthcare,8047.798035,Lipitor,Abnormal
+51577,1778,Medicare,37307.01461,Penicillin,Inconclusive
+51578,1779,Aetna,27661.24413,Paracetamol,Inconclusive
+51579,1780,Medicare,30206.87412,Ibuprofen,Inconclusive
+51580,1781,Medicare,15832.56474,Penicillin,Normal
+51581,1782,Blue Cross,34153.15058,Paracetamol,Abnormal
+51582,1783,Aetna,6649.003504,Paracetamol,Normal
+51583,1784,Blue Cross,44393.00135,Penicillin,Inconclusive
+51584,1785,Aetna,27324.56836,Lipitor,Normal
+51585,1786,Blue Cross,43923.04031,Ibuprofen,Abnormal
+51586,1787,UnitedHealthcare,44685.03696,Aspirin,Normal
+51587,1788,Blue Cross,31774.78366,Ibuprofen,Abnormal
+51588,1789,Medicare,48195.83025,Paracetamol,Inconclusive
+51589,1790,Blue Cross,11496.33142,Ibuprofen,Inconclusive
+51590,1791,Cigna,23167.85976,Ibuprofen,Normal
+51591,1792,Cigna,8639.924921,Penicillin,Abnormal
+51592,1793,Aetna,6432.153332,Aspirin,Inconclusive
+51593,1794,Cigna,22387.9243,Penicillin,Inconclusive
+51594,1795,Cigna,17562.86355,Penicillin,Inconclusive
+51595,1796,Blue Cross,25369.62208,Lipitor,Abnormal
+51596,1797,Cigna,44577.89574,Aspirin,Inconclusive
+51597,1798,Aetna,5880.213929,Aspirin,Inconclusive
+51598,1799,Blue Cross,12662.90615,Penicillin,Inconclusive
+51599,1800,Aetna,19126.26631,Penicillin,Inconclusive
+51600,1801,Medicare,18189.85395,Aspirin,Abnormal
+51601,1802,Medicare,22214.36244,Paracetamol,Normal
+51602,1803,UnitedHealthcare,32713.34249,Ibuprofen,Abnormal
+51603,1804,Cigna,12962.31206,Paracetamol,Inconclusive
+51604,1805,Medicare,41422.91397,Paracetamol,Normal
+51605,1806,Aetna,26239.29838,Ibuprofen,Abnormal
+51606,1807,Blue Cross,22143.69085,Aspirin,Inconclusive
+51607,1808,Medicare,44063.00795,Aspirin,Normal
+51608,1809,Medicare,35045.13972,Lipitor,Inconclusive
+51609,1810,Medicare,25624.72866,Ibuprofen,Inconclusive
+51610,1811,UnitedHealthcare,47836.81764,Penicillin,Abnormal
+51611,1812,Aetna,1591.75764,Paracetamol,Normal
+51612,1813,Cigna,23890.55994,Ibuprofen,Inconclusive
+51613,1814,Blue Cross,25983.67095,Aspirin,Abnormal
+51614,1815,UnitedHealthcare,19267.28619,Ibuprofen,Abnormal
+51615,1816,Blue Cross,44859.53146,Paracetamol,Inconclusive
+51616,1817,Blue Cross,42757.45069,Penicillin,Inconclusive
+51617,1818,Aetna,8063.302207,Paracetamol,Normal
+51618,1819,Medicare,40623.26204,Lipitor,Abnormal
+51619,1820,Medicare,23805.10614,Ibuprofen,Normal
+51620,1821,Medicare,44801.89076,Lipitor,Inconclusive
+51621,1822,Blue Cross,7605.929934,Paracetamol,Normal
+51622,1823,UnitedHealthcare,37206.24494,Penicillin,Normal
+51623,1824,UnitedHealthcare,3794.400467,Ibuprofen,Abnormal
+51624,1825,Cigna,9708.662935,Penicillin,Abnormal
+51625,1826,Medicare,42868.12014,Lipitor,Abnormal
+51626,1827,Medicare,10514.18021,Ibuprofen,Inconclusive
+51627,1828,Cigna,7249.707924,Paracetamol,Abnormal
+51628,1829,Cigna,2690.456366,Penicillin,Abnormal
+51629,1830,Medicare,21622.88272,Lipitor,Inconclusive
+51630,1831,Medicare,40671.87329,Aspirin,Normal
+51631,1832,UnitedHealthcare,9160.790304,Penicillin,Abnormal
+51632,1833,Medicare,46663.71371,Penicillin,Normal
+51633,1834,Aetna,18358.65488,Penicillin,Abnormal
+51634,1835,Medicare,43296.33968,Ibuprofen,Normal
+51635,1836,UnitedHealthcare,45968.16608,Lipitor,Abnormal
+51636,1837,Aetna,15689.56786,Aspirin,Abnormal
+51637,1838,Blue Cross,31942.92256,Aspirin,Inconclusive
+51638,1839,Medicare,8950.401219,Aspirin,Inconclusive
+51639,1840,Blue Cross,36816.3471,Lipitor,Abnormal
+51640,1841,Aetna,43147.69164,Penicillin,Inconclusive
+51641,1842,UnitedHealthcare,8777.604988,Penicillin,Normal
+51642,1843,Cigna,8152.699386,Paracetamol,Normal
+51643,1844,UnitedHealthcare,35659.26849,Paracetamol,Abnormal
+51644,1845,Medicare,9659.199268,Lipitor,Abnormal
+51645,1846,Blue Cross,34770.03842,Aspirin,Normal
+51646,1847,Aetna,37787.63977,Penicillin,Abnormal
+51647,1848,Blue Cross,48272.91887,Lipitor,Abnormal
+51648,1849,Blue Cross,15849.67274,Lipitor,Abnormal
+51649,1850,UnitedHealthcare,28491.5656,Ibuprofen,Normal
+51650,1851,Blue Cross,23797.90387,Penicillin,Abnormal
+51651,1852,Medicare,16790.70483,Ibuprofen,Abnormal
+51652,1853,UnitedHealthcare,27668.38277,Penicillin,Inconclusive
+51653,1854,Aetna,13477.60217,Lipitor,Abnormal
+51654,1855,Medicare,42863.07911,Paracetamol,Abnormal
+51655,1856,Medicare,18231.06577,Paracetamol,Normal
+51656,1857,Aetna,12592.65291,Lipitor,Abnormal
+51657,1858,Medicare,20609.66224,Aspirin,Inconclusive
+51658,1859,Aetna,28814.06695,Lipitor,Inconclusive
+51659,1860,Aetna,8602.058984,Aspirin,Normal
+51660,1861,Blue Cross,42031.12851,Ibuprofen,Normal
+51661,1862,Aetna,41050.887,Ibuprofen,Abnormal
+51662,1863,Cigna,15675.03343,Penicillin,Normal
+51663,1864,Cigna,5655.805938,Ibuprofen,Abnormal
+51664,1865,UnitedHealthcare,41128.7212,Lipitor,Inconclusive
+51665,1866,Medicare,23673.92894,Paracetamol,Normal
+51666,1867,UnitedHealthcare,5844.077673,Paracetamol,Inconclusive
+51667,1868,UnitedHealthcare,38825.14852,Penicillin,Normal
+51668,1869,Cigna,31762.07983,Lipitor,Inconclusive
+51669,1870,UnitedHealthcare,24874.7457,Ibuprofen,Normal
+51670,1871,Medicare,49701.85698,Ibuprofen,Normal
+51671,1872,Blue Cross,19554.00805,Ibuprofen,Normal
+51672,1873,Medicare,4537.475704,Ibuprofen,Inconclusive
+51673,1874,UnitedHealthcare,12186.34796,Penicillin,Abnormal
+51674,1875,Medicare,2793.87779,Lipitor,Normal
+51675,1876,UnitedHealthcare,4897.453882,Penicillin,Inconclusive
+51676,1877,UnitedHealthcare,42159.5589,Penicillin,Normal
+51677,1878,Aetna,3470.760033,Lipitor,Abnormal
+51678,1879,Medicare,27484.71168,Ibuprofen,Inconclusive
+51679,1880,Medicare,28531.28508,Paracetamol,Normal
+51680,1881,UnitedHealthcare,49446.56481,Aspirin,Abnormal
+51681,1882,Cigna,18961.0321,Paracetamol,Abnormal
+51682,1883,Cigna,33812.09799,Penicillin,Abnormal
+51683,1884,Cigna,26451.75115,Ibuprofen,Abnormal
+51684,1885,Medicare,24883.02222,Aspirin,Normal
+51685,1886,Blue Cross,15501.65353,Penicillin,Inconclusive
+51686,1887,UnitedHealthcare,40619.35895,Ibuprofen,Inconclusive
+51687,1888,UnitedHealthcare,22261.42347,Penicillin,Abnormal
+51688,1889,Aetna,5144.539918,Aspirin,Inconclusive
+51689,1890,Cigna,38405.34903,Ibuprofen,Abnormal
+51690,1891,UnitedHealthcare,22577.57055,Aspirin,Inconclusive
+51691,1892,Aetna,46965.42397,Paracetamol,Inconclusive
+51692,1893,Aetna,21768.33739,Penicillin,Inconclusive
+51693,1894,Cigna,29083.34116,Aspirin,Inconclusive
+51694,1895,Cigna,18416.92875,Ibuprofen,Abnormal
+51695,1896,UnitedHealthcare,34638.39218,Ibuprofen,Inconclusive
+51696,1897,Aetna,19119.3845,Paracetamol,Abnormal
+51697,1898,Medicare,31097.65051,Lipitor,Normal
+51698,1899,Aetna,15267.30113,Penicillin,Abnormal
+51699,1900,UnitedHealthcare,21792.32569,Aspirin,Inconclusive
+51700,1901,UnitedHealthcare,41443.68251,Aspirin,Inconclusive
+51701,1902,Blue Cross,5849.6398,Aspirin,Normal
+51702,1903,Medicare,7330.475551,Penicillin,Normal
+51703,1904,UnitedHealthcare,40191.72994,Penicillin,Inconclusive
+51704,1905,Medicare,30954.42219,Aspirin,Normal
+51705,1906,Medicare,23537.74134,Paracetamol,Normal
+51706,1907,Aetna,33653.65488,Penicillin,Normal
+51707,1908,Aetna,31419.29195,Penicillin,Abnormal
+51708,1909,Medicare,2669.745633,Ibuprofen,Inconclusive
+51709,1910,Cigna,40136.96818,Aspirin,Abnormal
+51710,1911,Cigna,43722.60055,Penicillin,Normal
+51711,1912,Blue Cross,44356.30156,Ibuprofen,Abnormal
+51712,1913,Medicare,14415.58314,Aspirin,Inconclusive
+51713,1914,UnitedHealthcare,47596.68169,Aspirin,Abnormal
+51714,1915,Cigna,31911.30187,Ibuprofen,Normal
+51715,1916,Blue Cross,38598.4753,Aspirin,Inconclusive
+51716,1917,Medicare,9508.082553,Lipitor,Inconclusive
+51717,1918,Medicare,30538.20444,Ibuprofen,Inconclusive
+51718,1919,Medicare,21770.01411,Aspirin,Inconclusive
+51719,1920,Aetna,2500.681593,Aspirin,Inconclusive
+51720,1921,Blue Cross,3767.643805,Penicillin,Abnormal
+51721,1922,Blue Cross,46745.14632,Lipitor,Normal
+51722,1923,Medicare,14274.97058,Paracetamol,Inconclusive
+51723,1924,UnitedHealthcare,5921.604855,Aspirin,Normal
+51724,1925,UnitedHealthcare,38023.74212,Paracetamol,Abnormal
+51725,1926,Aetna,36715.05057,Lipitor,Abnormal
+51726,1927,Aetna,12932.23974,Ibuprofen,Abnormal
+51727,1928,UnitedHealthcare,12239.5399,Ibuprofen,Normal
+51728,1929,Aetna,35953.45188,Paracetamol,Normal
+51729,1930,Cigna,23025.83166,Lipitor,Inconclusive
+51730,1931,Medicare,39143.6012,Lipitor,Abnormal
+51731,1932,Medicare,20493.74591,Lipitor,Normal
+51732,1933,Medicare,21505.42107,Ibuprofen,Normal
+51733,1934,Cigna,30096.24825,Paracetamol,Abnormal
+51734,1935,Medicare,36755.29333,Penicillin,Normal
+51735,1936,Aetna,26813.04979,Paracetamol,Abnormal
+51736,1937,UnitedHealthcare,22543.59403,Ibuprofen,Normal
+51737,1938,Blue Cross,20891.35228,Ibuprofen,Inconclusive
+51738,1939,Cigna,27487.00274,Aspirin,Normal
+51739,1940,Medicare,46252.36468,Aspirin,Inconclusive
+51740,1941,UnitedHealthcare,32442.39631,Aspirin,Abnormal
+51741,1942,UnitedHealthcare,11090.34356,Aspirin,Abnormal
+51742,1943,Blue Cross,14361.0863,Penicillin,Inconclusive
+51743,1944,Cigna,9425.076008,Penicillin,Inconclusive
+51744,1945,Aetna,41454.67753,Penicillin,Abnormal
+51745,1946,Medicare,9955.441428,Ibuprofen,Abnormal
+51746,1947,Aetna,47191.77368,Penicillin,Inconclusive
+51747,1948,Medicare,32729.67516,Lipitor,Inconclusive
+51748,1949,Cigna,51146.16784,Penicillin,Abnormal
+51749,1950,UnitedHealthcare,30486.60731,Penicillin,Normal
+51750,1951,Cigna,38497.74184,Lipitor,Inconclusive
+51751,1952,Cigna,45692.90265,Paracetamol,Abnormal
+51752,1953,Cigna,2948.54579,Paracetamol,Inconclusive
+51753,1954,Medicare,31569.87868,Lipitor,Normal
+51754,1955,Blue Cross,33538.04095,Lipitor,Inconclusive
+51755,1956,Cigna,9856.057304,Penicillin,Abnormal
+51756,1957,Blue Cross,45420.98623,Lipitor,Abnormal
+51757,1958,Aetna,24641.53194,Lipitor,Inconclusive
+51758,1959,Aetna,18801.51049,Penicillin,Abnormal
+51759,1960,Aetna,24500.18701,Penicillin,Inconclusive
+51760,1961,Aetna,16473.37372,Paracetamol,Inconclusive
+51761,1962,Medicare,24175.18814,Ibuprofen,Inconclusive
+51762,1963,Aetna,11064.02826,Ibuprofen,Abnormal
+51763,1964,Aetna,50713.56222,Ibuprofen,Inconclusive
+51764,1965,Blue Cross,40850.92488,Aspirin,Abnormal
+51765,1966,Cigna,6407.901189,Ibuprofen,Inconclusive
+51766,1967,Aetna,25595.0698,Ibuprofen,Abnormal
+51767,1968,Blue Cross,34566.57064,Penicillin,Normal
+51768,1969,Blue Cross,25784.56705,Ibuprofen,Inconclusive
+51769,1970,Aetna,33345.58047,Paracetamol,Abnormal
+51770,1971,Cigna,48615.35286,Aspirin,Abnormal
+51771,1972,Cigna,36572.08438,Ibuprofen,Normal
+51772,1973,Cigna,32086.97582,Paracetamol,Inconclusive
+51773,1974,Aetna,44276.41742,Aspirin,Normal
+51774,1975,Blue Cross,29846.14585,Lipitor,Abnormal
+51775,1976,Aetna,1398.876462,Ibuprofen,Inconclusive
+51776,1977,Medicare,9868.006142,Ibuprofen,Normal
+51777,1978,Cigna,2952.611882,Paracetamol,Normal
+51778,1979,Cigna,9436.3456,Aspirin,Normal
+51779,1980,Cigna,5663.999468,Penicillin,Normal
+51780,1981,Cigna,7231.67357,Lipitor,Inconclusive
+51781,1982,Blue Cross,25344.19817,Aspirin,Abnormal
+51782,1983,Blue Cross,22456.62483,Ibuprofen,Inconclusive
+51783,1984,Aetna,2473.470748,Ibuprofen,Abnormal
+51784,1985,UnitedHealthcare,10484.92262,Aspirin,Normal
+51785,1986,Medicare,14697.45643,Aspirin,Inconclusive
+51786,1987,Blue Cross,13672.83829,Ibuprofen,Normal
+51787,1988,Aetna,41463.83544,Aspirin,Normal
+51788,1989,Cigna,7459.099357,Ibuprofen,Normal
+51789,1990,UnitedHealthcare,28441.89039,Ibuprofen,Abnormal
+51790,1991,Aetna,28180.8134,Ibuprofen,Abnormal
+51791,1992,Blue Cross,38313.83662,Aspirin,Inconclusive
+51792,1993,Medicare,10706.53919,Penicillin,Normal
+51793,1994,Aetna,39003.98947,Penicillin,Normal
+51794,1995,Blue Cross,6444.732053,Ibuprofen,Normal
+51795,1996,Cigna,9959.980044,Ibuprofen,Inconclusive
+51796,1997,UnitedHealthcare,37053.67375,Lipitor,Normal
+51797,1998,Medicare,40273.79569,Aspirin,Inconclusive
+51798,1999,Blue Cross,33437.44845,Paracetamol,Normal
+51799,2000,Blue Cross,38938.72356,Lipitor,Normal
+51800,2001,UnitedHealthcare,40860.81139,Ibuprofen,Inconclusive
+51801,2002,Medicare,26217.09265,Ibuprofen,Abnormal
+51802,2003,Medicare,37519.01519,Lipitor,Normal
+51803,2004,Cigna,36754.77785,Ibuprofen,Normal
+51804,2005,Medicare,25261.17887,Lipitor,Normal
+51805,2006,UnitedHealthcare,13325.46603,Lipitor,Abnormal
+51806,2007,Blue Cross,5333.245583,Penicillin,Abnormal
+51807,2008,Blue Cross,22317.68097,Lipitor,Inconclusive
+51808,2009,Blue Cross,43686.8945,Ibuprofen,Normal
+51809,2010,Cigna,9274.886465,Penicillin,Normal
+51810,2011,Aetna,7198.044712,Ibuprofen,Abnormal
+51811,2012,UnitedHealthcare,26379.36885,Paracetamol,Normal
+51812,2013,Medicare,4844.980587,Ibuprofen,Inconclusive
+51813,2014,UnitedHealthcare,28949.17386,Lipitor,Inconclusive
+51814,2015,UnitedHealthcare,40313.3734,Penicillin,Inconclusive
+51815,2016,UnitedHealthcare,48115.63845,Lipitor,Abnormal
+51816,2017,UnitedHealthcare,17011.7825,Lipitor,Abnormal
+51817,2018,Aetna,41515.2593,Aspirin,Inconclusive
+51818,2019,Cigna,28147.86644,Paracetamol,Abnormal
+51819,2020,Aetna,13244.478,Aspirin,Normal
+51820,2021,Blue Cross,12448.68852,Paracetamol,Normal
+51821,2022,Blue Cross,6904.114295,Ibuprofen,Inconclusive
+51822,2023,UnitedHealthcare,42472.25353,Penicillin,Inconclusive
+51823,2024,UnitedHealthcare,21305.51634,Aspirin,Abnormal
+51824,2025,Blue Cross,20825.72498,Penicillin,Abnormal
+51825,2026,Aetna,43663.8782,Paracetamol,Abnormal
+51826,2027,UnitedHealthcare,28478.53759,Paracetamol,Normal
+51827,2028,Medicare,13091.80211,Penicillin,Abnormal
+51828,2029,Medicare,5164.53633,Penicillin,Abnormal
+51829,2030,Blue Cross,20762.0159,Ibuprofen,Abnormal
+51830,2031,Blue Cross,35543.06753,Lipitor,Abnormal
+51831,2032,Blue Cross,36334.02035,Lipitor,Abnormal
+51832,2033,Aetna,22990.65249,Aspirin,Abnormal
+51833,2034,Cigna,4241.391708,Paracetamol,Abnormal
+51834,2035,Aetna,49.45011677,Lipitor,Abnormal
+51835,2036,Cigna,48848.41454,Ibuprofen,Inconclusive
+51836,2037,UnitedHealthcare,1077.169681,Lipitor,Abnormal
+51837,2038,Aetna,47906.00901,Penicillin,Inconclusive
+51838,2039,UnitedHealthcare,25098.25044,Penicillin,Inconclusive
+51839,2040,Aetna,15860.36093,Aspirin,Abnormal
+51840,2041,Aetna,25442.61591,Penicillin,Normal
+51841,2042,Blue Cross,37989.19602,Aspirin,Inconclusive
+51842,2043,UnitedHealthcare,671.1252299,Aspirin,Inconclusive
+51843,2044,Aetna,15102.95544,Penicillin,Abnormal
+51844,2045,Medicare,19641.01271,Lipitor,Normal
+51845,2046,Aetna,35776.63707,Lipitor,Abnormal
+51846,2047,Aetna,40841.27673,Penicillin,Abnormal
+51847,2048,Blue Cross,700.5950763,Aspirin,Normal
+51848,2049,Cigna,50404.2821,Aspirin,Normal
+51849,2050,Aetna,6918.301291,Ibuprofen,Inconclusive
+51850,2051,Blue Cross,34011.54429,Lipitor,Abnormal
+51851,2052,UnitedHealthcare,46772.76882,Penicillin,Inconclusive
+51852,2053,Aetna,36080.32947,Penicillin,Abnormal
+51853,2054,Aetna,8797.409413,Aspirin,Inconclusive
+51854,2055,Blue Cross,23502.45958,Paracetamol,Normal
+51855,2056,UnitedHealthcare,15483.38568,Paracetamol,Normal
+51856,2057,Medicare,18683.11857,Penicillin,Normal
+51857,2058,Cigna,43119.10634,Paracetamol,Normal
+51858,2059,UnitedHealthcare,33779.25833,Penicillin,Normal
+51859,2060,Medicare,28319.53221,Lipitor,Normal
+51860,2061,Aetna,2914.023503,Aspirin,Inconclusive
+51861,2062,UnitedHealthcare,7916.088601,Penicillin,Normal
+51862,2063,Aetna,30372.44544,Paracetamol,Normal
+51863,2064,Blue Cross,45267.06263,Aspirin,Normal
+51864,2065,Cigna,12638.05131,Ibuprofen,Normal
+51865,2066,Cigna,30789.00666,Ibuprofen,Abnormal
+51866,2067,Cigna,36556.51188,Aspirin,Inconclusive
+51867,2068,UnitedHealthcare,15579.66913,Aspirin,Normal
+51868,2069,Medicare,29672.11494,Lipitor,Abnormal
+51869,2070,Medicare,20548.75826,Lipitor,Normal
+51870,2071,Medicare,48503.28984,Ibuprofen,Inconclusive
+51871,2072,UnitedHealthcare,22247.43748,Penicillin,Normal
+51872,2073,Blue Cross,37153.37974,Aspirin,Abnormal
+51873,2074,Aetna,18620.84905,Lipitor,Normal
+51874,2075,Medicare,13261.05989,Aspirin,Abnormal
+51875,2076,Blue Cross,10648.1142,Lipitor,Normal
+51876,2077,UnitedHealthcare,37629.0333,Aspirin,Inconclusive
+51877,2078,Medicare,34092.48329,Aspirin,Inconclusive
+51878,2079,Medicare,10768.3088,Ibuprofen,Abnormal
+51879,2080,Cigna,44076.20442,Lipitor,Inconclusive
+51880,2081,Blue Cross,15170.33697,Penicillin,Abnormal
+51881,2082,Cigna,7703.471946,Lipitor,Inconclusive
+51882,2083,Blue Cross,24768.45653,Paracetamol,Inconclusive
+51883,2084,Cigna,671.5270284,Aspirin,Inconclusive
+51884,2085,Medicare,49553.13589,Aspirin,Normal
+51885,2086,UnitedHealthcare,28035.93783,Penicillin,Normal
+51886,2087,Cigna,51059.7278,Penicillin,Abnormal
+51887,2088,Medicare,19737.20011,Ibuprofen,Normal
+51888,2089,Blue Cross,41982.11019,Ibuprofen,Inconclusive
+51889,2090,Cigna,33810.04466,Aspirin,Inconclusive
+51890,2091,UnitedHealthcare,27620.76472,Ibuprofen,Abnormal
+51891,2092,UnitedHealthcare,16424.03168,Paracetamol,Inconclusive
+51892,2093,Cigna,32786.66923,Penicillin,Normal
+51893,2094,Aetna,45832.83525,Ibuprofen,Inconclusive
+51894,2095,Medicare,29441.69133,Lipitor,Abnormal
+51895,2096,Cigna,17172.00988,Lipitor,Normal
+51896,2097,Cigna,21570.28981,Ibuprofen,Abnormal
+51897,2098,Aetna,19451.77912,Paracetamol,Inconclusive
+51898,2099,UnitedHealthcare,14551.8803,Aspirin,Inconclusive
+51899,2100,UnitedHealthcare,12333.46934,Lipitor,Abnormal
+51900,2101,Cigna,4288.820713,Lipitor,Normal
+51901,2102,UnitedHealthcare,11904.52199,Aspirin,Abnormal
+51902,2103,Medicare,9988.19983,Aspirin,Inconclusive
+51903,2104,Medicare,12060.10396,Paracetamol,Inconclusive
+51904,2105,UnitedHealthcare,48887.06052,Paracetamol,Inconclusive
+51905,2106,Cigna,22992.30585,Paracetamol,Inconclusive
+51906,2107,Aetna,37516.60233,Penicillin,Abnormal
+51907,2108,UnitedHealthcare,32798.19564,Paracetamol,Normal
+51908,2109,Aetna,34338.86136,Lipitor,Normal
+51909,2110,Cigna,44231.80392,Ibuprofen,Abnormal
+51910,2111,UnitedHealthcare,35976.3586,Lipitor,Normal
+51911,2112,Blue Cross,31693.90079,Paracetamol,Inconclusive
+51912,2113,Aetna,31781.02204,Penicillin,Inconclusive
+51913,2114,UnitedHealthcare,20713.73723,Ibuprofen,Normal
+51914,2115,Blue Cross,45217.8969,Penicillin,Normal
+51915,2116,Blue Cross,49458.49826,Aspirin,Inconclusive
+51916,2117,Blue Cross,32140.23572,Paracetamol,Normal
+51917,2118,Cigna,17591.45211,Lipitor,Inconclusive
+51918,2119,Blue Cross,33999.22982,Aspirin,Abnormal
+51919,2120,UnitedHealthcare,28766.37772,Penicillin,Normal
+51920,2121,Cigna,50437.74622,Ibuprofen,Inconclusive
+51921,2122,Aetna,43862.61935,Penicillin,Abnormal
+51922,2123,Medicare,29373.75611,Aspirin,Inconclusive
+51923,2124,Blue Cross,19201.76926,Ibuprofen,Abnormal
+51924,2125,Blue Cross,29015.93307,Ibuprofen,Abnormal
+51925,2126,UnitedHealthcare,45299.97717,Penicillin,Normal
+51926,2127,Medicare,47449.61654,Ibuprofen,Inconclusive
+51927,2128,Medicare,30133.23541,Aspirin,Normal
+51928,2129,Aetna,29133.32203,Penicillin,Normal
+51929,2130,Blue Cross,34264.86548,Paracetamol,Inconclusive
+51930,2131,Blue Cross,21447.55936,Lipitor,Inconclusive
+51931,2132,Blue Cross,34508.72032,Penicillin,Abnormal
+51932,2133,Cigna,45697.77858,Penicillin,Inconclusive
+51933,2134,Aetna,31415.6936,Penicillin,Abnormal
+51934,2135,UnitedHealthcare,13690.90035,Penicillin,Normal
+51935,2136,Medicare,39494.05482,Ibuprofen,Inconclusive
+51936,2137,Aetna,34898.35906,Penicillin,Inconclusive
+51937,2138,Cigna,50658.52882,Lipitor,Abnormal
+51938,2139,UnitedHealthcare,30881.35943,Penicillin,Inconclusive
+51939,2140,Medicare,12635.80537,Paracetamol,Normal
+51940,2141,UnitedHealthcare,19596.91339,Aspirin,Abnormal
+51941,2142,Aetna,36340.42685,Lipitor,Normal
+51942,2143,Blue Cross,18387.26696,Penicillin,Normal
+51943,2144,Medicare,32731.72422,Lipitor,Normal
+51944,2145,Cigna,49407.78284,Aspirin,Abnormal
+51945,2146,Cigna,35624.9655,Paracetamol,Normal
+51946,2147,Medicare,34162.48481,Ibuprofen,Inconclusive
+51947,2148,Aetna,699.9481082,Lipitor,Inconclusive
+51948,2149,Medicare,16524.22309,Penicillin,Abnormal
+51949,2150,Blue Cross,13680.35337,Ibuprofen,Abnormal
+51950,2151,Cigna,38122.92899,Ibuprofen,Inconclusive
+51951,2152,Cigna,20545.93935,Paracetamol,Normal
+51952,2153,Blue Cross,40408.88181,Penicillin,Inconclusive
+51953,2154,Cigna,14209.76005,Aspirin,Normal
+51954,2155,UnitedHealthcare,46605.05276,Paracetamol,Inconclusive
+51955,2156,UnitedHealthcare,25710.73589,Aspirin,Normal
+51956,2157,Medicare,23031.24952,Ibuprofen,Abnormal
+51957,2158,UnitedHealthcare,9588.947221,Ibuprofen,Inconclusive
+51958,2159,UnitedHealthcare,2538.506115,Aspirin,Inconclusive
+51959,2160,Aetna,26386.674,Ibuprofen,Abnormal
+51960,2161,Cigna,35006.01588,Lipitor,Abnormal
+51961,2162,Blue Cross,49100.99611,Penicillin,Abnormal
+51962,2163,Blue Cross,32474.90349,Paracetamol,Abnormal
+51963,2164,Cigna,47894.88071,Paracetamol,Abnormal
+51964,2165,Medicare,48106.41237,Paracetamol,Inconclusive
+51965,2166,Aetna,38755.11345,Paracetamol,Abnormal
+51966,2167,Aetna,31269.47761,Aspirin,Inconclusive
+51967,2168,Medicare,49400.21403,Penicillin,Normal
+51968,2169,Aetna,1779.472959,Ibuprofen,Inconclusive
+51969,2170,UnitedHealthcare,46237.97576,Ibuprofen,Normal
+51970,2171,UnitedHealthcare,21009.20153,Penicillin,Normal
+51971,2172,Blue Cross,40406.8723,Lipitor,Abnormal
+51972,2173,Medicare,24490.01877,Paracetamol,Inconclusive
+51973,2174,Cigna,36067.82191,Paracetamol,Inconclusive
+51974,2175,UnitedHealthcare,20274.97082,Aspirin,Abnormal
+51975,2176,Aetna,30964.35399,Penicillin,Normal
+51976,2177,Cigna,34318.34646,Aspirin,Inconclusive
+51977,2178,Blue Cross,28312.93662,Aspirin,Abnormal
+51978,2179,Cigna,26527.5573,Penicillin,Inconclusive
+51979,2180,Medicare,34830.84359,Penicillin,Abnormal
+51980,2181,Cigna,23698.70855,Ibuprofen,Normal
+51981,2182,UnitedHealthcare,27139.5411,Penicillin,Normal
+51982,2183,Cigna,45079.61828,Ibuprofen,Abnormal
+51983,2184,UnitedHealthcare,47408.57772,Aspirin,Normal
+51984,2185,Aetna,38160.74487,Penicillin,Abnormal
+51985,2186,Blue Cross,8976.398189,Aspirin,Inconclusive
+51986,2187,Medicare,3356.482939,Lipitor,Abnormal
+51987,2188,Aetna,915.2723222,Aspirin,Normal
+51988,2189,Blue Cross,26138.88044,Paracetamol,Abnormal
+51989,2190,Blue Cross,9573.385549,Penicillin,Abnormal
+51990,2191,Medicare,5264.177348,Lipitor,Abnormal
+51991,2192,Blue Cross,804.2447439,Penicillin,Normal
+51992,2193,UnitedHealthcare,13386.35206,Lipitor,Inconclusive
+51993,2194,Blue Cross,21528.26076,Penicillin,Normal
+51994,2195,Cigna,10653.46654,Lipitor,Abnormal
+51995,2196,UnitedHealthcare,44407.34325,Paracetamol,Abnormal
+51996,2197,UnitedHealthcare,26686.19849,Aspirin,Normal
+51997,2198,Aetna,38160.72482,Aspirin,Normal
+51998,2199,Medicare,35726.30454,Paracetamol,Inconclusive
+51999,2200,Medicare,42345.63911,Ibuprofen,Abnormal

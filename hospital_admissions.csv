@@ -1,0 +1,2001 @@
+Admission Id,Patient Id,Diagnosis,Admission Date,Discharge Date,Doctor,Hospital,Room Number,Admission Type
+201,1001,Cancer,2024-01-31,2024-02-02,Matthew Smith,Sons and Miller,328,Urgent
+202,1002,Obesity,2019-08-20,2019-08-26,Samantha Davies,Kim Inc,265,Emergency
+203,1003,Obesity,2022-09-22,2022-10-07,Tiffany Mitchell,Cook PLC,205,Emergency
+204,1004,Diabetes,2020-11-18,2020-12-18,Kevin Wells,"Hernandez Rogers and Vang,",450,Elective
+205,1005,Cancer,2022-09-19,2022-10-09,Kathleen Hanna,White-White,458,Urgent
+206,1006,Asthma,2023-12-20,2023-12-24,Taylor Newton,Nunez-Humphrey,389,Urgent
+207,1007,Diabetes,2020-11-03,2020-11-15,Kelly Olson,Group Middleton,389,Emergency
+208,1008,Cancer,2021-12-28,2022-01-07,Suzanne Thomas,"Powell Robinson and Valdez,",277,Emergency
+209,1009,Asthma,2020-07-01,2020-07-14,Daniel Ferguson,Sons Rich and,316,Elective
+210,1010,Cancer,2021-05-23,2021-06-22,Heather Day,Padilla-Walker,249,Elective
+211,1011,Cancer,2020-04-19,2020-04-22,John Duncan,Schaefer-Porter,394,Urgent
+212,1012,Hypertension,2023-08-13,2023-09-05,Douglas Mayo,Lyons-Blair,288,Urgent
+213,1013,Diabetes,2019-12-12,2019-12-28,Kenneth Fletcher,"Powers Miller, and Flores",134,Emergency
+214,1014,Asthma,2020-05-22,2020-06-19,Theresa Freeman,Rivera-Gutierrez,309,Urgent
+215,1015,Cancer,2021-10-08,2021-10-13,Roberta Stewart,Morris-Arellano,182,Urgent
+216,1016,Obesity,2023-01-01,2023-01-11,Maria Dougherty,Cline-Williams,465,Elective
+217,1017,Arthritis,2020-06-23,2020-07-14,Erica Spencer,Cervantes-Wells,114,Elective
+218,1018,Obesity,2020-03-08,2020-04-02,Justin Kim,"Torres, and Harrison Jones",449,Urgent
+219,1019,Hypertension,2021-03-04,2021-03-14,Justin Moore Jr.,Houston PLC,260,Elective
+220,1020,Asthma,2022-11-15,2022-11-22,Denise Galloway,Hammond Ltd,465,Elective
+221,1021,Asthma,2023-06-28,2023-07-02,Krista Smith,Jones LLC,115,Elective
+222,1022,Asthma,2020-01-21,2020-02-09,Gregory Smith,Williams-Davis,295,Urgent
+223,1023,Arthritis,2022-05-12,2022-06-10,Vanessa Newton,Clark-Mayo,327,Urgent
+224,1024,Asthma,2021-08-02,2021-08-12,Donna Martinez MD,and Sons Smith,119,Urgent
+225,1025,Hypertension,2020-05-15,2020-06-08,Stephanie Kramer,Wilson Group,109,Emergency
+226,1026,Obesity,2020-05-15,2020-05-20,Angela Contreras,Garner-Bowman,162,Urgent
+227,1027,Asthma,2023-12-23,2024-01-19,Wendy Glenn,"Brown, and Jones Weaver",401,Elective
+228,1028,Diabetes,2022-06-21,2022-06-30,James Ellis,Serrano-Dixon,157,Emergency
+229,1029,Hypertension,2021-01-03,2021-01-16,Jared Bruce Jr.,Gardner-Miller,223,Emergency
+230,1030,Hypertension,2023-10-03,2023-10-12,Brandy Mitchell,Guerrero-Boone,293,Elective
+231,1031,Asthma,2019-08-18,2019-09-01,Jacob Huynh,Hart Ltd,371,Urgent
+232,1032,Arthritis,2019-11-03,2019-11-29,Kristina Frazier,Cruz-Santiago,108,Urgent
+233,1033,Arthritis,2023-05-18,2023-06-15,John Hartman,Group Duncan,245,Elective
+234,1034,Cancer,2023-05-24,2023-06-03,Heather Garcia,Lopez-Phillips,494,Elective
+235,1035,Diabetes,2020-01-17,2020-02-10,Lynn Young,Poole Inc,285,Emergency
+236,1036,Asthma,2021-01-07,2021-01-26,Emma Allison,Sons and Cox,228,Elective
+237,1037,Diabetes,2019-10-14,2019-10-19,Laura Myers,LLC Martin,481,Urgent
+238,1038,Hypertension,2021-12-19,2022-01-16,Travis Parsons,Espinoza-Stone,212,Urgent
+239,1039,Diabetes,2022-03-12,2022-03-29,Christine Johnson,"and Garcia Morris Cunningham,",113,Emergency
+240,1040,Obesity,2021-01-17,2021-01-29,Emily Taylor,Walton-Meyer,272,Urgent
+241,1041,Hypertension,2021-09-15,2021-10-05,William Reynolds,PLC Young,478,Emergency
+242,1042,Hypertension,2020-01-27,2020-02-09,Jennifer Carter,Meadows Group,196,Urgent
+243,1043,Asthma,2022-06-24,2022-07-18,Matthew Thomas,"and Howell Brooks, Rogers",418,Elective
+244,1044,Obesity,2021-06-09,2021-07-01,Mary Logan,"and Mcclure White Boone,",410,Urgent
+245,1045,Cancer,2020-08-23,2020-09-08,Kristin Martinez,"Gates Brown, and Stuart",328,Urgent
+246,1046,Cancer,2022-10-12,2022-11-02,Daniel Murphy,Group Armstrong,300,Emergency
+247,1047,Hypertension,2021-12-01,2021-12-09,Emily Patterson,Ltd Schwartz,211,Elective
+248,1048,Diabetes,2020-05-04,2020-05-13,Heather Smith,Nelson-Phillips,413,Urgent
+249,1049,Hypertension,2023-09-09,2023-09-23,John Smith,"Knight and Nguyen, Riggs",157,Urgent
+250,1050,Asthma,2019-07-19,2019-07-29,Cameron Young,Lopez PLC,138,Urgent
+251,1051,Hypertension,2024-04-05,2024-04-22,Vicki Nguyen,"Fernandez and Phillips, Singh",456,Emergency
+252,1052,Cancer,2019-06-15,2019-07-05,Mary Moss,Beck-Galloway,234,Emergency
+253,1053,Cancer,2022-10-29,2022-11-20,Alexander Garcia,"Decker Glover, and Christensen",492,Urgent
+254,1054,Obesity,2022-04-08,2022-04-13,Patrick Burns,"Nelson Walker Myers, and",180,Elective
+255,1055,Asthma,2023-08-17,2023-09-11,Kayla Powers,Mitchell-Navarro,250,Elective
+256,1056,Hypertension,2023-11-05,2023-11-07,Julia Cox,Group Delgado,296,Emergency
+257,1057,Cancer,2023-04-09,2023-04-21,Penny Pruitt,"and Montes Graves, Thomas",330,Emergency
+258,1058,Hypertension,2022-09-21,2022-09-25,Mrs. Lori Hurst PhD,Hall-Bentley,405,Emergency
+259,1059,Cancer,2021-01-21,2021-02-06,Stephen Carr,Taylor-Nguyen,300,Urgent
+260,1060,Hypertension,2020-07-10,2020-07-20,Jacob Daniel,Hunter-Grant,306,Elective
+261,1061,Obesity,2019-11-06,2019-11-22,Tyler Braun,Miller-Lawson,333,Elective
+262,1062,Asthma,2024-04-07,2024-05-04,Cindy Ellis,Scott-Kelly,244,Emergency
+263,1063,Cancer,2022-07-06,2022-07-18,Megan Hahn,"Moss and Ferguson, Baker",325,Emergency
+264,1064,Hypertension,2022-08-03,2022-08-10,Eric Kelly,"and Mason Smith Chase,",113,Elective
+265,1065,Hypertension,2020-05-08,2020-06-01,Jennifer Larson,"Khan, and Rodriguez Fischer",378,Emergency
+266,1066,Cancer,2019-12-09,2019-12-21,William Hess,Sons Watson and,468,Urgent
+267,1067,Diabetes,2019-11-21,2019-12-08,Patricia Dunn,Rhodes-Carey,368,Emergency
+268,1068,Hypertension,2023-01-07,2023-01-27,Jack Jackson,Bullock-Ramsey,263,Elective
+269,1069,Diabetes,2024-02-06,2024-02-10,Jonathan Drake,"Clark Brown, and Myers",489,Emergency
+270,1070,Arthritis,2020-01-30,2020-02-12,Ian Benitez,"Jackson and Lane, Dillon",241,Elective
+271,1071,Cancer,2022-10-24,2022-11-07,Jamie Baker,"Turner Cook, Banks and",231,Urgent
+272,1072,Obesity,2022-01-09,2022-01-15,Erika Jackson,"Miles, and Weaver Hudson",377,Emergency
+273,1073,Cancer,2023-12-28,2024-01-02,Amanda Garcia,Evans Ltd,407,Emergency
+274,1074,Diabetes,2021-09-16,2021-10-14,Raven Wong,Sons and Schaefer,263,Urgent
+275,1075,Arthritis,2023-07-24,2023-08-11,Cynthia Scott,Sons Hodges and,135,Elective
+276,1076,Arthritis,2021-11-13,2021-12-07,Mark Padilla,Simpson-Mccall,131,Emergency
+277,1077,Arthritis,2023-10-11,2023-10-27,Julie Ramirez,"Lin Thompson Wells, and",102,Urgent
+278,1078,Diabetes,2021-01-30,2021-02-04,Jacob Rich,Jones-Scott,249,Emergency
+279,1079,Arthritis,2021-11-21,2021-12-05,Mark Hartman Jr.,Howe-Kelly,255,Emergency
+280,1080,Cancer,2024-03-02,2024-03-26,Timothy Baker,and Sons Reyes,422,Urgent
+281,1081,Arthritis,2020-12-04,2020-12-08,Lori Sanchez,Shaw-Young,320,Emergency
+282,1082,Hypertension,2020-08-26,2020-08-27,Connie Boyd,Inc Skinner,134,Urgent
+283,1083,Diabetes,2023-11-12,2023-12-12,James Tucker,Clark-Johnson,255,Elective
+284,1084,Obesity,2020-05-30,2020-06-14,Juan Acevedo,Perez and Sons,410,Emergency
+285,1085,Asthma,2023-05-12,2023-06-10,Julie Finley,Kemp LLC,273,Emergency
+286,1086,Cancer,2022-07-07,2022-07-23,Miguel Parker,LLC Dixon,395,Emergency
+287,1087,Asthma,2020-09-24,2020-10-08,Jermaine Peters,"and Morales Jennings Cook,",152,Emergency
+288,1088,Arthritis,2023-08-19,2023-08-25,Lisa Edwards,Group Hood,321,Emergency
+289,1089,Cancer,2023-05-16,2023-06-01,Matthew Walker,Lindsey Inc,428,Elective
+290,1090,Hypertension,2022-08-22,2022-09-07,Gregory Hansen,Ltd Wang,482,Elective
+291,1091,Cancer,2022-06-17,2022-06-28,Jessica Cruz,Inc Ford,268,Elective
+292,1092,Diabetes,2022-11-05,2022-11-25,Robert Salazar,Dean-Hawkins,120,Emergency
+293,1093,Diabetes,2021-09-10,2021-09-18,Kyle Patterson,Walter PLC,318,Elective
+294,1094,Asthma,2022-09-06,2022-09-27,John Summers,Sons Horn and,162,Urgent
+295,1095,Diabetes,2021-04-17,2021-05-10,Scott Grant,"Powell Ward, and Mercado",428,Elective
+296,1096,Hypertension,2019-08-19,2019-08-26,David Ruiz,James Ltd,144,Elective
+297,1097,Diabetes,2024-03-24,2024-04-14,Kyle Smith,Kemp-Munoz,226,Elective
+298,1098,Diabetes,2022-12-10,2022-12-31,Jason Price,Henderson-Taylor,459,Elective
+299,1099,Cancer,2022-09-14,2022-09-18,Stephanie Clements,"Parsons, Hartman Martinez and",208,Elective
+300,1100,Asthma,2022-10-18,2022-11-11,Steven James,Luna Inc,227,Elective
+301,1101,Arthritis,2021-11-13,2021-11-21,Jeremiah Wolf,"Hernandez, Ritter and Huffman",115,Elective
+302,1102,Diabetes,2022-07-08,2022-07-25,Roberto Petersen,Reed LLC,402,Emergency
+303,1103,Diabetes,2023-06-25,2023-07-11,Christina Hammond,Thompson-Walker,442,Urgent
+304,1104,Diabetes,2019-07-09,2019-08-05,Patricia Colon,Group Nguyen,418,Elective
+305,1105,Arthritis,2021-05-14,2021-06-03,Dominic Mitchell,Newton-White,425,Emergency
+306,1106,Cancer,2024-01-15,2024-02-07,Wendy Davis,Ltd Thomas,373,Elective
+307,1107,Obesity,2019-09-30,2019-10-15,Daniel Carson,"Pierce Ward, Torres and",290,Elective
+308,1108,Arthritis,2021-03-05,2021-03-20,Erin Henderson MD,"Evans and Hall Schneider,",361,Emergency
+309,1109,Hypertension,2021-05-14,2021-06-06,Christopher Butler,Stout-Brown,251,Elective
+310,1110,Cancer,2023-06-08,2023-07-05,Samuel Robles,Cruz Ltd,231,Elective
+311,1111,Asthma,2022-05-13,2022-05-20,Benjamin Webb,Stewart Sons and,212,Elective
+312,1112,Arthritis,2022-09-22,2022-10-14,Krystal Fox,"Hall Roberts and Duarte,",440,Emergency
+313,1113,Hypertension,2023-08-25,2023-09-18,Bruce Garrett,Ramirez-Robinson,414,Urgent
+314,1114,Obesity,2019-06-02,2019-06-04,Jonathan Watson,"Garcia, and Bishop Hernandez",424,Emergency
+315,1115,Hypertension,2021-11-19,2021-12-12,Christopher Guerra,"and Brown Oneal, Shah",307,Elective
+316,1116,Asthma,2019-12-02,2019-12-13,Steven Adams,Group White,476,Elective
+317,1117,Cancer,2020-08-21,2020-09-06,Victoria Patel,"Hughes and Erickson, Anderson",388,Elective
+318,1118,Asthma,2021-02-12,2021-03-11,Louis Bell,Lane-Kelly,326,Elective
+319,1119,Diabetes,2024-01-13,2024-01-22,Michael Baker,Cox-Hester,394,Urgent
+320,1120,Arthritis,2021-12-26,2022-01-12,Douglas Fleming,"Jarvis Scott, Fleming and",138,Urgent
+321,1121,Obesity,2022-08-22,2022-09-07,Patrick Carter,Cline-Carpenter,178,Urgent
+322,1122,Cancer,2021-07-03,2021-07-31,Sarah Shaffer,"Johnson, and Ross Harris",177,Elective
+323,1123,Obesity,2020-05-31,2020-06-01,Matthew Carter,"Kim Rosario, and Hammond",211,Urgent
+324,1124,Cancer,2020-10-26,2020-11-17,Brian Wagner,PLC Jimenez,302,Elective
+325,1125,Asthma,2021-06-03,2021-07-01,Lucas Cole,Cantu-Berry,368,Urgent
+326,1126,Obesity,2020-10-24,2020-11-13,Julia Yoder,Wright-Alexander,130,Urgent
+327,1127,Obesity,2019-08-27,2019-09-06,Crystal Chavez,Guzman-Carlson,424,Urgent
+328,1128,Obesity,2021-11-30,2021-12-09,Brenda Lopez,Meyer-Hill,430,Emergency
+329,1129,Obesity,2023-10-15,2023-11-08,Michael Cole,Dudley-Atkinson,133,Emergency
+330,1130,Diabetes,2024-03-17,2024-03-28,Michael Larson,Kelly-Allen,430,Emergency
+331,1131,Hypertension,2019-10-13,2019-10-16,Tracey Spence,"Lewis Livingston, Lowe and",104,Emergency
+332,1132,Hypertension,2020-03-02,2020-03-07,Susan Gibson,Rodriguez Ltd,408,Elective
+333,1133,Cancer,2019-11-05,2019-11-23,Gerald Hooper,"and Johnson Moore, Branch",376,Urgent
+334,1134,Diabetes,2021-02-07,2021-03-05,Todd Sanchez,"Holmes and Hughes, Phillips",331,Emergency
+335,1135,Hypertension,2021-10-25,2021-11-22,Elizabeth Morales,"and Smith, Tucker Cross",275,Urgent
+336,1136,Hypertension,2022-07-24,2022-07-31,Kimberly Petersen,Sons and Lozano,425,Elective
+337,1137,Cancer,2020-03-04,2020-03-05,Misty Garcia,Russell Ltd,480,Emergency
+338,1138,Arthritis,2021-08-01,2021-08-19,Melissa Fernandez,Jones Ltd,233,Elective
+339,1139,Asthma,2020-01-24,2020-02-12,Kari Moore,Gordon-Ward,384,Elective
+340,1140,Obesity,2021-07-30,2021-08-13,David Hubbard,Barnes and Sons,380,Elective
+341,1141,Diabetes,2024-01-04,2024-02-03,Lonnie Morgan,Levine-Miller,310,Urgent
+342,1142,Diabetes,2024-01-05,2024-02-04,Victoria Gonzales,"and Marquez Silva Smith,",406,Elective
+343,1143,Hypertension,2020-08-11,2020-09-04,Cindy White,Jackson-Copeland,213,Emergency
+344,1144,Diabetes,2022-06-17,2022-06-24,Douglas Li,"Perez and Ochoa White,",130,Elective
+345,1145,Arthritis,2022-04-02,2022-04-09,Lori Mendoza,Ltd Conrad,244,Emergency
+346,1146,Diabetes,2020-06-03,2020-06-22,Ryan Ross,Hampton-Thomas,233,Elective
+347,1147,Arthritis,2019-08-16,2019-08-21,Brian Walton,Thomas-Kelley,427,Urgent
+348,1148,Hypertension,2024-02-22,2024-02-24,Michael Berg,Myers-Monroe,500,Urgent
+349,1149,Asthma,2021-05-06,2021-05-29,Scott Davis,"and Ford Lee, Rodriguez",451,Elective
+350,1150,Asthma,2021-10-27,2021-11-04,Daniel Shelton,Sons Garcia and,485,Elective
+351,1151,Asthma,2020-09-01,2020-09-17,Tara Moreno,"Perry Little, and Moore",208,Emergency
+352,1152,Diabetes,2021-05-26,2021-06-22,Kristie Morgan,Anderson Group,267,Urgent
+353,1153,Obesity,2022-06-22,2022-07-22,Joseph Jones,Rodriguez and Sons,154,Elective
+354,1154,Arthritis,2023-05-17,2023-05-31,Maria Tran,Thomas-Huber,293,Elective
+355,1155,Arthritis,2021-06-23,2021-07-09,Kelly Murphy,Robinson Inc,196,Elective
+356,1156,Cancer,2023-11-17,2023-11-25,Katherine Brown,Wood-Mathews,466,Urgent
+357,1157,Diabetes,2020-10-11,2020-10-21,Elizabeth Frank,"Walker and Gardner Fernandez,",468,Elective
+358,1158,Diabetes,2021-08-10,2021-08-27,Alyssa Edwards,"Smith and Johnston, Collins",114,Emergency
+359,1159,Diabetes,2023-08-29,2023-09-07,Jesse Thomas,Sons Miller and,408,Urgent
+360,1160,Asthma,2020-02-27,2020-03-26,Erica Mccormick,Donaldson-Frey,453,Elective
+361,1161,Cancer,2021-07-07,2021-07-15,Amber Holmes,Brown-Yoder,261,Elective
+362,1162,Obesity,2022-06-03,2022-06-27,Austin Jackson,"Morgan Rios and Keller,",115,Elective
+363,1163,Asthma,2020-02-20,2020-03-01,Shane Morris,Gonzalez-King,167,Emergency
+364,1164,Asthma,2021-02-05,2021-03-05,Brent Smith,Wagner Ltd,179,Elective
+365,1165,Arthritis,2020-10-24,2020-11-02,Kayla Davis,"and Brown White, Jones",490,Emergency
+366,1166,Cancer,2023-12-06,2023-12-19,Rose Zuniga,James-Smith,258,Elective
+367,1167,Hypertension,2021-12-21,2021-12-30,Ethan Wagner,Hanson Group,483,Urgent
+368,1168,Cancer,2023-09-03,2023-09-30,Phillip Williams,Mcclain-Reed,273,Elective
+369,1169,Asthma,2020-10-18,2020-11-10,Maureen Hill,Young-Smith,120,Elective
+370,1170,Asthma,2021-07-07,2021-07-24,Heidi Compton MD,Hart-Brock,202,Elective
+371,1171,Hypertension,2023-08-28,2023-09-16,Kimberly Gonzalez,"Jones and Jones, Turner",198,Urgent
+372,1172,Arthritis,2019-11-17,2019-12-01,Rebecca Morgan,Spears-Shah,368,Urgent
+373,1173,Cancer,2020-11-22,2020-12-17,Sabrina Rogers,"and Anderson Smith Sanchez,",113,Elective
+374,1174,Asthma,2021-11-13,2021-12-08,Kevin Brown,"Tran, and Ferrell Garcia",308,Urgent
+375,1175,Obesity,2022-02-13,2022-02-20,Sarah Cole,Ltd Walton,278,Elective
+376,1176,Diabetes,2019-05-16,2019-05-31,Jennifer Hall,Group Rodriguez,103,Urgent
+377,1177,Asthma,2021-08-04,2021-08-26,Emily Cruz,Carr LLC,400,Urgent
+378,1178,Cancer,2020-01-03,2020-01-27,Michael Anderson,Rodriguez-Guerra,401,Elective
+379,1179,Hypertension,2022-09-13,2022-10-07,Natalie Sellers,"Sullivan Mullins, Macias and",258,Urgent
+380,1180,Hypertension,2020-12-19,2021-01-09,Patrick Ochoa,Ballard PLC,268,Emergency
+381,1181,Obesity,2023-03-31,2023-04-29,Daniel Rodgers,Liu-Wilson,192,Urgent
+382,1182,Diabetes,2020-05-08,2020-05-28,Taylor Baldwin,LLC Lewis,285,Emergency
+383,1183,Obesity,2023-07-31,2023-08-02,Adam Ross,"Stokes Chambers and Martin,",302,Urgent
+384,1184,Hypertension,2022-01-09,2022-01-12,Amy Williams,Hernandez-Green,418,Emergency
+385,1185,Diabetes,2023-12-16,2024-01-15,Martha Graham,Inc Lee,128,Elective
+386,1186,Obesity,2020-12-05,2020-12-18,Emily Thomas,Wilkins Group,238,Elective
+387,1187,Diabetes,2021-11-11,2021-12-04,Terrance Rosales,Valentine Ltd,136,Urgent
+388,1188,Obesity,2019-09-11,2019-09-15,Daniel Smith,Alvarado-Deleon,427,Emergency
+389,1189,Diabetes,2020-12-15,2021-01-01,Marissa Stevenson,"Alexander and Jensen Andrews,",218,Urgent
+390,1190,Asthma,2022-12-08,2023-01-02,Katie Fitzpatrick,"and Black, Henson Rhodes",348,Elective
+391,1191,Diabetes,2021-07-15,2021-08-05,Dennis Small,Sons and Marshall,486,Elective
+392,1192,Asthma,2022-06-16,2022-07-04,Chris Holt,Rodriguez-Franco,147,Urgent
+393,1193,Obesity,2024-02-09,2024-02-19,Jenny Griffith,"Fritz Henderson Stanton, and",126,Urgent
+394,1194,Hypertension,2024-03-04,2024-03-18,Gregory Lambert,West-Young,314,Emergency
+395,1195,Obesity,2022-02-11,2022-02-25,Michael Armstrong,Ltd Solis,133,Elective
+396,1196,Diabetes,2022-02-08,2022-02-17,Melissa Terry,Mcneil-Blake,271,Emergency
+397,1197,Hypertension,2023-06-15,2023-06-30,Thomas Bruce,Moore-Waters,341,Urgent
+398,1198,Diabetes,2021-10-11,2021-10-24,James James DVM,Group Scott,498,Urgent
+399,1199,Arthritis,2021-12-12,2021-12-30,Sean Smith,and Simmons Sons,309,Elective
+400,1200,Obesity,2023-07-09,2023-07-15,John Hansen,"Humphrey and Browning Fitzgerald,",104,Emergency
+401,1201,Obesity,2020-09-08,2020-10-03,Teresa Mccarthy,Adams-Molina,308,Emergency
+402,1202,Hypertension,2020-08-31,2020-09-18,Stephanie Barnett,Guzman LLC,168,Urgent
+403,1203,Cancer,2024-04-10,2024-05-03,Mr. Luke Nunez Jr.,Gonzalez-Pacheco,115,Emergency
+404,1204,Diabetes,2021-08-10,2021-09-09,Stacy Stewart,"Hunt, Carlson and Cherry",189,Elective
+405,1205,Diabetes,2022-01-25,2022-01-28,Andrea Oneal,Ltd Barnes,438,Elective
+406,1206,Cancer,2023-09-12,2023-10-12,Eric Coleman,"Gordon, Fox Lane and",286,Elective
+407,1207,Obesity,2020-08-05,2020-08-14,Anthony Barnes,Petersen Ltd,138,Elective
+408,1208,Asthma,2022-05-07,2022-06-03,Michael Hickman,and Mcdonald Sons,275,Urgent
+409,1209,Arthritis,2022-02-13,2022-02-23,Dustin Wolf,"Smith, Elliott and Blackburn",266,Urgent
+410,1210,Asthma,2024-03-03,2024-03-27,Amanda Wells,PLC Oliver,392,Urgent
+411,1211,Cancer,2020-03-14,2020-04-03,Jason Miller,"Griffin and Lyons Rivers,",156,Emergency
+412,1212,Asthma,2024-02-07,2024-02-24,Holly James,Craig-Garcia,255,Emergency
+413,1213,Cancer,2019-07-21,2019-08-05,April Cox,Baker-Jones,315,Elective
+414,1214,Diabetes,2023-04-14,2023-04-18,Virginia Lynch,Duffy-Kelly,322,Elective
+415,1215,Arthritis,2024-01-17,2024-02-05,Patricia Fuller,Rodriguez-Becker,184,Elective
+416,1216,Cancer,2019-06-25,2019-06-30,Michelle Ward,Group Brown,472,Urgent
+417,1217,Hypertension,2021-05-20,2021-06-12,Robin Adams,Powers-Vincent,494,Emergency
+418,1218,Obesity,2020-04-03,2020-04-11,Emily Morales,"and Ramos Brown Edwards,",398,Emergency
+419,1219,Diabetes,2020-01-21,2020-01-30,Adriana Morrow,Johnson Group,267,Emergency
+420,1220,Arthritis,2021-12-02,2021-12-07,Michael Mitchell,Atkins Inc,435,Emergency
+421,1221,Cancer,2021-05-28,2021-06-18,Caroline Choi,Marshall LLC,174,Urgent
+422,1222,Hypertension,2020-03-23,2020-04-11,Michael Robinson,Ltd Cruz,137,Urgent
+423,1223,Asthma,2022-08-06,2022-09-05,Heather Miller,Harrison-Parker,405,Urgent
+424,1224,Diabetes,2024-03-09,2024-04-05,Howard Obrien,Lee-Clayton,111,Elective
+425,1225,Arthritis,2022-03-15,2022-04-10,Faith Cook,Mcdaniel and Sons,328,Elective
+426,1226,Obesity,2020-08-08,2020-08-14,Donna Colon,Inc Lynch,196,Elective
+427,1227,Obesity,2019-06-09,2019-07-01,David Lindsey,"and Mendoza Rich Morales,",464,Elective
+428,1228,Arthritis,2019-09-07,2019-10-06,Anthony Nixon,Proctor-Jones,231,Urgent
+429,1229,Obesity,2021-02-14,2021-02-26,Doris Hawkins,"and Ramirez Figueroa May,",117,Elective
+430,1230,Hypertension,2019-11-10,2019-11-26,Caleb James,Michael-Jenkins,244,Urgent
+431,1231,Obesity,2023-04-16,2023-05-14,Patricia Moore,Hardy Inc,414,Urgent
+432,1232,Asthma,2020-04-25,2020-04-28,Matthew Gray,"Turner, and Williams Mercado",493,Urgent
+433,1233,Cancer,2021-08-21,2021-08-28,Justin Lowe,PLC Williams,183,Urgent
+434,1234,Asthma,2021-01-14,2021-01-27,Danny Mcdonald,Evans Ltd,471,Elective
+435,1235,Hypertension,2020-09-12,2020-09-26,Gina Weaver,Merritt-Gray,341,Elective
+436,1236,Arthritis,2020-03-27,2020-04-16,Eddie Jackson,"Huang Travis Thomas, and",164,Emergency
+437,1237,Arthritis,2019-07-26,2019-08-17,Miss Valerie Saunders MD,Rodriguez-Zimmerman,102,Emergency
+438,1238,Cancer,2023-12-07,2023-12-14,Richard Petty,Miller PLC,356,Urgent
+439,1239,Cancer,2021-06-11,2021-07-03,Patricia Bean,"May, Mullins and Martin",325,Urgent
+440,1240,Diabetes,2022-02-11,2022-02-23,Ronald Jones,Moore-Robbins,497,Emergency
+441,1241,Arthritis,2020-09-12,2020-09-22,Jack Wall,Ltd Howard,421,Emergency
+442,1242,Asthma,2020-05-25,2020-06-05,Felicia Morrison,Group Crosby,488,Emergency
+443,1243,Hypertension,2023-09-25,2023-10-21,Crystal Schultz,Cook Ltd,328,Elective
+444,1244,Obesity,2022-06-22,2022-07-20,Bailey Gonzalez,"Rivas, Mcconnell Hill and",317,Elective
+445,1245,Obesity,2020-01-12,2020-01-19,Michael Guzman,Conner-Flores,133,Elective
+446,1246,Arthritis,2022-07-29,2022-08-07,Elizabeth Flowers,Suarez-Nelson,247,Urgent
+447,1247,Asthma,2023-02-20,2023-03-10,Whitney Vaughan,"and Walker Glenn, Long",158,Emergency
+448,1248,Cancer,2021-07-14,2021-07-24,Seth Nelson,PLC Anderson,242,Elective
+449,1249,Hypertension,2024-04-17,2024-05-07,Erin Wright,Blackwell-Gamble,151,Urgent
+450,1250,Hypertension,2021-02-04,2021-02-28,Jennifer Flores,Wagner PLC,221,Urgent
+451,1251,Diabetes,2021-09-02,2021-09-19,Brandi Knight,Goodman-Kelly,223,Urgent
+452,1252,Arthritis,2022-09-10,2022-10-01,Chad Irwin,"and Boyd Powell, Sims",359,Elective
+453,1253,Diabetes,2022-11-25,2022-12-20,Victoria Williams,"and Conrad Boyd, Burnett",480,Elective
+454,1254,Asthma,2023-08-04,2023-08-12,Travis Walton,Ayala-Armstrong,472,Emergency
+455,1255,Hypertension,2020-11-20,2020-12-06,Catherine Hernandez,"and Lambert White, Vargas",373,Elective
+456,1256,Diabetes,2019-10-23,2019-11-09,Kristen Johnson,Group Doyle,370,Urgent
+457,1257,Arthritis,2020-10-17,2020-10-29,Tammy Chavez,Henderson-Johnson,141,Elective
+458,1258,Arthritis,2022-12-27,2022-12-31,Savannah Colon,"Baker Conrad and Andrews,",343,Urgent
+459,1259,Obesity,2023-06-16,2023-07-14,Jessica Parks MD,"Perkins, Salazar and Johnson",310,Emergency
+460,1260,Arthritis,2023-11-06,2023-11-21,Joshua Singleton,Johnson-Perez,319,Elective
+461,1261,Hypertension,2023-12-26,2024-01-22,Vincent Ramirez,Powell-Werner,121,Elective
+462,1262,Asthma,2023-02-10,2023-03-05,Natasha Smith,Morales Group,166,Emergency
+463,1263,Hypertension,2020-07-01,2020-07-10,John Sparks,"and Fernandez, Wilson Morrison",397,Emergency
+464,1264,Obesity,2023-09-21,2023-09-25,Michelle Gutierrez,Mayo and Sons,186,Emergency
+465,1265,Diabetes,2020-11-25,2020-12-02,Rachel Williams,"Huffman Hall Orozco, and",320,Urgent
+466,1266,Cancer,2020-07-10,2020-07-18,Sergio Shelton,White-Buchanan,296,Urgent
+467,1267,Arthritis,2022-12-24,2023-01-06,Mr. Michael White MD,"and Dixon Taylor Hunter,",251,Emergency
+468,1268,Arthritis,2019-10-05,2019-10-20,Mary Drake,"Anderson and Medina, Sullivan",299,Elective
+469,1269,Arthritis,2022-03-13,2022-03-26,Tonya Wade,PLC Dixon,101,Emergency
+470,1270,Obesity,2020-05-15,2020-06-10,Charles Torres,Bowman-Keith,142,Elective
+471,1271,Asthma,2020-12-02,2020-12-23,Jennifer Freeman,Tyler PLC,181,Elective
+472,1272,Asthma,2024-01-08,2024-01-15,Reginald Becker,Velazquez-Patton,282,Emergency
+473,1273,Arthritis,2019-08-16,2019-09-06,Charles Webb,Bass Inc,302,Emergency
+474,1274,Arthritis,2023-03-23,2023-04-19,Emily Perez,"Newton, Smith Ruiz and",389,Elective
+475,1275,Obesity,2020-01-20,2020-02-11,Rachel Thomas,Graham-Fisher,481,Emergency
+476,1276,Diabetes,2024-01-23,2024-02-22,Christopher Flores,Scott Ltd,275,Elective
+477,1277,Asthma,2022-12-20,2023-01-02,Jennifer Stevenson,Rosales-Sweeney,231,Emergency
+478,1278,Obesity,2021-08-10,2021-09-03,Matthew Garcia,"Larson Andrews, and Lynch",350,Elective
+479,1279,Arthritis,2020-11-23,2020-11-28,Brett Meyer,PLC York,114,Emergency
+480,1280,Asthma,2020-02-10,2020-02-29,David Murphy,Kelly-Watson,262,Emergency
+481,1281,Diabetes,2019-06-04,2019-06-17,Erin Henson,"Smith Gonzalez Robinson, and",428,Elective
+482,1282,Obesity,2023-09-24,2023-10-11,Katrina Fuentes,Cook-Taylor,234,Emergency
+483,1283,Diabetes,2021-08-16,2021-08-20,Harold Jackson,Robinson-Reyes,210,Elective
+484,1284,Arthritis,2020-07-06,2020-07-22,Christopher Merritt,Reid Inc,333,Elective
+485,1285,Diabetes,2022-12-07,2022-12-29,Haley Kim,"Kemp and Taylor, Jones",391,Elective
+486,1286,Cancer,2023-12-29,2024-01-16,Dr. Steven Johnson,Richards-Mack,458,Elective
+487,1287,Cancer,2023-02-16,2023-02-25,Erin Cole,"and Smith Harmon, Marshall",195,Urgent
+488,1288,Cancer,2022-05-12,2022-05-16,Breanna Nielsen,"Velasquez and Walker Russo,",214,Emergency
+489,1289,Arthritis,2023-09-20,2023-09-25,John Smith,"Harrington, and Owens Preston",409,Emergency
+490,1290,Obesity,2020-01-11,2020-01-16,Frank Gonzalez,Downs PLC,268,Emergency
+491,1291,Obesity,2022-03-30,2022-04-26,Matthew Williams,"Zhang Long Eaton, and",279,Elective
+492,1292,Arthritis,2020-05-11,2020-05-20,Jonathan Gray,PLC Mills,322,Elective
+493,1293,Cancer,2022-01-20,2022-02-16,Timothy Rodriguez,"Hoffman Cox Mcdonald, and",205,Emergency
+494,1294,Hypertension,2019-11-13,2019-11-24,Victor Welch,Carpenter and Sons,243,Urgent
+495,1295,Arthritis,2021-02-03,2021-02-20,Robert Adams MD,"Collins and Moore Chan,",408,Emergency
+496,1296,Asthma,2020-10-24,2020-11-15,Andrew Jefferson,"and Wood Lewis, Monroe",106,Elective
+497,1297,Hypertension,2022-10-03,2022-10-06,Sharon Hensley,"and Keller, Ortega Miller",138,Urgent
+498,1298,Cancer,2023-12-24,2024-01-02,Eugene Branch,"Austin, and Reynolds Duran",467,Elective
+499,1299,Asthma,2023-11-18,2023-11-26,Anthony Greer,Lopez LLC,290,Elective
+500,1300,Hypertension,2024-03-12,2024-04-09,Bob Moyer,Clark-Tran,192,Urgent
+501,1301,Cancer,2023-04-12,2023-05-07,Heather Shea,"Villanueva and Carter Hughes,",135,Urgent
+502,1302,Obesity,2021-06-16,2021-07-11,Nicholas Stevenson,Ltd Osborn,255,Emergency
+503,1303,Hypertension,2021-11-24,2021-12-13,Laura Guerra,LLC Hodge,176,Elective
+504,1304,Obesity,2020-07-06,2020-07-22,Michele Bradford,"Lopez and Shepard Smith,",287,Emergency
+505,1305,Arthritis,2022-06-26,2022-07-01,Mr. Jesse Cook,"Moss and Meadows Jones,",111,Elective
+506,1306,Diabetes,2020-07-21,2020-07-31,Heather Simon,Young-Williams,133,Urgent
+507,1307,Arthritis,2019-11-04,2019-12-03,Larry Mendez,"Bailey Morgan Frey, and",482,Urgent
+508,1308,Hypertension,2021-11-01,2021-11-03,Taylor Smith,"Neal Price and Smith,",124,Urgent
+509,1309,Obesity,2019-11-17,2019-11-30,Ian Singleton,"and Johnson Hobbs Owens,",131,Elective
+510,1310,Obesity,2022-12-19,2023-01-06,Angela Burton,Melton Inc,352,Urgent
+511,1311,Asthma,2020-10-06,2020-10-20,Lisa Payne,and Weber Sons,124,Urgent
+512,1312,Arthritis,2022-01-16,2022-01-22,Sara Perry,"Chung Rodriguez Bradley, and",471,Elective
+513,1313,Asthma,2023-07-06,2023-08-03,Ann Brown,"White Wilson and Farmer,",165,Elective
+514,1314,Arthritis,2021-06-12,2021-06-15,David Marshall,Group Thompson,347,Urgent
+515,1315,Cancer,2019-08-27,2019-09-01,Shirley Dawson,and Sons Rangel,228,Elective
+516,1316,Diabetes,2022-05-17,2022-06-12,Susan Hernandez,"Travis, and Richardson Hampton",354,Urgent
+517,1317,Hypertension,2020-10-02,2020-10-17,Gina Edwards,"and Wilson Matthews, Faulkner",250,Elective
+518,1318,Asthma,2021-08-20,2021-09-16,Laura Howell,Group Bailey,225,Elective
+519,1319,Asthma,2019-11-05,2019-11-17,Scott Beltran,Rosales-Johnson,357,Elective
+520,1320,Arthritis,2024-02-06,2024-02-28,William Campbell,Bush-Brown,140,Emergency
+521,1321,Asthma,2024-02-07,2024-02-21,Ethan Brock,Saunders-Smith,352,Urgent
+522,1322,Arthritis,2023-06-22,2023-07-11,Nicholas Gomez,"and Mckay, Morrow Myers",404,Urgent
+523,1323,Cancer,2020-11-19,2020-11-27,Richard Buchanan,Sherman-Martinez,426,Urgent
+524,1324,Asthma,2021-11-24,2021-12-07,David Gonzalez,"Baker, Weber Patton and",236,Emergency
+525,1325,Cancer,2019-07-26,2019-07-29,Kristin Schmitt,"and Fitzgerald Shaw, Edwards",395,Elective
+526,1326,Cancer,2022-07-05,2022-07-08,Kelly King,Kim-Higgins,194,Elective
+527,1327,Diabetes,2019-08-29,2019-09-07,Jeffery Morgan,"Morgan, Kramer Munoz and",408,Elective
+528,1328,Hypertension,2024-05-02,2024-05-21,Patricia Fowler,Harvey Group,188,Elective
+529,1329,Asthma,2020-05-26,2020-05-31,David Patterson,Mercer-Rogers,361,Elective
+530,1330,Cancer,2024-03-20,2024-04-06,Daisy Eaton,Duran Sons and,176,Urgent
+531,1331,Diabetes,2024-03-27,2024-04-08,Benjamin Bryant,"Vaughan Parker and Wagner,",295,Elective
+532,1332,Arthritis,2021-03-22,2021-03-25,Cynthia Velazquez,Lee-Jacobson,415,Urgent
+533,1333,Cancer,2020-10-03,2020-10-28,William Brock,"Hayes Robbins and Gallagher,",185,Emergency
+534,1334,Obesity,2023-05-17,2023-05-31,Douglas Lambert,"Evans and Byrd, Smith",278,Emergency
+535,1335,Arthritis,2022-08-12,2022-08-31,Alex Mcknight,and Howell Sons,358,Emergency
+536,1336,Arthritis,2020-06-20,2020-06-22,Gregory Fox,"Clements and Scott, Peters",451,Urgent
+537,1337,Asthma,2023-04-20,2023-05-05,Carrie Navarro,Gomez-Olson,390,Emergency
+538,1338,Hypertension,2019-10-28,2019-11-21,Laura Murillo,"and Medina Morgan, Whitehead",226,Emergency
+539,1339,Diabetes,2021-08-31,2021-09-05,Alyssa Walsh,Miller LLC,189,Urgent
+540,1340,Hypertension,2021-07-14,2021-08-06,Jeff Barton,Jones-Aguirre,112,Urgent
+541,1341,Diabetes,2022-01-21,2022-02-02,Ricky Anderson,PLC Gonzalez,283,Elective
+542,1342,Asthma,2019-09-16,2019-10-16,John Hurst,and Davies Sons,439,Urgent
+543,1343,Diabetes,2023-01-20,2023-01-29,Cristina Wyatt,Soto-Richmond,123,Urgent
+544,1344,Cancer,2020-01-04,2020-01-16,Christina Fowler,"and Morrison Ho Woods,",469,Emergency
+545,1345,Obesity,2024-03-03,2024-03-15,Gary Barr,Lewis and Sons,442,Elective
+546,1346,Diabetes,2019-07-06,2019-08-01,Frederick Whitney,Wood-Sandoval,295,Elective
+547,1347,Obesity,2022-12-01,2022-12-03,Mary Miller,Ball LLC,309,Elective
+548,1348,Arthritis,2020-05-10,2020-05-30,Evan Lewis,Scott LLC,230,Urgent
+549,1349,Hypertension,2024-03-10,2024-03-16,Adrienne Howard,"and Wright, Long Schroeder",157,Elective
+550,1350,Arthritis,2020-01-14,2020-01-19,Daniel Jones,Ltd Crawford,171,Urgent
+551,1351,Diabetes,2020-06-07,2020-06-26,Craig Wolfe,Group Moore,380,Elective
+552,1352,Asthma,2020-11-11,2020-11-30,Tina Griffin,Burch-Marks,189,Elective
+553,1353,Asthma,2021-05-07,2021-05-31,John Hansen,Koch-Alvarado,102,Urgent
+554,1354,Arthritis,2021-07-13,2021-08-05,Trevor Evans,"Garcia Edwards and Daniel,",484,Urgent
+555,1355,Cancer,2024-03-25,2024-04-03,Mark Johnson,Carter-Camacho,256,Emergency
+556,1356,Diabetes,2020-03-25,2020-04-02,James Hays,Malone LLC,365,Urgent
+557,1357,Diabetes,2023-05-14,2023-05-20,Nicholas Ferguson,Zamora PLC,286,Urgent
+558,1358,Diabetes,2022-11-19,2022-11-23,Mr. Jeffrey Powell,Ltd Hernandez,452,Urgent
+559,1359,Diabetes,2021-03-10,2021-03-30,Timothy Carter,"Gomez Ray, and Jones",481,Emergency
+560,1360,Obesity,2020-11-15,2020-11-20,Jennifer Gonzales,"Davis, Ray and Thompson",278,Urgent
+561,1361,Asthma,2024-01-28,2024-02-21,Leonard Chen,Mckinney-Edwards,410,Elective
+562,1362,Arthritis,2020-07-07,2020-08-05,Margaret Ramos,Parker-Shannon,152,Urgent
+563,1363,Hypertension,2023-01-22,2023-01-27,Joy Davis,Lawrence LLC,172,Elective
+564,1364,Asthma,2020-05-10,2020-05-24,Mary Mckee,"and Thompson Burke, Harrington",314,Emergency
+565,1365,Diabetes,2021-07-09,2021-08-04,John Evans,"Johnson Goodman Clark, and",283,Elective
+566,1366,Cancer,2020-06-11,2020-06-21,Benjamin Payne,"Doyle Hess, and Dudley",404,Elective
+567,1367,Asthma,2020-04-21,2020-05-09,Jeanne Allen,Bass PLC,197,Emergency
+568,1368,Obesity,2019-10-06,2019-11-04,Kelly Jackson,"Willis and Hunt Pope,",110,Urgent
+569,1369,Hypertension,2020-07-11,2020-07-31,Michael Barber,"Gray, Hensley and Hanson",437,Urgent
+570,1370,Obesity,2022-04-03,2022-04-17,Steven Clark,Moore-Woods,397,Elective
+571,1371,Hypertension,2020-01-21,2020-01-29,Amy Bailey,Moore-Franco,419,Urgent
+572,1372,Asthma,2022-12-16,2023-01-08,Cody Houston,Hamilton and Sons,476,Elective
+573,1373,Asthma,2022-07-20,2022-07-29,Gregory Nichols,Burke Group,416,Emergency
+574,1374,Cancer,2021-07-25,2021-07-28,Christopher Odom,Anderson LLC,493,Elective
+575,1375,Cancer,2023-07-19,2023-08-02,Raymond Bell,Sims-Jimenez,404,Urgent
+576,1376,Diabetes,2023-05-22,2023-06-08,Autumn Fitzgerald,Holloway PLC,123,Urgent
+577,1377,Hypertension,2020-07-08,2020-07-25,James Armstrong,Cain-Stone,461,Emergency
+578,1378,Asthma,2022-12-27,2023-01-24,Darius Schaefer,Garner Group,172,Urgent
+579,1379,Diabetes,2019-06-21,2019-07-12,Katherine Dunn,Ltd Logan,242,Urgent
+580,1380,Diabetes,2021-01-01,2021-01-27,Katherine Flynn,Bishop PLC,328,Elective
+581,1381,Asthma,2022-09-07,2022-09-28,Julian Perkins,Lewis-Mitchell,476,Urgent
+582,1382,Obesity,2022-06-09,2022-06-26,Holly Taylor,and Campbell Sons,371,Urgent
+583,1383,Cancer,2023-11-01,2023-11-10,Mark King,James PLC,431,Elective
+584,1384,Obesity,2023-08-06,2023-08-13,Shelby Johnson,Colon-Meyer,409,Urgent
+585,1385,Obesity,2022-07-30,2022-08-25,Angela Logan MD,"and Woods Liu, Berry",135,Elective
+586,1386,Diabetes,2021-02-04,2021-02-28,Gloria Schultz,LLC Clayton,105,Elective
+587,1387,Cancer,2021-11-26,2021-12-09,Victor Morales,Le-Hawkins,142,Urgent
+588,1388,Arthritis,2020-07-02,2020-07-03,Nancy Vaughn,"Martinez Taylor Lopez, and",313,Emergency
+589,1389,Diabetes,2021-08-09,2021-09-06,Christopher Rivera,Williams Group,385,Elective
+590,1390,Obesity,2024-01-18,2024-02-04,Brittany Rocha,Schmidt-Douglas,247,Emergency
+591,1391,Obesity,2023-01-17,2023-02-10,Patricia Hall,Ltd Fleming,183,Elective
+592,1392,Obesity,2024-03-27,2024-04-21,Christopher Hudson,"Smith Brown Wallace, and",192,Elective
+593,1393,Hypertension,2023-01-10,2023-01-23,Walter Perez,Boyer Inc,116,Elective
+594,1394,Arthritis,2019-07-14,2019-07-18,Jonathan Chang,Miranda-Collins,325,Urgent
+595,1395,Cancer,2020-05-18,2020-06-02,Maria Ritter,Hoffman and Sons,177,Elective
+596,1396,Obesity,2022-06-15,2022-06-25,Elizabeth Snyder,Group Ortega,328,Emergency
+597,1397,Hypertension,2020-03-27,2020-04-05,Dennis Harris,"Mitchell, Vasquez and Chaney",221,Urgent
+598,1398,Diabetes,2020-02-20,2020-03-01,Caroline Fields,Villa-Simpson,256,Elective
+599,1399,Hypertension,2020-06-16,2020-06-21,Joseph Rivera,LLC Haynes,426,Elective
+600,1400,Hypertension,2019-06-06,2019-07-02,Charles Reynolds,Inc Cummings,386,Urgent
+601,1401,Arthritis,2022-01-18,2022-02-05,Patricia Valentine,Downs-Stephens,175,Elective
+602,1402,Arthritis,2021-01-11,2021-01-23,Angela Reed,"Carson and Nielsen, Buchanan",180,Elective
+603,1403,Obesity,2021-02-04,2021-02-15,Doris Johnson,Hicks-Perez,270,Urgent
+604,1404,Asthma,2022-05-30,2022-06-01,Devin Pratt,"Wilson and Brown, Ortiz",338,Elective
+605,1405,Hypertension,2021-12-19,2021-12-30,Angela Allison,Berg-Mcconnell,360,Elective
+606,1406,Diabetes,2021-07-20,2021-08-07,Phyllis Nguyen,Gilbert Ltd,252,Elective
+607,1407,Cancer,2022-12-27,2023-01-19,Melissa Mendoza,Gutierrez-Webster,215,Elective
+608,1408,Obesity,2022-09-05,2022-10-04,Christopher Bates,Group Thompson,430,Urgent
+609,1409,Cancer,2022-07-27,2022-08-19,April Cummings,Cooley-Reid,434,Emergency
+610,1410,Cancer,2024-05-03,2024-05-15,Andrew Hill,"and Davenport Davis Hobbs,",374,Elective
+611,1411,Arthritis,2019-08-28,2019-09-16,Susan Sampson,Thompson-Becker,293,Emergency
+612,1412,Diabetes,2024-04-21,2024-05-07,Darren Becker,Mitchell Inc,481,Emergency
+613,1413,Arthritis,2024-03-12,2024-04-04,Lee Santiago,"Mack, Wilson and Fowler",110,Urgent
+614,1414,Obesity,2019-09-29,2019-10-05,Holly Walton,"Johnson Garcia, and Anthony",177,Elective
+615,1415,Obesity,2022-08-19,2022-08-24,Craig Howard,"and Young Powell Mitchell,",327,Urgent
+616,1416,Cancer,2021-10-18,2021-11-01,Diane Riley,Bishop Inc,217,Elective
+617,1417,Hypertension,2023-04-07,2023-05-05,John Schroeder,Coleman-Dawson,366,Elective
+618,1418,Asthma,2019-10-28,2019-11-24,Mark Watson,Cunningham-King,118,Elective
+619,1419,Hypertension,2020-06-29,2020-07-26,Diane Griffin,Anderson PLC,387,Elective
+620,1420,Diabetes,2022-09-21,2022-10-03,Kenneth Mcintosh,"Freeman King Hodges, and",237,Emergency
+621,1421,Arthritis,2023-08-10,2023-08-15,Victoria Hernandez,Sons Wilson and,317,Urgent
+622,1422,Hypertension,2022-05-16,2022-05-26,David Zavala,Woodward Ltd,266,Elective
+623,1423,Cancer,2020-08-25,2020-09-15,Frederick Fields,"Powell Branch Osborn, and",355,Elective
+624,1424,Cancer,2023-10-04,2023-10-11,Michael Nguyen,"Brown Brown, and Sanders",328,Elective
+625,1425,Asthma,2022-04-28,2022-05-27,Casey Fowler,Harris-Oconnor,364,Emergency
+626,1426,Hypertension,2019-05-29,2019-06-17,Michael Miller,"Paul Richardson Haynes, and",217,Elective
+627,1427,Arthritis,2024-03-09,2024-03-23,Kaylee Hampton,Patterson-Lee,356,Emergency
+628,1428,Hypertension,2020-01-07,2020-02-01,Amber Gordon,"and Yang Fox Scott,",476,Urgent
+629,1429,Asthma,2019-11-10,2019-12-06,Colleen Meyers,"Burch, and Sexton Sandoval",134,Elective
+630,1430,Diabetes,2023-01-24,2023-02-01,Eileen Hernandez,"Johnson and Delgado, Bennett",169,Elective
+631,1431,Diabetes,2019-07-28,2019-08-26,Carrie Wright,Garza Group,282,Urgent
+632,1432,Arthritis,2022-07-18,2022-08-07,Jeffrey Schmidt,"Olson, Andrade and Dixon",112,Emergency
+633,1433,Asthma,2020-06-07,2020-07-01,Jaime Bell,Fisher Inc,301,Urgent
+634,1434,Cancer,2020-12-07,2020-12-20,Brian Cooper,Farrell-Lyons,463,Emergency
+635,1435,Diabetes,2020-04-10,2020-04-30,Anthony Graves,"Greer Cain and Taylor,",282,Elective
+636,1436,Hypertension,2023-07-12,2023-07-22,Traci White MD,Turner Ltd,279,Urgent
+637,1437,Cancer,2022-09-10,2022-09-14,Eric Lutz,Johnson Group,120,Emergency
+638,1438,Hypertension,2021-04-15,2021-05-07,Brenda Hill,Sherman Inc,208,Emergency
+639,1439,Cancer,2020-08-20,2020-08-23,Peter Brown,"and Garcia Wade Richardson,",111,Emergency
+640,1440,Arthritis,2020-08-14,2020-08-28,Benjamin Banks,White-Graham,435,Elective
+641,1441,Diabetes,2021-07-17,2021-08-03,Natalie Perez,and Miller Sons,270,Urgent
+642,1442,Diabetes,2023-01-27,2023-02-02,Erica Williams,"Taylor, and Mullins Lara",317,Elective
+643,1443,Asthma,2020-09-04,2020-09-20,Jasmine Webb,"and King, Vega Jones",302,Urgent
+644,1444,Hypertension,2020-02-08,2020-02-21,David Cabrera,Alvarez-Cruz,382,Elective
+645,1445,Diabetes,2019-07-01,2019-07-05,Julie Gonzales,"Walker Cisneros and Adams,",255,Urgent
+646,1446,Asthma,2024-01-01,2024-01-12,Julia Campbell,Ltd Lewis,388,Elective
+647,1447,Obesity,2021-03-10,2021-04-07,Zachary Robinson,Esparza-Martinez,310,Emergency
+648,1448,Cancer,2019-09-19,2019-10-16,Christine Smith,"Baker Hernandez and Scott,",469,Elective
+649,1449,Obesity,2023-02-24,2023-02-25,Barbara Burgess,Group Lopez,223,Emergency
+650,1450,Obesity,2022-03-30,2022-04-14,Malik Goodwin,"and Le Martin Young,",232,Emergency
+651,1451,Asthma,2019-08-30,2019-09-17,Diana Shaw,PLC Cook,366,Urgent
+652,1452,Arthritis,2019-12-21,2019-12-31,Michael Mason,"Baker, Davis Hill and",384,Elective
+653,1453,Obesity,2019-08-31,2019-09-28,Alexis Bradford,Johnson-Gray,184,Elective
+654,1454,Cancer,2022-03-30,2022-04-11,Jasmine Parker,"Mitchell, and Garcia Saunders",455,Elective
+655,1455,Arthritis,2023-08-11,2023-08-20,Christina Lopez,Dennis-Roth,198,Emergency
+656,1456,Asthma,2021-10-29,2021-11-25,Richard Franco,"Mcgee Patton Aguirre, and",123,Elective
+657,1457,Cancer,2020-09-18,2020-10-12,Marc Reid,Foster-Thomas,394,Emergency
+658,1458,Cancer,2021-02-24,2021-03-17,Ryan Simmons,Group Mann,140,Urgent
+659,1459,Hypertension,2023-07-07,2023-07-13,Clinton Sanchez,Martinez-Strickland,110,Urgent
+660,1460,Hypertension,2023-06-26,2023-07-23,Cindy Gonzalez,"Shaw Tapia and Barnes,",462,Elective
+661,1461,Obesity,2021-11-12,2021-12-04,Christy Ochoa,Morris-Campbell,400,Urgent
+662,1462,Arthritis,2021-10-23,2021-11-08,Gabriel Livingston,"Anderson Morton and Vang,",147,Urgent
+663,1463,Arthritis,2019-11-30,2019-12-20,Mackenzie Phillips,Olson LLC,255,Emergency
+664,1464,Hypertension,2023-03-19,2023-04-16,Gabriel Lane,Juarez and Sons,410,Elective
+665,1465,Hypertension,2022-02-02,2022-02-05,Whitney Chavez,"Ramos Hansen Clark, and",393,Emergency
+666,1466,Obesity,2023-09-25,2023-10-05,Tara Tucker,PLC Aguirre,423,Urgent
+667,1467,Arthritis,2021-10-28,2021-10-31,Dustin Alvarez,"Nelson Baldwin, Boyd and",123,Emergency
+668,1468,Hypertension,2020-06-16,2020-07-14,Jessica Conway,"Martinez, and Moore White",392,Urgent
+669,1469,Diabetes,2021-10-07,2021-11-06,Heidi Wood,"Barker, Costa Hahn and",283,Emergency
+670,1470,Diabetes,2021-04-29,2021-05-17,David Gordon,"Anderson and Higgins Galvan,",471,Elective
+671,1471,Diabetes,2019-05-12,2019-06-07,Jonathan Thomas,Flores-Roman,236,Elective
+672,1472,Obesity,2021-09-12,2021-09-17,Lori Diaz,"Miller, Moon Boyd and",295,Elective
+673,1473,Diabetes,2021-01-25,2021-01-27,Martin Dominguez,Inc Harmon,140,Urgent
+674,1474,Cancer,2020-05-22,2020-06-17,Adam Roberts,"Elliott Jones Hinton, and",242,Elective
+675,1475,Asthma,2022-06-20,2022-07-14,Nancy Beck,Sons Mckinney and,319,Elective
+676,1476,Cancer,2020-11-16,2020-12-06,Christy Hughes,Carroll-Howard,124,Elective
+677,1477,Obesity,2020-10-09,2020-10-14,Charles Hernandez,"and Park, Garcia Lam",315,Urgent
+678,1478,Obesity,2023-12-12,2023-12-27,Hannah Clay,"Chavez Valenzuela, and Gutierrez",264,Urgent
+679,1479,Cancer,2022-06-14,2022-07-03,Steven Dixon,Hill-Hernandez,289,Emergency
+680,1480,Diabetes,2023-02-23,2023-03-18,Monica Thomas,Skinner LLC,489,Emergency
+681,1481,Obesity,2024-04-25,2024-05-12,Alexander Moore,Inc Cox,385,Urgent
+682,1482,Asthma,2022-06-08,2022-06-22,Curtis Mckinney,Perez Sons and,342,Emergency
+683,1483,Cancer,2023-12-07,2023-12-24,Stephanie Shepard,"Parker Turner, Houston and",326,Emergency
+684,1484,Cancer,2020-11-03,2020-12-01,Russell Soto,Wilson-Chen,426,Emergency
+685,1485,Hypertension,2023-10-03,2023-10-18,Charles Cardenas,Boone-Duffy,357,Urgent
+686,1486,Hypertension,2022-06-11,2022-06-28,Brandon Montoya,Reid-Simmons,299,Emergency
+687,1487,Hypertension,2021-07-03,2021-07-29,Andrew Bishop,Dunn-Bentley,124,Urgent
+688,1488,Asthma,2024-03-19,2024-04-02,Daniel Sanders,Inc Cherry,115,Elective
+689,1489,Diabetes,2024-01-11,2024-01-30,Jeremiah Nunez,Zavala-Fernandez,147,Elective
+690,1490,Cancer,2021-06-26,2021-07-21,Carolyn Peters,Jones-Fleming,234,Urgent
+691,1491,Asthma,2024-01-19,2024-02-05,Paul Ruiz,Christian-Hall,292,Elective
+692,1492,Hypertension,2020-12-15,2021-01-13,Robert Palmer,LLC Cabrera,115,Elective
+693,1493,Hypertension,2021-05-14,2021-05-28,Lisa Grimes,"Hernandez and Delacruz, Kramer",413,Emergency
+694,1494,Diabetes,2021-07-10,2021-07-12,Ronald Russell,Cervantes-Herrera,165,Emergency
+695,1495,Diabetes,2020-07-25,2020-07-29,Tracey Smith,Garrison-Mcfarland,431,Urgent
+696,1496,Obesity,2019-09-17,2019-10-01,Mark Baker,Warren-Brown,293,Elective
+697,1497,Obesity,2019-05-14,2019-05-20,Austin Perry,Ruiz Group,270,Elective
+698,1498,Asthma,2020-05-31,2020-06-28,Dr. Mackenzie Bell,Anderson-Brown,146,Emergency
+699,1499,Hypertension,2020-03-27,2020-04-04,Kimberly Calhoun,Hull Sons and,472,Emergency
+700,1500,Arthritis,2019-12-23,2019-12-30,Timothy Aguilar,"Oliver Mcdonald, and Johnson",493,Elective
+701,1501,Obesity,2024-02-08,2024-02-16,Cynthia Stanton MD,Lara-Allen,373,Elective
+702,1502,Asthma,2023-09-23,2023-09-24,Craig Delgado,Group Summers,407,Emergency
+703,1503,Cancer,2020-05-14,2020-05-20,Courtney Parsons,"Phillips Medina, Rivera and",151,Elective
+704,1504,Hypertension,2020-02-11,2020-03-01,Sandra Barker,LLC Flores,193,Urgent
+705,1505,Hypertension,2021-09-13,2021-10-09,Michael Hogan,Inc Pace,488,Urgent
+706,1506,Diabetes,2020-10-24,2020-10-25,Toni Perry MD,Garcia-Robinson,148,Urgent
+707,1507,Arthritis,2020-12-29,2021-01-21,William Bailey,Snow-Day,106,Elective
+708,1508,Cancer,2024-03-19,2024-04-07,Tiffany Ortega,Inc Rangel,441,Urgent
+709,1509,Arthritis,2021-12-13,2021-12-19,Willie Lowery,Irwin-Kaufman,450,Emergency
+710,1510,Asthma,2022-05-17,2022-06-03,Jaime Allen,"Brown and Colon, Anderson",388,Urgent
+711,1511,Arthritis,2022-12-01,2022-12-17,Becky Jones,"and Peterson, Rodriguez Murphy",199,Emergency
+712,1512,Cancer,2020-03-16,2020-03-22,Tiffany Frank,"and Frederick, Jones Garcia",333,Emergency
+713,1513,Arthritis,2020-10-20,2020-10-27,Joe Mora,"and Fuentes Rogers Gill,",350,Emergency
+714,1514,Asthma,2024-01-05,2024-01-27,Teresa Tucker,Group Schneider,154,Urgent
+715,1515,Arthritis,2023-08-17,2023-09-01,Ruben Cross,Sandoval-Bennett,216,Emergency
+716,1516,Diabetes,2023-03-31,2023-04-22,Timothy Choi,Young Ltd,132,Emergency
+717,1517,Diabetes,2022-11-21,2022-11-22,Robert Lester,Lopez-Brooks,194,Elective
+718,1518,Arthritis,2020-08-24,2020-09-06,Sandra Bender,"Leblanc Conway, Holt and",330,Urgent
+719,1519,Arthritis,2022-02-12,2022-03-03,Martin Smith,Ltd Roberts,475,Elective
+720,1520,Arthritis,2023-08-15,2023-09-04,Martha Johnson,and Carter Sons,387,Elective
+721,1521,Diabetes,2023-01-13,2023-02-01,Mercedes Harris,"Moore and Rhodes Lang,",436,Elective
+722,1522,Obesity,2020-04-28,2020-05-20,Gregory Chung,Poole LLC,283,Elective
+723,1523,Arthritis,2022-10-21,2022-10-22,James Young,Hansen-Torres,265,Urgent
+724,1524,Hypertension,2022-12-15,2022-12-25,Carla Combs,Park-Douglas,168,Urgent
+725,1525,Asthma,2020-09-01,2020-10-01,Peter Martinez,"Ruiz, Scott Mitchell and",403,Emergency
+726,1526,Cancer,2019-11-18,2019-12-11,Christopher Spears,"and Rodriguez Gallegos Henry,",433,Emergency
+727,1527,Arthritis,2022-08-22,2022-08-30,Carrie Howell,Ltd Miller,144,Urgent
+728,1528,Diabetes,2020-08-01,2020-08-26,Tina Ray,"Turner Bradford and Allison,",251,Emergency
+729,1529,Arthritis,2024-01-18,2024-02-15,Debbie Jones,Goodwin Ltd,404,Emergency
+730,1530,Asthma,2020-03-17,2020-04-10,Anthony Ortiz,Carrillo-Price,206,Emergency
+731,1531,Arthritis,2022-08-15,2022-09-01,Jason Stewart,and Sons Lee,207,Emergency
+732,1532,Cancer,2023-05-15,2023-05-19,Derek Dorsey,Rogers-Robles,263,Elective
+733,1533,Hypertension,2019-06-27,2019-07-19,William Carter,Massey Inc,414,Urgent
+734,1534,Hypertension,2023-10-29,2023-11-14,Angel Jones,Arias-Galvan,132,Urgent
+735,1535,Diabetes,2024-01-09,2024-01-20,Christopher Fowler,Scott-Moore,387,Elective
+736,1536,Cancer,2020-08-23,2020-08-29,Stephanie Herrera,Jarvis-Roberts,180,Emergency
+737,1537,Asthma,2020-01-07,2020-01-12,Scott Herring,Clay LLC,440,Urgent
+738,1538,Arthritis,2019-10-25,2019-11-15,Angela Cook,"Quinn, Bentley and Allen",377,Elective
+739,1539,Diabetes,2023-09-20,2023-10-08,Michael Davis,Williams PLC,277,Urgent
+740,1540,Arthritis,2020-01-12,2020-01-23,Thomas Hunt,"Griffith Mccullough Mendoza, and",375,Urgent
+741,1541,Asthma,2019-06-04,2019-06-07,Dylan Hale,Meyers-Moore,431,Urgent
+742,1542,Asthma,2021-12-14,2021-12-24,Bradley Holt,Blair-Bell,293,Emergency
+743,1543,Diabetes,2023-05-30,2023-06-01,Sandra Powers,Lester-Fletcher,243,Urgent
+744,1544,Arthritis,2019-08-26,2019-09-15,Evan Campbell,Rodriguez LLC,159,Urgent
+745,1545,Arthritis,2019-11-16,2019-12-02,Sylvia Villarreal,LLC Baldwin,371,Emergency
+746,1546,Arthritis,2022-04-23,2022-05-19,Matthew Hopkins,Riley PLC,304,Elective
+747,1547,Asthma,2020-02-20,2020-02-21,Joseph Miller,Snyder-Perry,482,Elective
+748,1548,Obesity,2022-10-19,2022-11-10,Charles Palmer,Perez-Carlson,349,Emergency
+749,1549,Arthritis,2022-02-05,2022-02-18,Michael Walters,"Richardson Mccormick, Cruz and",396,Elective
+750,1550,Cancer,2019-08-01,2019-08-09,Scott Smith,Underwood-Mcguire,320,Emergency
+751,1551,Arthritis,2021-06-19,2021-07-16,Nicole Jensen,"Galvan, Lopez Salazar and",497,Elective
+752,1552,Asthma,2020-06-28,2020-07-24,Brent Dickerson,Fisher-Perez,142,Urgent
+753,1553,Asthma,2019-10-06,2019-10-24,Nicole Young,"Maldonado Anderson and Adkins,",270,Urgent
+754,1554,Asthma,2022-07-17,2022-07-23,Jared Kemp,Ruiz PLC,445,Urgent
+755,1555,Hypertension,2021-05-22,2021-06-09,Dennis Gilbert,Ltd Watts,119,Urgent
+756,1556,Diabetes,2022-08-16,2022-09-04,William Mcguire,and Martinez Sons,264,Urgent
+757,1557,Cancer,2021-03-31,2021-04-18,Jesus Wagner,Harrington-Marshall,181,Emergency
+758,1558,Obesity,2021-09-06,2021-09-17,Jose Cooley,Robbins Inc,228,Elective
+759,1559,Diabetes,2023-08-26,2023-08-27,Andrew Clark,"and Conway George, Huff",197,Urgent
+760,1560,Asthma,2019-11-27,2019-12-07,Evelyn Patterson,Group Thompson,316,Emergency
+761,1561,Obesity,2023-03-07,2023-03-12,Maria Estes,Rodriguez-Arnold,462,Urgent
+762,1562,Diabetes,2022-10-03,2022-10-14,Mrs. Linda Miles,"and Sullivan, Mcclure Shields",255,Elective
+763,1563,Diabetes,2023-01-10,2023-01-30,Catherine Wiley,Charles LLC,211,Urgent
+764,1564,Cancer,2020-04-12,2020-05-04,Olivia Nichols,Morgan-Young,103,Urgent
+765,1565,Arthritis,2020-11-20,2020-12-15,Christie Vargas,"Garcia and Nguyen, Leonard",101,Urgent
+766,1566,Hypertension,2024-04-26,2024-05-24,Nathaniel Jacobson,PLC Fox,419,Emergency
+767,1567,Hypertension,2023-06-29,2023-07-07,Kayla Clark,"Bell Preston Washington, and",455,Urgent
+768,1568,Diabetes,2020-01-11,2020-02-07,Jessica Jackson,LLC Hernandez,497,Emergency
+769,1569,Arthritis,2022-06-05,2022-06-15,Lynn Benson,Steele PLC,276,Elective
+770,1570,Asthma,2024-01-28,2024-02-22,Michael Dodson MD,"and Sims, Gonzalez Huff",385,Elective
+771,1571,Cancer,2021-11-06,2021-11-07,David Nunez,Allen-Perez,298,Elective
+772,1572,Cancer,2021-07-21,2021-07-31,Lindsay Pierce,"and Alexander Crawford Graham,",286,Emergency
+773,1573,Cancer,2019-11-23,2019-12-06,Dr. Jeffrey Barnes Jr.,Moyer-Lamb,141,Urgent
+774,1574,Asthma,2019-05-30,2019-06-29,Kristie Roberts,Taylor-Wilson,215,Emergency
+775,1575,Asthma,2024-03-23,2024-04-14,Allison Harper,PLC Sutton,185,Emergency
+776,1576,Obesity,2019-06-23,2019-07-12,Heather Howard,and Sons Sanders,300,Emergency
+777,1577,Asthma,2022-01-30,2022-02-26,Vickie King,Gentry and Sons,307,Elective
+778,1578,Cancer,2022-11-12,2022-11-22,Christopher Yoder,Haynes-Silva,129,Elective
+779,1579,Cancer,2020-12-22,2020-12-27,Matthew Nelson,"Marshall, and Koch Harper",380,Elective
+780,1580,Diabetes,2022-05-22,2022-06-08,Martin Lynch,Duffy-Jackson,209,Emergency
+781,1581,Hypertension,2021-03-27,2021-04-23,David Hall,Brown-Diaz,392,Elective
+782,1582,Asthma,2022-06-22,2022-07-22,Benjamin Tyler,Mcdaniel-Castaneda,420,Urgent
+783,1583,Diabetes,2022-07-15,2022-07-19,Tyler Adams DDS,Lyons LLC,174,Emergency
+784,1584,Asthma,2022-06-06,2022-06-30,William White,PLC French,250,Elective
+785,1585,Diabetes,2020-12-29,2021-01-07,Amanda Webb,LLC Coleman,277,Urgent
+786,1586,Arthritis,2020-05-23,2020-06-12,Travis Holmes,Tucker-Warren,324,Elective
+787,1587,Obesity,2022-07-25,2022-08-22,Amy Small,Wang-Hill,330,Emergency
+788,1588,Arthritis,2021-04-01,2021-04-19,Katherine Gutierrez,Jones Ltd,443,Emergency
+789,1589,Arthritis,2020-07-20,2020-07-29,Susan Hess,"White West Herman, and",121,Elective
+790,1590,Diabetes,2020-02-28,2020-03-28,Kristen Thornton,Inc Newton,254,Emergency
+791,1591,Cancer,2023-08-30,2023-09-17,Jerry Fisher,Huerta-Sanchez,458,Elective
+792,1592,Obesity,2020-07-27,2020-08-24,Elizabeth Miller,Snyder-Parrish,470,Emergency
+793,1593,Diabetes,2021-03-28,2021-04-05,Reginald Grimes,Inc Bryant,214,Urgent
+794,1594,Diabetes,2022-05-08,2022-05-10,Steven Smith,Williams Inc,445,Emergency
+795,1595,Obesity,2021-06-16,2021-07-06,Katelyn Davis,"Smith White, and Ryan",108,Emergency
+796,1596,Arthritis,2023-10-31,2023-11-21,Matthew Jones,"Williams Dillon White, and",346,Urgent
+797,1597,Diabetes,2022-04-23,2022-05-11,Diana Tran,Vargas-Cohen,293,Elective
+798,1598,Obesity,2021-12-09,2021-12-12,Kevin Kelley,Gardner Group,482,Urgent
+799,1599,Obesity,2024-01-10,2024-02-02,Anthony Green,Garcia-Blake,265,Urgent
+800,1600,Diabetes,2019-11-17,2019-12-15,Jordan Porter,Castaneda-Tran,368,Emergency
+801,1601,Asthma,2022-01-05,2022-01-11,James Thompson,Kim-Ibarra,472,Elective
+802,1602,Arthritis,2024-01-15,2024-02-10,Andrea King,Boyer-Burgess,442,Urgent
+803,1603,Arthritis,2022-11-17,2022-12-15,Lucas Torres,Cross Ltd,116,Urgent
+804,1604,Obesity,2021-08-02,2021-08-26,Sarah Garcia,"Patel Payne, and Young",478,Urgent
+805,1605,Diabetes,2020-04-20,2020-04-23,Amanda Alvarado,Group Santana,496,Elective
+806,1606,Hypertension,2023-06-28,2023-06-30,Samantha Preston,Sons and Cook,368,Urgent
+807,1607,Asthma,2022-04-06,2022-04-30,David Maxwell,Martin-Rice,448,Elective
+808,1608,Cancer,2021-03-31,2021-04-16,Kevin Butler,"Ortiz, and Rios Price",302,Urgent
+809,1609,Obesity,2020-03-07,2020-03-29,Shannon Sanchez,Barnes-Williams,418,Elective
+810,1610,Cancer,2020-06-03,2020-06-21,Shelly Bright,Hardy-Gutierrez,280,Urgent
+811,1611,Asthma,2021-08-31,2021-09-17,Stephanie Wilcox,Cole LLC,113,Elective
+812,1612,Cancer,2022-09-22,2022-10-11,Amy Diaz,White-Rowe,484,Elective
+813,1613,Arthritis,2022-07-02,2022-07-15,Stacey Nguyen,"Rodriguez Harris, Willis and",179,Elective
+814,1614,Asthma,2019-06-18,2019-07-08,Peter Wright,"Santana Garcia, Alexander and",132,Elective
+815,1615,Hypertension,2019-07-19,2019-08-08,Eric Shaw,Collins-Lozano,335,Urgent
+816,1616,Cancer,2022-01-06,2022-01-27,Susan Gaines,Brown-Clark,169,Elective
+817,1617,Diabetes,2022-02-08,2022-02-28,Collin Green,"Mcmahon and Kim, Holmes",263,Urgent
+818,1618,Hypertension,2022-12-09,2022-12-28,Richard Harris,Gomez-Smith,206,Elective
+819,1619,Obesity,2020-06-14,2020-06-20,Charles Fernandez,"Hall Lee Bailey, and",356,Urgent
+820,1620,Obesity,2021-03-12,2021-03-25,Kyle Williams MD,"Brennan Bentley, and Hunter",354,Urgent
+821,1621,Asthma,2022-12-27,2023-01-12,Susan Rios DDS,"Mullins, Gray and Reed",411,Elective
+822,1622,Obesity,2019-12-08,2020-01-05,Sarah Ibarra,Anderson Group,200,Urgent
+823,1623,Arthritis,2023-06-19,2023-07-14,Jonathan Burns MD,"Walsh, Howell and Jennings",312,Elective
+824,1624,Hypertension,2019-05-10,2019-06-07,Jennifer Miller,Haney-Marshall,484,Urgent
+825,1625,Asthma,2021-06-11,2021-06-27,Zachary Scott,"Rich and Roach, King",305,Elective
+826,1626,Asthma,2019-10-27,2019-11-12,Dennis Robbins,"Johnson, and Petty Rubio",428,Emergency
+827,1627,Cancer,2022-08-27,2022-09-15,Sean Rodgers,"Morse, Hudson Williams and",342,Elective
+828,1628,Arthritis,2019-08-08,2019-08-14,Nathan Payne,"Kane, and Dickson Schwartz",497,Emergency
+829,1629,Arthritis,2023-02-12,2023-02-17,Kristina Gray,Inc Mccullough,128,Elective
+830,1630,Hypertension,2021-05-04,2021-05-10,Regina Bryant,Taylor-Wong,338,Elective
+831,1631,Obesity,2021-07-11,2021-07-28,Karen Donovan,Avery-Roy,335,Elective
+832,1632,Diabetes,2021-02-10,2021-02-18,Amber Lopez,LLC Anderson,345,Emergency
+833,1633,Diabetes,2021-10-16,2021-11-04,Vernon Diaz,Castaneda-Young,380,Elective
+834,1634,Diabetes,2019-10-03,2019-10-25,Luke Nunez,"and Thomas Strong, Cook",109,Urgent
+835,1635,Obesity,2020-04-26,2020-05-02,Mary Williams,Wells-Price,258,Elective
+836,1636,Obesity,2019-09-13,2019-09-19,Gina Richards,Rios Ltd,394,Emergency
+837,1637,Diabetes,2022-01-20,2022-02-06,Julie West,Vincent-Hill,102,Emergency
+838,1638,Obesity,2023-10-14,2023-11-04,Greg Scott,Brooks LLC,130,Elective
+839,1639,Diabetes,2019-11-23,2019-11-26,Tracy Serrano,Group Carpenter,148,Urgent
+840,1640,Cancer,2023-12-05,2023-12-31,Rhonda Gilbert,"Henderson Carpenter and Barrett,",431,Elective
+841,1641,Arthritis,2021-02-01,2021-02-07,Penny Bryant,Mcdaniel-Walsh,145,Emergency
+842,1642,Cancer,2022-06-30,2022-07-01,Edward Webster,Ross-Jones,396,Urgent
+843,1643,Arthritis,2023-11-09,2023-11-29,Brandon Flores,"Mathews, Smith and Moss",216,Elective
+844,1644,Hypertension,2020-07-30,2020-08-10,Courtney Crane,"and Lawrence, Williams Thomas",365,Elective
+845,1645,Arthritis,2022-04-10,2022-04-19,Eric Wallace,Wilkerson Group,203,Elective
+846,1646,Obesity,2020-01-02,2020-01-16,Nicole Norton,Villanueva-Garcia,169,Urgent
+847,1647,Hypertension,2023-11-10,2023-12-01,Angela Cunningham,Duffy-Bowman,362,Emergency
+848,1648,Diabetes,2021-02-14,2021-02-18,Jessica Morgan,Tyler-Velasquez,402,Urgent
+849,1649,Hypertension,2022-07-16,2022-08-13,Shari Foster,James Inc,428,Emergency
+850,1650,Diabetes,2023-05-15,2023-05-27,Danielle Collins,Montgomery-Jones,345,Elective
+851,1651,Arthritis,2020-04-30,2020-05-22,Beth Mckenzie,Montgomery-Anthony,461,Urgent
+852,1652,Asthma,2021-01-12,2021-01-25,Evan Johnson,Davis-Padilla,454,Urgent
+853,1653,Arthritis,2019-05-23,2019-06-02,Wendy Rivera,Ellison-Hayden,273,Emergency
+854,1654,Obesity,2023-04-23,2023-05-09,Cindy Maxwell,Long-Lee,231,Emergency
+855,1655,Hypertension,2022-12-07,2023-01-01,Crystal Hays,Graves LLC,434,Urgent
+856,1656,Arthritis,2020-10-25,2020-11-04,Jay Barr,and Sons Dixon,191,Elective
+857,1657,Obesity,2021-04-08,2021-05-01,Lisa Long,"Clark, Garza Tate and",231,Elective
+858,1658,Arthritis,2020-09-09,2020-10-04,Brianna Kelly,Bates Inc,371,Emergency
+859,1659,Arthritis,2019-12-06,2019-12-08,David Hanson,LLC Sanford,439,Emergency
+860,1660,Asthma,2023-02-16,2023-03-06,David Stevens,and Harper Sons,365,Elective
+861,1661,Hypertension,2023-09-12,2023-10-12,Richard Ayala,"Young Mcclain, Newman and",270,Emergency
+862,1662,Cancer,2019-11-21,2019-12-11,Nathan Adams,"Ray, Cain and Miller",436,Elective
+863,1663,Hypertension,2019-07-14,2019-07-19,Jennifer Munoz,Zamora-Rivers,413,Elective
+864,1664,Obesity,2019-10-03,2019-11-02,Beth Brown,"and Perez Smith, Kim",339,Emergency
+865,1665,Arthritis,2019-07-04,2019-07-06,Karen Jones,Johnson-Wilson,500,Elective
+866,1666,Hypertension,2019-05-26,2019-06-08,Seth Burnett,Delacruz-Chavez,328,Emergency
+867,1667,Obesity,2021-12-12,2021-12-18,Kevin Johnson,"and Gonzalez, Warren Moore",321,Elective
+868,1668,Hypertension,2021-05-22,2021-06-01,Julie Garza,Ramirez-Humphrey,101,Urgent
+869,1669,Diabetes,2020-09-03,2020-09-15,Brian Mack,and Sons Ford,424,Emergency
+870,1670,Arthritis,2022-03-30,2022-04-13,Jennifer Johnson,"and Wells, Thomas Kline",449,Urgent
+871,1671,Hypertension,2019-12-20,2020-01-18,Joseph Barnes,Wood-Herring,486,Elective
+872,1672,Obesity,2022-01-21,2022-02-20,Daryl Cross,Wilkerson LLC,236,Urgent
+873,1673,Obesity,2020-05-19,2020-06-12,Jonathan Edwards,Brown-Henry,196,Emergency
+874,1674,Diabetes,2024-02-20,2024-03-08,Adam Hardy,Sheppard-Livingston,477,Emergency
+875,1675,Cancer,2023-08-31,2023-09-07,Robert Ashley,Golden PLC,252,Elective
+876,1676,Hypertension,2023-01-19,2023-01-28,Mary Vaughn,"and Perez, Bennett Townsend",289,Emergency
+877,1677,Obesity,2023-11-20,2023-12-17,Steven Simmons,"Johnson, and Benson Harris",191,Emergency
+878,1678,Obesity,2021-07-28,2021-08-03,Mrs. Jessica Martinez,"and Clay, Morton Cunningham",459,Urgent
+879,1679,Asthma,2023-04-04,2023-04-27,Erin Arias,Anderson-Estrada,265,Emergency
+880,1680,Obesity,2020-08-11,2020-08-24,Daniel Golden,and Sons Carlson,138,Elective
+881,1681,Hypertension,2020-01-28,2020-02-21,Anthony Malone,Gonzalez Inc,154,Urgent
+882,1682,Asthma,2020-01-07,2020-02-05,Charlotte Reyes MD,Schaefer-Hoffman,219,Emergency
+883,1683,Asthma,2020-04-20,2020-05-17,Miguel Green,Wilson Group,301,Elective
+884,1684,Obesity,2020-03-18,2020-03-25,Frederick White,"and Vargas Reynolds Evans,",395,Elective
+885,1685,Diabetes,2020-06-18,2020-06-23,Lisa Ruiz,"Cantu and Tanner Rojas,",412,Emergency
+886,1686,Cancer,2023-07-15,2023-07-27,Cody Rice,"Thornton, Adams Mccarty and",436,Elective
+887,1687,Hypertension,2023-10-02,2023-10-24,April Foster,Cantrell-Griffith,249,Urgent
+888,1688,Diabetes,2021-01-13,2021-02-05,Justin Russell,Martin Group,147,Urgent
+889,1689,Hypertension,2022-05-16,2022-05-31,Daniel Thomas,and Sons Nelson,408,Elective
+890,1690,Hypertension,2019-10-22,2019-11-01,Emily Williamson,Ramirez-Hill,144,Emergency
+891,1691,Obesity,2019-08-09,2019-09-03,Veronica Christian,Jackson-Butler,268,Emergency
+892,1692,Asthma,2023-12-30,2024-01-27,Monica Odonnell,Miller-Avila,357,Elective
+893,1693,Diabetes,2022-07-11,2022-08-03,Cody Berger,Reyes-Crawford,176,Elective
+894,1694,Obesity,2020-09-19,2020-10-06,Jeffrey White,Marshall-Smith,200,Emergency
+895,1695,Cancer,2019-09-06,2019-09-07,Stacey Burgess,"and Peterson Matthews Robinson,",142,Urgent
+896,1696,Obesity,2019-11-22,2019-12-22,Ethan Spencer,Nelson PLC,442,Emergency
+897,1697,Cancer,2020-07-22,2020-07-24,Jonathan Baker,Perez-Mitchell,177,Elective
+898,1698,Cancer,2022-03-01,2022-03-19,Tonya Burton,"Gross, Thompson Smith and",134,Urgent
+899,1699,Diabetes,2023-03-01,2023-03-21,Phillip Campos,"Burch, Moore and Thompson",355,Urgent
+900,1700,Obesity,2021-04-22,2021-05-11,Billy Rodgers,Hamilton Group,361,Urgent
+901,1701,Obesity,2020-09-23,2020-09-25,Sherri Campbell,Shaw LLC,421,Urgent
+902,1702,Cancer,2023-01-08,2023-01-19,Alex Neal,"and Day, Lewis Coleman",136,Emergency
+903,1703,Asthma,2022-08-17,2022-09-08,Mark Martin,Stone-Perez,203,Elective
+904,1704,Hypertension,2021-06-15,2021-06-25,James Smith,Ltd Foley,114,Urgent
+905,1705,Obesity,2024-03-01,2024-03-20,Amber Walker,Ward-Mayer,114,Urgent
+906,1706,Hypertension,2023-12-11,2024-01-08,Laura Pena,and Martinez Sons,146,Elective
+907,1707,Arthritis,2022-05-04,2022-05-05,Tracy Wilson,Group Anderson,379,Elective
+908,1708,Arthritis,2021-12-01,2021-12-29,Michelle Cox,"Garcia, and Marshall Maxwell",288,Emergency
+909,1709,Hypertension,2021-09-21,2021-10-10,Marie Reed,Inc Martinez,355,Elective
+910,1710,Hypertension,2020-03-20,2020-04-09,Philip Vaughn,"Mcmahon Ortiz, Owens and",424,Elective
+911,1711,Asthma,2024-03-29,2024-04-16,Kyle Montes,Williams-Saunders,108,Emergency
+912,1712,Obesity,2024-03-12,2024-03-25,Mr. Ronald Hoover,Spencer Ltd,258,Emergency
+913,1713,Cancer,2022-03-21,2022-04-06,Daniel Hurley,Mathis-Schwartz,113,Emergency
+914,1714,Diabetes,2020-07-23,2020-08-09,Nicole Young,Romero-Ramsey,162,Emergency
+915,1715,Obesity,2024-03-10,2024-04-07,Christopher Mills,Avery and Sons,442,Emergency
+916,1716,Arthritis,2020-03-15,2020-03-29,Richard Webster,Ltd Richardson,172,Urgent
+917,1717,Diabetes,2021-05-10,2021-05-16,David Soto,and Sons Williams,241,Urgent
+918,1718,Diabetes,2020-12-29,2021-01-07,Michael Paul,Carter-Reyes,322,Elective
+919,1719,Arthritis,2020-03-23,2020-03-29,Robert Gregory,LLC Gray,456,Urgent
+920,1720,Hypertension,2023-07-13,2023-07-25,Ashley Lane,"Gonzalez Anderson Jacobson, and",415,Emergency
+921,1721,Asthma,2023-07-20,2023-08-02,Jennifer Brown,"Miller Massey Lopez, and",261,Urgent
+922,1722,Diabetes,2020-02-14,2020-03-01,Kristen Aguirre,"Taylor Walsh Hawkins, and",424,Urgent
+923,1723,Arthritis,2023-05-28,2023-06-22,Kathryn Trevino,LLC Brown,264,Elective
+924,1724,Cancer,2022-06-12,2022-06-27,Amanda Ramos,Nelson-Wong,211,Urgent
+925,1725,Cancer,2023-12-12,2023-12-13,Mr. William Decker,LLC Berry,114,Elective
+926,1726,Hypertension,2023-11-06,2023-11-12,Michael Grant,Anderson-Jenkins,288,Emergency
+927,1727,Arthritis,2023-05-16,2023-05-30,Megan Jones,Wells and Sons,400,Elective
+928,1728,Diabetes,2022-10-12,2022-10-14,Mr. Andrew Hall Jr.,"Allen, Williams and Phillips",377,Elective
+929,1729,Diabetes,2023-12-30,2024-01-14,Joseph Hernandez,Gonzalez-Cummings,324,Elective
+930,1730,Hypertension,2024-02-26,2024-03-09,Bryan Brock,"and Richardson Webster Smith,",142,Elective
+931,1731,Asthma,2021-11-07,2021-11-26,Austin Henderson,Hudson-Flores,458,Emergency
+932,1732,Hypertension,2020-02-03,2020-02-04,Jessica Bruce MD,Inc Rios,304,Urgent
+933,1733,Arthritis,2019-07-05,2019-07-20,Kenneth Green,PLC Thompson,267,Emergency
+934,1734,Asthma,2021-11-13,2021-11-23,Shelley Garcia,"Rosario Wells, Roberts and",466,Urgent
+935,1735,Diabetes,2019-08-15,2019-09-09,Justin Douglas,Ramirez-Taylor,145,Elective
+936,1736,Asthma,2023-07-19,2023-08-14,William Faulkner,Murphy-Mason,203,Emergency
+937,1737,Diabetes,2023-04-06,2023-05-06,Stephanie Davis,"Edwards Johnson, and Burgess",162,Emergency
+938,1738,Arthritis,2019-10-08,2019-10-28,Ronald Parker,LLC Spears,340,Elective
+939,1739,Obesity,2020-08-10,2020-09-06,Kevin Tucker,Perez-Smith,346,Emergency
+940,1740,Asthma,2019-09-26,2019-10-14,Katrina Allen,and Sons Mcbride,415,Emergency
+941,1741,Cancer,2021-02-11,2021-02-19,Alicia Lopez,Sons and Chapman,183,Urgent
+942,1742,Arthritis,2019-09-05,2019-09-29,Stephen Lopez,Cole-Davila,394,Elective
+943,1743,Asthma,2021-03-01,2021-03-20,Alexandra Sims,"Pearson, and Lynch Oconnor",124,Urgent
+944,1744,Cancer,2024-04-19,2024-05-14,Andrea Lee,Rivera-Peck,278,Urgent
+945,1745,Cancer,2023-04-27,2023-05-03,Olivia Anderson,Hess-White,355,Elective
+946,1746,Cancer,2022-07-06,2022-07-26,Michelle Barnett,"Fox and Moreno Williams,",451,Elective
+947,1747,Arthritis,2020-10-31,2020-11-18,Johnathan Mcmahon,Johnson-Estrada,300,Urgent
+948,1748,Cancer,2023-09-08,2023-09-22,Deborah Lawson,Rivera-Mosley,421,Elective
+949,1749,Cancer,2022-11-20,2022-12-19,Diana Boyd,"Diaz Smith Johnson, and",398,Emergency
+950,1750,Arthritis,2020-07-04,2020-08-02,Crystal Ritter,Harris-Ingram,378,Emergency
+951,1751,Asthma,2023-06-24,2023-07-13,Carla Mcneil,and Esparza Sons,198,Urgent
+952,1752,Hypertension,2020-10-06,2020-10-14,Peggy Nunez,Hunt Sons and,260,Elective
+953,1753,Cancer,2023-03-16,2023-04-02,Kenneth White,LLC Hernandez,441,Emergency
+954,1754,Arthritis,2019-09-16,2019-09-21,Leonard Alvarez,Perez-Smith,199,Urgent
+955,1755,Asthma,2021-04-10,2021-04-18,Henry Rogers,"Foster Lamb, Graham and",170,Elective
+956,1756,Diabetes,2019-07-21,2019-08-17,George Smith,Sanchez LLC,288,Elective
+957,1757,Cancer,2021-12-14,2021-12-21,Anthony Anderson,Fox-Anthony,425,Urgent
+958,1758,Cancer,2023-09-19,2023-10-16,Meghan Bailey,"Fuentes Knight, Sandoval and",459,Emergency
+959,1759,Cancer,2024-01-27,2024-02-26,Jason Phillips,Hudson-Williams,416,Emergency
+960,1760,Arthritis,2020-04-03,2020-05-03,Bailey Ibarra,"Lowery, Dunn Anderson and",180,Elective
+961,1761,Hypertension,2020-04-16,2020-04-22,Kelsey Simpson,Mullen-Hernandez,470,Urgent
+962,1762,Hypertension,2019-08-23,2019-09-05,Sarah Guerra,"Herman, Liu and Hill",370,Emergency
+963,1763,Diabetes,2021-07-01,2021-07-23,Tony Matthews,"Davis White, Flores and",482,Elective
+964,1764,Obesity,2022-08-21,2022-09-04,David Gonzalez,Williams-Jones,260,Emergency
+965,1765,Cancer,2020-08-06,2020-08-26,Michael Villanueva,Inc Holloway,103,Emergency
+966,1766,Diabetes,2022-01-16,2022-02-10,Alan Cain,"Phillips Jones and Wu,",430,Elective
+967,1767,Diabetes,2021-08-02,2021-08-04,Melissa Turner,"Wilson and Lopez, Molina",190,Urgent
+968,1768,Obesity,2020-03-17,2020-04-13,Alexander Robles,Jones-Garrett,265,Emergency
+969,1769,Obesity,2020-07-23,2020-08-03,Joseph Carr,"and Brown, James Green",314,Emergency
+970,1770,Hypertension,2022-07-22,2022-07-24,David Poole,"Meadows and Nelson, Owen",314,Urgent
+971,1771,Hypertension,2020-08-08,2020-08-21,Cynthia Thomas,Sons and Gallegos,363,Emergency
+972,1772,Asthma,2023-09-29,2023-10-06,Rebecca Reed,Davis Group,359,Emergency
+973,1773,Cancer,2022-01-05,2022-01-08,Steven Boyle,Herrera Group,420,Urgent
+974,1774,Cancer,2020-06-22,2020-07-20,Bryan Wu,Juarez-Weiss,221,Emergency
+975,1775,Obesity,2019-10-26,2019-10-29,James Quinn,Dawson-Jones,264,Elective
+976,1776,Arthritis,2024-02-21,2024-03-19,Ryan Rich,Hickman Group,470,Urgent
+977,1777,Hypertension,2023-01-07,2023-01-08,James Robinson,Herman-Ewing,256,Emergency
+978,1778,Cancer,2023-09-21,2023-10-01,Edwin Sparks,Gutierrez Inc,389,Emergency
+979,1779,Arthritis,2022-12-07,2022-12-21,Tyler Parsons,Hurley-Gill,217,Emergency
+980,1780,Obesity,2022-12-13,2022-12-28,Kirk Rich II,Dillon PLC,371,Emergency
+981,1781,Hypertension,2022-11-16,2022-11-21,Andrew Neal,"Murphy, and Garcia Jones",384,Elective
+982,1782,Asthma,2019-06-19,2019-07-17,Susan Silva,Ramsey-Thomas,165,Elective
+983,1783,Obesity,2023-01-29,2023-02-18,Lynn York,Miller and Sons,490,Emergency
+984,1784,Cancer,2023-11-30,2023-12-12,Ellen Bush,"Chung Herrera, and Pollard",491,Elective
+985,1785,Obesity,2021-03-26,2021-04-20,Anthony Smith,"and Hernandez Waters, Cruz",340,Urgent
+986,1786,Diabetes,2021-08-21,2021-09-03,Mary Schwartz,Schmidt Sons and,283,Elective
+987,1787,Cancer,2024-01-03,2024-01-25,Victoria Osborne,"and Carroll Orr Kelly,",494,Urgent
+988,1788,Hypertension,2024-03-23,2024-04-21,Regina Glass,"Smith and Rose Rivera,",487,Emergency
+989,1789,Cancer,2022-12-03,2022-12-10,Craig Ray,Odonnell-Watts,334,Emergency
+990,1790,Asthma,2021-09-25,2021-10-23,Carlos Steele,Inc Roberts,366,Urgent
+991,1791,Asthma,2020-08-23,2020-08-26,Michael Pugh,LLC Chaney,490,Emergency
+992,1792,Asthma,2020-09-18,2020-10-16,Mark Mccarthy,"Hutchinson, Wilson Daniel and",384,Elective
+993,1793,Diabetes,2022-08-01,2022-08-30,Shane Green,Davis-Martin,157,Elective
+994,1794,Hypertension,2020-01-11,2020-01-25,Hayley Payne,"and Thompson Cook Wiggins,",214,Urgent
+995,1795,Hypertension,2020-10-16,2020-10-17,Christopher Sharp,Baldwin PLC,125,Elective
+996,1796,Cancer,2024-04-29,2024-05-19,Joseph Chandler,Heath-Brown,332,Emergency
+997,1797,Cancer,2022-07-05,2022-07-06,Brandi Elliott,"Mendez, and Smith Munoz",243,Urgent
+998,1798,Diabetes,2019-08-27,2019-09-15,Brian Fox,Inc Daugherty,377,Emergency
+999,1799,Hypertension,2024-03-10,2024-03-22,Paul Coleman,Gonzalez LLC,224,Urgent
+1000,1800,Asthma,2023-02-16,2023-03-09,Kelly Thompson,Hunter-Hughes,204,Elective
+1001,1801,Diabetes,2024-04-25,2024-05-14,Corey Perez,"and Woods, Rodriguez Williams",415,Elective
+1002,1802,Asthma,2023-09-25,2023-10-13,Blake Phillips,Lowery-Howard,409,Urgent
+1003,1803,Arthritis,2022-09-12,2022-09-21,Nicole Phelps,Colon-Leon,418,Emergency
+1004,1804,Diabetes,2019-06-30,2019-07-22,Lorraine Powers,Boyle-Woods,449,Emergency
+1005,1805,Diabetes,2023-02-12,2023-02-27,Michael Colon,"and Graham Morris, Gonzales",397,Urgent
+1006,1806,Obesity,2020-01-23,2020-02-01,Taylor Sullivan,Tucker-Moyer,316,Elective
+1007,1807,Asthma,2022-11-25,2022-12-11,Natalie Howell,Sons and Stephenson,137,Elective
+1008,1808,Diabetes,2021-02-10,2021-02-17,Lonnie Duncan,Hernandez PLC,138,Elective
+1009,1809,Cancer,2023-01-30,2023-02-27,Bruce Rivera,Dougherty Group,323,Emergency
+1010,1810,Arthritis,2019-08-24,2019-09-17,Jordan Shannon,"Morgan Zimmerman, Matthews and",478,Urgent
+1011,1811,Arthritis,2024-02-05,2024-02-06,Cindy Jones,Jimenez-Huff,205,Urgent
+1012,1812,Arthritis,2021-08-30,2021-09-25,Reginald Mckinney,Stevenson-Chen,286,Emergency
+1013,1813,Asthma,2022-01-07,2022-01-25,Tiffany Hunt,Parker-White,416,Urgent
+1014,1814,Arthritis,2023-09-08,2023-10-06,Frank Pierce,"Vang Schneider and Torres,",114,Elective
+1015,1815,Cancer,2021-10-07,2021-10-10,Olivia White,Booth-Williams,215,Elective
+1016,1816,Cancer,2020-02-29,2020-03-17,Laura Hill,Gray-Black,151,Urgent
+1017,1817,Obesity,2019-08-06,2019-09-03,Angela Rogers,Johnson-Garcia,362,Emergency
+1018,1818,Obesity,2019-08-06,2019-08-09,James Smith,"Salinas Terrell Villanueva, and",292,Urgent
+1019,1819,Asthma,2021-12-06,2021-12-12,Brian Cooper,Phelps Group,248,Emergency
+1020,1820,Asthma,2020-05-19,2020-06-11,Jonathan Jimenez,"Harrison and Erickson, Barnett",297,Elective
+1021,1821,Hypertension,2019-12-27,2019-12-29,Ashley Bishop,Fischer Ltd,311,Emergency
+1022,1822,Cancer,2022-06-04,2022-06-13,Charles Harris,Rhodes-Kelly,201,Urgent
+1023,1823,Diabetes,2023-01-18,2023-02-03,Brandon Richardson,"Tate Pierce and Jackson,",394,Emergency
+1024,1824,Diabetes,2023-07-25,2023-07-28,Shane Wong,Inc Daniel,167,Elective
+1025,1825,Arthritis,2020-07-17,2020-08-09,Michael Oliver,"and Roberson Lee Young,",356,Urgent
+1026,1826,Obesity,2023-02-03,2023-02-23,John Cooper,Giles-Miller,441,Emergency
+1027,1827,Arthritis,2021-11-27,2021-12-08,Daniel Freeman,"Martinez, and Snyder Hill",125,Elective
+1028,1828,Hypertension,2020-08-18,2020-08-24,Adriana Gould,Barber-Page,496,Emergency
+1029,1829,Diabetes,2019-07-06,2019-08-02,Amanda Hall,"and Hess Delgado Foster,",359,Emergency
+1030,1830,Asthma,2024-02-17,2024-02-19,Michael Mcbride,Johnson-Holland,174,Emergency
+1031,1831,Arthritis,2021-09-06,2021-10-05,Deborah Wise,"and Gonzales Dunn, Camacho",142,Emergency
+1032,1832,Diabetes,2021-12-17,2022-01-07,Ronald Edwards,"Rodriguez Diaz Daugherty, and",119,Elective
+1033,1833,Arthritis,2022-09-20,2022-10-07,Raymond Bowen,Rowland-Abbott,143,Emergency
+1034,1834,Asthma,2021-12-13,2021-12-20,Jill Bailey,"Murphy, Reid Knox and",452,Elective
+1035,1835,Arthritis,2021-10-12,2021-10-27,Jennifer Pope,Ryan-Mcneil,219,Emergency
+1036,1836,Asthma,2023-08-08,2023-08-21,Taylor Craig,"Ramos Miller and Moore,",107,Emergency
+1037,1837,Obesity,2019-11-15,2019-12-13,Kristy Waters,Sons Cherry and,170,Elective
+1038,1838,Asthma,2021-12-17,2021-12-26,Elizabeth Blevins,Cook LLC,135,Emergency
+1039,1839,Cancer,2022-11-08,2022-11-11,Janice Jones,Phillips Ltd,234,Emergency
+1040,1840,Arthritis,2020-02-24,2020-03-16,Joann Anderson,"Oliver Griffin Johnson, and",279,Elective
+1041,1841,Asthma,2022-05-28,2022-06-22,Christine Mejia,Gregory Group,111,Elective
+1042,1842,Hypertension,2022-09-03,2022-09-30,Pamela Reed,"and Camacho Thomas Malone,",317,Elective
+1043,1843,Arthritis,2020-04-07,2020-04-30,William Holmes,LLC Smith,125,Emergency
+1044,1844,Arthritis,2019-08-25,2019-09-04,Heather Bowman,"Cunningham Andrade and Butler,",107,Elective
+1045,1845,Obesity,2021-05-28,2021-06-09,Brittany Burns,Curtis-Lin,286,Urgent
+1046,1846,Cancer,2024-02-25,2024-03-08,Amber Carpenter,Ltd Smith,314,Emergency
+1047,1847,Diabetes,2019-09-08,2019-09-09,Kimberly Castaneda,Inc Sanchez,331,Elective
+1048,1848,Asthma,2023-05-25,2023-05-29,Jessica Vasquez,"Rice, Cooper Rivera and",388,Elective
+1049,1849,Arthritis,2023-07-11,2023-08-01,Joseph Robinson,Garcia LLC,214,Elective
+1050,1850,Cancer,2024-03-20,2024-04-05,Travis Morales,Bell Ltd,303,Emergency
+1051,1851,Hypertension,2021-11-05,2021-11-06,Carrie Montes,"Hogan, Young Holmes and",329,Urgent
+1052,1852,Hypertension,2023-08-27,2023-08-28,Alexander Walters,Vazquez-Sanchez,265,Urgent
+1053,1853,Obesity,2022-05-26,2022-05-30,Justin Paul,Mcintyre Ltd,179,Elective
+1054,1854,Hypertension,2021-09-13,2021-09-16,Curtis Fox,"White Roberts and Lee,",389,Emergency
+1055,1855,Obesity,2024-03-10,2024-03-15,Theresa Harrison,"Simpson Espinoza, and Thompson",122,Urgent
+1056,1856,Asthma,2022-09-26,2022-10-24,Mark Maynard,and Moore Sons,230,Urgent
+1057,1857,Arthritis,2019-12-26,2019-12-27,Randy Graham,"and Mclaughlin Powers Stevens,",111,Elective
+1058,1858,Arthritis,2021-01-18,2021-02-11,Michael Jenkins,"and Anderson, Porter Becker",124,Elective
+1059,1859,Cancer,2021-02-23,2021-03-20,Amy Johnson,Bailey-Hunt,302,Emergency
+1060,1860,Arthritis,2020-03-15,2020-03-22,Timothy Wagner,"King and Bryant Olsen,",192,Elective
+1061,1861,Asthma,2019-09-22,2019-09-28,Kara Stevens,"Watson Johnson Joseph, and",108,Emergency
+1062,1862,Obesity,2023-12-07,2023-12-13,David Keller,Group Evans,226,Emergency
+1063,1863,Arthritis,2020-07-01,2020-07-09,Emily Sanders,"Collins Porter and Rodgers,",337,Elective
+1064,1864,Obesity,2020-05-12,2020-05-17,Chris Green,"and Goodwin, Hernandez Andrade",141,Elective
+1065,1865,Asthma,2022-08-29,2022-09-10,Kurt Hamilton,Solomon PLC,476,Urgent
+1066,1866,Cancer,2019-11-01,2019-11-19,Richard Jones,Flores Sons and,461,Emergency
+1067,1867,Cancer,2019-08-16,2019-09-15,Brian Herrera,Lowe LLC,362,Emergency
+1068,1868,Diabetes,2021-02-28,2021-03-14,Robert Perkins,"Lopez Keller, Williams and",395,Emergency
+1069,1869,Asthma,2020-09-07,2020-09-30,Peter Nunez,Brown-Wood,377,Elective
+1070,1870,Arthritis,2024-02-16,2024-02-28,Diane Richardson,Martinez-Davis,143,Elective
+1071,1871,Cancer,2021-01-16,2021-01-27,Julia Monroe,Alexander-Oconnor,244,Elective
+1072,1872,Arthritis,2023-01-31,2023-02-14,Michael Palmer,Carlson-Stone,156,Emergency
+1073,1873,Hypertension,2022-07-29,2022-08-21,Hector King,"George Ward, and Clark",457,Emergency
+1074,1874,Diabetes,2022-04-27,2022-05-01,Michael Webster,Nicholson-Johnson,147,Urgent
+1075,1875,Asthma,2020-06-06,2020-06-22,Christy Maxwell,PLC Carr,427,Elective
+1076,1876,Asthma,2019-11-02,2019-11-28,Jorge Armstrong,Alexander-Middleton,316,Elective
+1077,1877,Obesity,2022-09-12,2022-09-22,Alexander Patterson,Horton-Martinez,469,Urgent
+1078,1878,Arthritis,2021-01-10,2021-01-25,Richard Rodgers,Group Schneider,260,Emergency
+1079,1879,Hypertension,2019-11-05,2019-11-08,Jasmine King,PLC Obrien,426,Emergency
+1080,1880,Cancer,2021-02-17,2021-03-07,Nancy Sutton,Ramos-Holt,404,Urgent
+1081,1881,Diabetes,2023-06-04,2023-06-27,Brittany Anderson,"Patterson and Peterson, Velazquez",451,Emergency
+1082,1882,Diabetes,2023-09-07,2023-10-06,Heather Long,"Jensen and Jackson, Greene",131,Emergency
+1083,1883,Hypertension,2022-09-29,2022-10-09,Amy Hawkins,Mathews-Lawrence,237,Emergency
+1084,1884,Obesity,2022-02-03,2022-02-08,Victor Fowler,"Morales, Johnson and Carlson",374,Urgent
+1085,1885,Hypertension,2024-02-14,2024-03-02,Sharon Hall,"Wilson, Ward Taylor and",164,Elective
+1086,1886,Hypertension,2020-09-10,2020-09-21,Jeffrey Arellano,Torres-Johnson,293,Urgent
+1087,1887,Hypertension,2023-01-24,2023-01-27,Mary Johnson,Inc Mcbride,102,Urgent
+1088,1888,Obesity,2021-10-01,2021-10-23,Kimberly Key,"and Dunlap, Wright Mays",298,Emergency
+1089,1889,Arthritis,2021-06-05,2021-06-11,Tara Lopez,Sullivan-Crosby,424,Elective
+1090,1890,Arthritis,2023-08-09,2023-08-26,Angela Lara,"and Shaw, Davis Pollard",274,Urgent
+1091,1891,Asthma,2020-12-22,2021-01-16,Laurie Brewer,Williams LLC,261,Urgent
+1092,1892,Hypertension,2022-06-21,2022-07-10,Margaret Hensley DVM,Franklin Ltd,360,Elective
+1093,1893,Arthritis,2021-05-05,2021-05-15,Adam Bowers,Galloway-Barnett,321,Elective
+1094,1894,Asthma,2024-04-20,2024-05-10,Renee Odom,"Miller Olson, and Collins",124,Elective
+1095,1895,Asthma,2022-06-13,2022-07-05,Amanda Morris,"Wheeler and Miller Burch,",117,Elective
+1096,1896,Hypertension,2023-09-01,2023-09-18,Gregory Oneill,Mercer-Booker,331,Emergency
+1097,1897,Cancer,2020-03-14,2020-04-01,Erika Smith,"and Burke Skinner Myers,",440,Urgent
+1098,1898,Hypertension,2022-06-05,2022-06-29,Michelle Harmon,"and Parker, Stout Chase",308,Elective
+1099,1899,Asthma,2019-12-19,2020-01-16,Shane Russell,"Fernandez Harris, and Wilson",475,Urgent
+1100,1900,Hypertension,2020-12-06,2020-12-09,Rhonda Miller,Young-Myers,194,Emergency
+1101,1901,Cancer,2019-05-13,2019-06-10,Aaron Turner,Johnson PLC,382,Emergency
+1102,1902,Hypertension,2023-01-17,2023-02-05,Angela Anderson,"Barber Waters Castillo, and",316,Elective
+1103,1903,Arthritis,2022-07-28,2022-08-16,Caitlin Jackson,Jarvis-Craig,346,Elective
+1104,1904,Diabetes,2022-10-15,2022-11-05,Jeremy Stout,Schneider-Patton,109,Urgent
+1105,1905,Obesity,2020-05-25,2020-06-06,Michele Warren,"Kane Porter and Robinson,",226,Elective
+1106,1906,Obesity,2021-02-13,2021-03-03,Eric English,Archer Inc,449,Urgent
+1107,1907,Cancer,2023-05-31,2023-06-25,Shirley Armstrong,Castaneda-Powell,379,Emergency
+1108,1908,Arthritis,2020-01-18,2020-01-26,Mary Miller,"King, Williams and Terry",214,Urgent
+1109,1909,Cancer,2020-08-19,2020-08-28,Steve Anderson,Henry PLC,152,Urgent
+1110,1910,Diabetes,2022-12-24,2023-01-22,Candice Harris,"and Carpenter, Hernandez Chang",415,Emergency
+1111,1911,Asthma,2020-09-05,2020-09-25,Rhonda Lucas,Santiago-Bush,261,Emergency
+1112,1912,Arthritis,2022-09-10,2022-09-22,Cody Mcintyre,"Williams Hale and Summers,",234,Elective
+1113,1913,Diabetes,2021-04-26,2021-05-04,Scott Adams DDS,Ltd Carroll,169,Emergency
+1114,1914,Diabetes,2024-01-20,2024-01-28,Jason Dixon,"Stevenson, Harding and Woods",105,Urgent
+1115,1915,Hypertension,2021-03-05,2021-03-15,Larry Williams,Munoz Ltd,349,Emergency
+1116,1916,Arthritis,2020-12-27,2021-01-23,Candice Gray,LLC Hernandez,107,Urgent
+1117,1917,Asthma,2021-09-22,2021-10-15,Michael Richardson,"Kidd Romero, and Douglas",311,Urgent
+1118,1918,Cancer,2023-05-01,2023-05-31,Megan Allen,and Cordova Sons,366,Urgent
+1119,1919,Obesity,2019-05-12,2019-05-23,Jonathan Crawford,Garcia-Clark,425,Emergency
+1120,1920,Hypertension,2021-02-22,2021-03-15,Benjamin Cruz,Robinson Group,379,Emergency
+1121,1921,Obesity,2022-03-10,2022-03-18,Tracy Marks,"Hayes Ryan, and Martinez",103,Urgent
+1122,1922,Obesity,2022-10-23,2022-11-03,Nathan Benjamin,"Glover and Oneill Miller,",309,Emergency
+1123,1923,Cancer,2024-03-13,2024-03-29,Sara Cole,Diaz Inc,384,Emergency
+1124,1924,Hypertension,2019-08-06,2019-08-16,Sara Warner,Martin-Nguyen,448,Elective
+1125,1925,Obesity,2020-09-15,2020-09-26,Stanley Moreno,Roberts Inc,380,Emergency
+1126,1926,Cancer,2019-10-31,2019-11-03,Nina Smith,"Riley, Grimes Ruiz and",219,Elective
+1127,1927,Diabetes,2020-09-07,2020-09-19,Justin Nguyen,Ltd Rogers,332,Urgent
+1128,1928,Arthritis,2021-08-27,2021-09-24,Michele Ramos,Gomez Inc,174,Elective
+1129,1929,Arthritis,2019-12-21,2020-01-15,James Harris,PLC Mack,246,Emergency
+1130,1930,Arthritis,2019-09-23,2019-09-26,Carla Burgess,Castro-Gomez,271,Urgent
+1131,1931,Arthritis,2022-05-21,2022-05-25,Luke York,"Chan, Goodman and Gould",294,Emergency
+1132,1932,Obesity,2019-12-29,2020-01-04,Whitney Phillips,"Russell and Randolph, Lawrence",234,Elective
+1133,1933,Arthritis,2020-04-03,2020-04-04,Daniel Johnson,Evans-Gonzalez,395,Elective
+1134,1934,Cancer,2022-12-15,2022-12-28,Audrey Lewis,Miller Sons and,363,Urgent
+1135,1935,Obesity,2020-08-07,2020-08-09,Donald Wagner,Watts-Schneider,161,Urgent
+1136,1936,Diabetes,2022-03-19,2022-03-20,Lisa Fisher,Harrell Inc,146,Urgent
+1137,1937,Arthritis,2024-03-10,2024-03-26,Amber Williams,"Reed Valdez and Pratt,",484,Emergency
+1138,1938,Arthritis,2019-11-29,2019-11-30,Patrick Medina,Ali Group,114,Emergency
+1139,1939,Hypertension,2019-07-17,2019-08-12,Sheri Castro,Conner-Nelson,124,Emergency
+1140,1940,Hypertension,2020-05-27,2020-06-12,Crystal Thornton,"and Miller Prince Rodriguez,",126,Elective
+1141,1941,Hypertension,2019-09-06,2019-10-01,Kimberly Carter,"Parker Davis Clark, and",286,Emergency
+1142,1942,Hypertension,2021-04-06,2021-05-06,Frederick Arnold,Mills-Petersen,114,Elective
+1143,1943,Cancer,2019-05-19,2019-05-29,Anna Atkinson,"Smith Anderson and Hunt,",336,Emergency
+1144,1944,Cancer,2023-09-24,2023-10-20,Mary Coleman,Kennedy-Smith,360,Elective
+1145,1945,Diabetes,2019-09-30,2019-10-10,Jeremy Parker,"and Moore, Ballard Johnson",290,Urgent
+1146,1946,Asthma,2022-07-23,2022-08-16,Dorothy Garcia,"Williams Reynolds and Rangel,",142,Emergency
+1147,1947,Cancer,2020-05-11,2020-06-06,John Sanders,"Shelton Johnson, and Green",256,Emergency
+1148,1948,Asthma,2019-08-01,2019-08-08,Ashlee Cooper,"Lopez, and Howard Morrison",194,Elective
+1149,1949,Asthma,2019-09-06,2019-09-15,Nicole Vance,Sons and Cortez,203,Urgent
+1150,1950,Cancer,2023-01-28,2023-02-26,Karen Lynn,Roberts Ltd,383,Emergency
+1151,1951,Obesity,2023-09-11,2023-10-11,Rachel Lopez,Sellers-Shepard,454,Emergency
+1152,1952,Asthma,2020-03-11,2020-03-18,Samuel Williams,"Lloyd Scott, and Reese",384,Emergency
+1153,1953,Asthma,2021-03-07,2021-03-21,Steven Rogers,Gibson-Osborne,124,Urgent
+1154,1954,Asthma,2024-04-03,2024-04-10,Melanie Lloyd,Matthews-Morgan,238,Urgent
+1155,1955,Cancer,2022-12-25,2023-01-10,Bobby Mayo,Scott and Sons,437,Urgent
+1156,1956,Obesity,2020-04-01,2020-04-26,Fernando Hodge,Diaz-Richards,187,Urgent
+1157,1957,Hypertension,2020-01-23,2020-02-20,Valerie Simmons,LLC Johnson,354,Emergency
+1158,1958,Diabetes,2023-02-10,2023-02-25,Cheryl Herrera,Murphy Group,449,Emergency
+1159,1959,Cancer,2023-10-20,2023-10-28,John Rodriguez MD,"Barajas and Byrd, Wolf",329,Elective
+1160,1960,Hypertension,2020-07-15,2020-08-11,Ashley Jackson,"Salazar Newman White, and",472,Emergency
+1161,1961,Arthritis,2023-01-14,2023-02-08,Samuel Hebert,Hancock-Lewis,425,Elective
+1162,1962,Arthritis,2021-06-19,2021-07-14,Ryan Garcia,Barrett-Wright,465,Emergency
+1163,1963,Obesity,2020-05-18,2020-05-19,Kelli Gutierrez,"Bowers Blankenship Jackson, and",169,Urgent
+1164,1964,Arthritis,2020-05-16,2020-06-15,Kenneth Watson,Hahn-Wilson,493,Elective
+1165,1965,Cancer,2021-03-11,2021-04-02,Jo Donaldson,"Ramirez and Nelson, Collins",304,Emergency
+1166,1966,Arthritis,2023-02-05,2023-02-12,Ronald Patrick,Sosa-Jackson,462,Elective
+1167,1967,Obesity,2021-10-19,2021-11-12,Lonnie Patton,Dillon-Richard,186,Urgent
+1168,1968,Asthma,2019-09-07,2019-09-29,Gabrielle Hendrix,Stokes and Sons,424,Urgent
+1169,1969,Asthma,2021-05-26,2021-06-20,Brandy Parsons,Inc Nguyen,478,Elective
+1170,1970,Cancer,2021-05-07,2021-05-27,Anthony Norris,Gallagher-Hernandez,124,Urgent
+1171,1971,Arthritis,2023-01-17,2023-01-29,Kristina Mendez MD,"Johnson David Carpenter, and",294,Elective
+1172,1972,Asthma,2020-03-05,2020-03-06,Justin Clark,"and Montes Marshall Valdez,",282,Urgent
+1173,1973,Asthma,2022-09-16,2022-10-16,Charles Schmidt,PLC Kelly,408,Elective
+1174,1974,Arthritis,2022-06-03,2022-06-28,Johnny Alvarado,Wilson-Sherman,229,Elective
+1175,1975,Diabetes,2020-12-30,2021-01-26,Patricia Kidd,Peterson Group,493,Emergency
+1176,1976,Obesity,2020-08-09,2020-08-15,Christopher Fleming,Hall-Taylor,142,Emergency
+1177,1977,Arthritis,2021-03-10,2021-03-29,Robert Higgins,Rios PLC,187,Elective
+1178,1978,Cancer,2021-03-15,2021-03-26,Adrian Powell,"Lutz, Lester and Kelly",178,Urgent
+1179,1979,Hypertension,2021-08-23,2021-08-24,Alexander Rivera,"Scott, Moore and Brewer",132,Urgent
+1180,1980,Diabetes,2023-11-11,2023-11-28,Pam Johnson,"Sullivan Henderson Lloyd, and",406,Emergency
+1181,1981,Cancer,2023-12-31,2024-01-27,Tracy Howard,"and Rhodes Trujillo, Booth",326,Emergency
+1182,1982,Arthritis,2019-09-21,2019-10-20,Matthew Taylor,Bailey-White,406,Emergency
+1183,1983,Hypertension,2022-11-04,2022-11-13,Sharon Harding,Bridges Inc,334,Emergency
+1184,1984,Asthma,2019-08-08,2019-08-19,Kristine Browning,"Jackson Carr, Garcia and",286,Urgent
+1185,1985,Arthritis,2023-10-05,2023-10-08,Timothy Kim,Richardson-Griffin,346,Elective
+1186,1986,Diabetes,2020-08-28,2020-09-04,Joshua Ross,Allen-Campbell,159,Urgent
+1187,1987,Obesity,2020-07-08,2020-07-13,Linda Adams,Ferguson-Liu,311,Emergency
+1188,1988,Obesity,2023-10-06,2023-10-09,Richard Andrews,Lee Ltd,438,Urgent
+1189,1989,Cancer,2023-07-01,2023-07-05,Julie Warren,Baldwin-Marshall,103,Urgent
+1190,1990,Diabetes,2021-08-07,2021-08-20,Angela Mathis,Norman PLC,101,Elective
+1191,1991,Hypertension,2020-05-13,2020-05-26,Beth Williams,Boyd-Fisher,291,Urgent
+1192,1992,Arthritis,2023-09-26,2023-09-29,Alejandra Williams,Inc Davis,313,Urgent
+1193,1993,Diabetes,2023-06-14,2023-06-15,Jennifer Mitchell,Perry Inc,228,Urgent
+1194,1994,Asthma,2024-05-05,2024-05-07,Bradley Hunter,"and Brown Larson Moyer,",415,Urgent
+1195,1995,Asthma,2023-04-03,2023-04-11,Todd Houston,Soto-Boyle,431,Elective
+1196,1996,Diabetes,2021-10-24,2021-11-13,Michael Grant,Jones-Ellis,454,Emergency
+1197,1997,Arthritis,2023-05-24,2023-06-09,Debra Carpenter,"Jenkins, Mathews and Ho",445,Urgent
+1198,1998,Hypertension,2019-12-20,2020-01-17,Amanda Johnson,Villa Inc,174,Urgent
+1199,1999,Hypertension,2022-04-27,2022-05-04,Joseph Flores,Castro PLC,341,Elective
+1200,2000,Hypertension,2019-11-14,2019-11-16,Kyle Gray,Ortiz-Martin,161,Emergency
+1201,2001,Hypertension,2022-04-17,2022-04-25,Sarah Jackson,Anthony-Torres,402,Emergency
+1202,2002,Arthritis,2022-04-15,2022-05-12,Alyssa Cox,PLC Drake,307,Urgent
+1203,2003,Cancer,2021-03-13,2021-03-14,Angela Johnson,Schmidt Ltd,157,Emergency
+1204,2004,Hypertension,2021-12-18,2022-01-06,Debbie Browning,Ortiz-Gardner,180,Emergency
+1205,2005,Asthma,2022-12-09,2022-12-27,James Smith,Smith-White,157,Emergency
+1206,2006,Asthma,2024-01-06,2024-01-31,Brandy Nichols,Ltd Stewart,155,Elective
+1207,2007,Asthma,2020-12-27,2020-12-30,Jennifer Roach,"Hunter and James Wilson,",221,Emergency
+1208,2008,Obesity,2024-01-05,2024-01-06,Kenneth Beltran,Martinez-Elliott,453,Elective
+1209,2009,Cancer,2021-02-24,2021-02-28,Elizabeth Freeman,Wright-Nguyen,101,Urgent
+1210,2010,Cancer,2023-09-11,2023-09-27,Elizabeth Campbell,"and Johnson Wright Carter,",131,Elective
+1211,2011,Cancer,2022-01-31,2022-02-09,Larry Collier,Johnson-Collins,126,Elective
+1212,2012,Arthritis,2022-08-22,2022-09-15,Lisa Howell,Olsen LLC,218,Emergency
+1213,2013,Arthritis,2021-10-07,2021-10-08,Ellen Bailey,Smith LLC,427,Urgent
+1214,2014,Diabetes,2021-10-04,2021-10-13,Kimberly Gregory,Rodriguez-Morgan,171,Emergency
+1215,2015,Obesity,2023-08-13,2023-09-02,Timothy Williams,Ltd Bell,282,Emergency
+1216,2016,Arthritis,2019-11-16,2019-11-25,Crystal Thompson,"and Thompson Mccall, Brooks",324,Urgent
+1217,2017,Hypertension,2023-05-10,2023-06-04,John Bryant,Castillo LLC,262,Emergency
+1218,2018,Arthritis,2021-03-28,2021-04-17,Robert Brewer,Torres Group,309,Urgent
+1219,2019,Hypertension,2021-12-21,2022-01-11,Andrea Bentley,"and Wagner, Lee Klein",426,Elective
+1220,2020,Asthma,2021-02-05,2021-02-17,Craig Allen,"Boyd and Baker Rasmussen,",173,Emergency
+1221,2021,Asthma,2023-07-15,2023-07-23,Shannon Hicks,Owens-Adkins,219,Urgent
+1222,2022,Asthma,2023-01-20,2023-02-18,Toni Russell,PLC Lewis,214,Emergency
+1223,2023,Hypertension,2020-03-22,2020-04-01,Anita Ortega,Brennan-Walters,353,Emergency
+1224,2024,Diabetes,2020-10-17,2020-10-26,Anthony Lopez,"and Mcdonald Taylor, Pitts",266,Emergency
+1225,2025,Asthma,2021-01-19,2021-02-05,Timothy Johnson,Martin LLC,281,Elective
+1226,2026,Diabetes,2023-03-26,2023-04-05,Erica Gallagher,Huang-Blanchard,459,Urgent
+1227,2027,Diabetes,2022-09-28,2022-10-16,Megan Zimmerman,"Gonzalez and Marks, Lopez",317,Emergency
+1228,2028,Cancer,2019-10-20,2019-11-07,Kyle Nelson,"Molina, Rogers and Horton",346,Elective
+1229,2029,Arthritis,2022-03-13,2022-03-17,Thomas Cross,"Haynes Miller, and Gray",446,Emergency
+1230,2030,Obesity,2020-03-19,2020-03-22,Stephanie Howard,"Garcia Woodward and Morgan,",362,Elective
+1231,2031,Diabetes,2021-02-22,2021-03-04,Dr. Alex Clark,and Kennedy Sons,476,Elective
+1232,2032,Arthritis,2021-06-28,2021-07-27,Joseph Powers,Inc Anderson,313,Emergency
+1233,2033,Hypertension,2022-10-08,2022-11-05,Kevin Mack,"Armstrong Everett, Adams and",154,Elective
+1234,2034,Hypertension,2021-10-05,2021-10-26,Savannah Mahoney,Mclaughlin-Jenkins,377,Urgent
+1235,2035,Hypertension,2023-02-15,2023-02-22,Taylor Juarez,Parks PLC,188,Emergency
+1236,2036,Diabetes,2021-01-24,2021-02-11,Stephanie Thompson,"Hendrix, Roberts and Pitts",180,Urgent
+1237,2037,Hypertension,2022-01-22,2022-02-09,Christopher Ross,"and Berger Perry, Calhoun",458,Urgent
+1238,2038,Obesity,2023-03-02,2023-03-03,Cassandra Howe,Evans-Molina,471,Emergency
+1239,2039,Obesity,2020-10-26,2020-10-31,Hannah Garcia,and Sons Tucker,143,Emergency
+1240,2040,Asthma,2022-02-09,2022-02-16,Raymond Mercer,Group Holder,433,Urgent
+1241,2041,Hypertension,2023-10-26,2023-11-21,Wendy Morgan,Lawrence PLC,360,Emergency
+1242,2042,Obesity,2024-01-11,2024-01-15,Cynthia Sanders,Smith Ltd,494,Elective
+1243,2043,Hypertension,2022-05-25,2022-06-19,Michael Munoz,Howe-Smith,184,Emergency
+1244,2044,Cancer,2019-07-31,2019-08-08,Frederick Smith,PLC Vargas,448,Elective
+1245,2045,Diabetes,2022-02-27,2022-03-03,Ricky King,"and Ray Wood Barrett,",375,Emergency
+1246,2046,Diabetes,2021-05-15,2021-05-31,Richard Fox,"Davis Moore Bartlett, and",136,Elective
+1247,2047,Arthritis,2023-07-27,2023-08-19,Alexander Preston,Barton-Johnson,406,Elective
+1248,2048,Obesity,2022-08-01,2022-08-16,Stacey Weaver,Salas-Farmer,371,Emergency
+1249,2049,Arthritis,2021-05-17,2021-05-30,Cole Harris,"Neal and Roberson Hicks,",187,Urgent
+1250,2050,Cancer,2022-03-22,2022-04-01,Kimberly Martinez,Robinson Inc,245,Elective
+1251,2051,Hypertension,2020-08-31,2020-09-13,Daniel Calhoun,and Howard Sons,212,Elective
+1252,2052,Arthritis,2021-03-17,2021-03-20,Zachary Lopez,"and Morris Mullins, Hernandez",244,Emergency
+1253,2053,Cancer,2019-06-13,2019-06-17,Dwayne Bradley,Rodriguez-Howard,200,Emergency
+1254,2054,Hypertension,2020-08-01,2020-08-22,Francisco Gray,Martin Ltd,120,Elective
+1255,2055,Cancer,2020-03-25,2020-04-05,Shane Mcintosh,Jordan-Hood,256,Emergency
+1256,2056,Asthma,2020-05-03,2020-05-27,Katherine Taylor,Fox-Singleton,261,Urgent
+1257,2057,Arthritis,2022-11-29,2022-12-17,Laura Shaw,"Holland, Daniels Brennan and",132,Elective
+1258,2058,Obesity,2019-12-12,2019-12-27,Susan Wheeler,Sanchez-Green,331,Elective
+1259,2059,Asthma,2023-04-14,2023-05-03,Tim Rodriguez,Brown LLC,134,Urgent
+1260,2060,Cancer,2021-09-08,2021-10-03,Stephanie Lamb,Pacheco-Morris,171,Elective
+1261,2061,Hypertension,2020-05-16,2020-05-20,Frank Bell,"Odonnell, Kelly Mejia and",249,Urgent
+1262,2062,Obesity,2020-05-24,2020-06-01,Sherry Parker,Zimmerman-Schneider,307,Emergency
+1263,2063,Obesity,2020-01-05,2020-01-31,Daniel Johnson,"Hoover Rodriguez, and Vang",360,Urgent
+1264,2064,Cancer,2023-05-20,2023-05-25,Mr. Joseph Smith,Fuller Sons and,408,Emergency
+1265,2065,Arthritis,2023-10-16,2023-10-27,Abigail Flores,and Sons Bonilla,237,Elective
+1266,2066,Cancer,2022-12-09,2022-12-12,Maria Hernandez,"and Gordon Lee Yang,",292,Urgent
+1267,2067,Cancer,2022-10-21,2022-11-14,Tonya Potter,LLC Howard,407,Urgent
+1268,2068,Obesity,2020-02-27,2020-03-16,Joshua Meyer,"and Shields Williams, James",399,Elective
+1269,2069,Obesity,2022-08-28,2022-09-14,Stacy Bender,Moore-Sanders,379,Emergency
+1270,2070,Diabetes,2023-11-15,2023-11-27,John Moore,"Ortiz, and Massey Norton",496,Urgent
+1271,2071,Obesity,2023-03-25,2023-03-26,Michael Craig,PLC Anderson,480,Urgent
+1272,2072,Obesity,2021-02-28,2021-03-29,Christine Wood,Herring-Smith,479,Emergency
+1273,2073,Diabetes,2021-05-14,2021-05-17,Melissa White,PLC Hale,430,Emergency
+1274,2074,Obesity,2020-04-19,2020-05-12,David Obrien,"Parker Jackson, Jackson and",488,Urgent
+1275,2075,Cancer,2024-01-18,2024-02-08,Matthew Clark,"Parsons Petersen, Mckenzie and",232,Emergency
+1276,2076,Arthritis,2021-05-05,2021-05-20,Michele Alvarez,Guerrero-Jordan,434,Emergency
+1277,2077,Hypertension,2020-06-27,2020-07-23,Patrick Ross,"Lee Pugh, and Orozco",109,Urgent
+1278,2078,Obesity,2022-01-08,2022-01-31,Maureen Jones,"Payne Parker, Murphy and",328,Emergency
+1279,2079,Arthritis,2019-09-01,2019-10-01,Eric Beard,"and Hernandez Mckinney Li,",387,Emergency
+1280,2080,Arthritis,2020-02-17,2020-02-21,Colleen Lawrence,Hancock Ltd,102,Urgent
+1281,2081,Arthritis,2021-04-05,2021-04-09,Stefanie Howard,"Mitchell Brown and Rice,",205,Elective
+1282,2082,Diabetes,2023-07-14,2023-07-18,Mark Wallace,Garcia-Martinez,391,Urgent
+1283,2083,Cancer,2021-01-06,2021-01-25,Nichole Washington,Douglas-Diaz,167,Emergency
+1284,2084,Cancer,2023-05-05,2023-05-14,Gabrielle Brown,Ltd Tran,429,Elective
+1285,2085,Asthma,2020-02-17,2020-03-06,Sean Ortiz,"Smith and Foster Cooper,",135,Elective
+1286,2086,Arthritis,2022-08-27,2022-09-07,Jacqueline Monroe,Hunter Inc,150,Urgent
+1287,2087,Diabetes,2019-10-09,2019-11-07,Nicole Manning,Sons Flores and,312,Emergency
+1288,2088,Arthritis,2022-05-06,2022-05-14,Donna Callahan,Green Group,356,Emergency
+1289,2089,Cancer,2019-07-08,2019-07-14,Ashley Warner,"Lewis, Gibbs and Powell",333,Emergency
+1290,2090,Arthritis,2020-09-12,2020-09-18,Noah Schultz,"Gomez and Espinoza, Wilson",446,Emergency
+1291,2091,Diabetes,2021-12-02,2021-12-16,Cassandra Martinez,Sons Martin and,253,Emergency
+1292,2092,Diabetes,2022-09-08,2022-09-21,Robert Gomez,Sons and Moore,234,Urgent
+1293,2093,Cancer,2021-01-30,2021-02-19,Adam Torres,Hernandez-Pearson,197,Elective
+1294,2094,Diabetes,2020-04-03,2020-04-30,Dawn Mcintosh,Harrison-Robles,380,Emergency
+1295,2095,Obesity,2022-08-14,2022-09-13,Cody Shaw,Ltd Guerra,357,Urgent
+1296,2096,Asthma,2023-05-09,2023-05-30,Ryan Mclean,Group Hudson,252,Urgent
+1297,2097,Asthma,2019-12-29,2020-01-07,Mr. Evan Long PhD,Cordova LLC,370,Elective
+1298,2098,Obesity,2020-04-10,2020-05-10,Dr. William Santiago,Horton-Boone,142,Urgent
+1299,2099,Hypertension,2022-11-19,2022-12-15,Kimberly Conner,Campbell-Ryan,387,Elective
+1300,2100,Asthma,2019-08-18,2019-08-30,Kenneth Glass,"Johnson Aguilar Hamilton, and",278,Elective
+1301,2101,Cancer,2021-09-30,2021-10-03,Preston Werner,Moreno Inc,176,Urgent
+1302,2102,Arthritis,2019-09-16,2019-09-27,Robin Davis,Group Brown,361,Emergency
+1303,2103,Arthritis,2021-04-18,2021-04-30,Alexandra Kim,Inc Singh,443,Elective
+1304,2104,Hypertension,2024-02-13,2024-02-24,David Moore,Sanchez-Mccullough,396,Elective
+1305,2105,Diabetes,2020-10-05,2020-10-07,John Barker,"Smith Rodriguez and Buchanan,",331,Elective
+1306,2106,Hypertension,2021-08-02,2021-08-26,Taylor Dillon,Grant-Wiggins,149,Emergency
+1307,2107,Cancer,2022-10-16,2022-10-26,Michael Preston,May-Smith,291,Emergency
+1308,2108,Cancer,2023-12-13,2023-12-19,Mark Brown,"Franco and Trevino Clayton,",196,Emergency
+1309,2109,Obesity,2023-11-19,2023-11-22,Alyssa Tapia,Herman-Griffin,328,Urgent
+1310,2110,Arthritis,2021-01-03,2021-01-10,Justin Carey,Mcclure Inc,465,Urgent
+1311,2111,Obesity,2022-10-01,2022-10-20,Kevin Chan,Watson-Hill,150,Emergency
+1312,2112,Cancer,2019-05-24,2019-06-17,Gregory Braun,"Martin Rodriguez, Richardson and",455,Emergency
+1313,2113,Obesity,2021-05-31,2021-06-03,Todd Evans,"and Gray Smith, Jennings",488,Urgent
+1314,2114,Obesity,2019-07-02,2019-07-13,Donald Hebert,"and Reynolds Moore Martin,",161,Elective
+1315,2115,Cancer,2022-12-01,2022-12-03,Erik Santos,Inc Wyatt,331,Emergency
+1316,2116,Obesity,2019-06-26,2019-06-30,Diana Lee,"Potts, Salas Fletcher and",442,Elective
+1317,2117,Obesity,2023-02-19,2023-03-13,Cory Mitchell,Carr Group,110,Emergency
+1318,2118,Diabetes,2020-06-03,2020-06-11,Michelle Moses,Osborne-Hayes,105,Elective
+1319,2119,Diabetes,2021-05-06,2021-05-14,Jennifer Herman,Sullivan-Thomas,286,Urgent
+1320,2120,Hypertension,2020-11-22,2020-11-27,Danielle Jennings,Group Graves,232,Elective
+1321,2121,Hypertension,2021-02-14,2021-03-02,Matthew Calhoun,Inc Gonzales,175,Elective
+1322,2122,Diabetes,2022-08-12,2022-08-16,Marcus Green,Roberts-Brock,112,Elective
+1323,2123,Asthma,2023-02-06,2023-03-02,Kelly Warren,PLC Johnson,297,Emergency
+1324,2124,Arthritis,2021-08-04,2021-08-30,Jennifer Smith,"and Gill, King Osborn",143,Urgent
+1325,2125,Asthma,2023-01-20,2023-02-02,Shelia Burns,"and Johnson, Carter Johnston",415,Elective
+1326,2126,Arthritis,2021-03-12,2021-04-11,Gina Jackson,"Deleon Oneal, Moore and",334,Urgent
+1327,2127,Arthritis,2022-02-12,2022-02-25,Jason Jackson,Scott-Stewart,472,Emergency
+1328,2128,Hypertension,2022-06-16,2022-07-02,Steven Burgess,Santos-Harris,472,Emergency
+1329,2129,Hypertension,2019-12-27,2020-01-23,Kenneth Simmons,Brown PLC,147,Elective
+1330,2130,Arthritis,2022-01-20,2022-02-02,Melinda Valencia,Benson-Cunningham,390,Elective
+1331,2131,Cancer,2022-09-12,2022-09-19,Anita Ramos,"and Walker, Li Gomez",305,Emergency
+1332,2132,Hypertension,2020-12-17,2020-12-20,Brian Wright,Moore-Arias,258,Emergency
+1333,2133,Obesity,2022-01-10,2022-01-12,Alvin Guzman,Cunningham Group,301,Elective
+1334,2134,Asthma,2024-01-15,2024-02-06,Ricky Nguyen,"Pineda Rhodes, and Luna",494,Emergency
+1335,2135,Hypertension,2021-12-09,2022-01-08,Nicole Weaver,"Pearson, Carroll and Lane",469,Elective
+1336,2136,Obesity,2019-08-05,2019-08-08,John Whitney,Gonzalez-Keith,178,Elective
+1337,2137,Cancer,2021-02-17,2021-03-14,Emma Yang,Perez-Henderson,146,Urgent
+1338,2138,Diabetes,2019-05-29,2019-06-26,Sierra Kerr,Davis-Smith,117,Urgent
+1339,2139,Cancer,2019-08-28,2019-09-20,James Austin,Henderson Inc,377,Elective
+1340,2140,Arthritis,2023-03-15,2023-03-21,Jennifer Snyder,"Williams, and Diaz Campbell",281,Emergency
+1341,2141,Obesity,2023-02-05,2023-02-23,Casey Baker,"Finley Salinas, Jones and",206,Urgent
+1342,2142,Hypertension,2024-01-24,2024-02-11,Joshua Vargas,"Baker and Barber Baxter,",335,Elective
+1343,2143,Cancer,2021-01-02,2021-01-10,Calvin Evans,Ltd Marquez,369,Elective
+1344,2144,Obesity,2019-07-12,2019-07-25,Olivia Morales,Stuart Inc,138,Urgent
+1345,2145,Hypertension,2019-09-27,2019-09-30,Jessica Leblanc,Ltd Dixon,136,Urgent
+1346,2146,Obesity,2019-06-18,2019-07-16,Kimberly Vargas,PLC Harris,305,Urgent
+1347,2147,Diabetes,2022-04-22,2022-05-08,Lucas Woods,Carpenter-Chen,118,Elective
+1348,2148,Arthritis,2020-05-31,2020-06-18,Samantha Contreras,Ltd Wilkinson,220,Urgent
+1349,2149,Asthma,2021-12-15,2022-01-13,Ashley Steele,Miles-Sanchez,217,Elective
+1350,2150,Diabetes,2021-03-17,2021-04-13,Richard Stokes,Collins Sons and,264,Elective
+1351,2151,Asthma,2023-10-05,2023-10-18,Paula Herrera,Massey Inc,119,Emergency
+1352,2152,Obesity,2022-11-15,2022-12-14,Donald Nguyen,"Baker and Thompson, Johnson",435,Elective
+1353,2153,Obesity,2021-12-23,2021-12-30,Jonathon Galvan,Group Robbins,236,Urgent
+1354,2154,Diabetes,2020-02-10,2020-02-16,Joan Mccarty,White-Stone,205,Elective
+1355,2155,Cancer,2021-06-11,2021-06-17,Jason Stokes,Caldwell Group,274,Urgent
+1356,2156,Arthritis,2022-03-05,2022-03-14,Ronald Stafford,Brown-Thompson,339,Elective
+1357,2157,Diabetes,2023-11-22,2023-11-23,Rebecca Davis,Sons and Morton,276,Emergency
+1358,2158,Obesity,2021-01-08,2021-02-06,Kathleen Wheeler,and Johnson Sons,328,Urgent
+1359,2159,Arthritis,2023-07-31,2023-08-15,Clifford Wilson,Travis Inc,488,Elective
+1360,2160,Arthritis,2019-08-10,2019-08-14,Ryan Patterson,Brooks LLC,103,Emergency
+1361,2161,Asthma,2020-02-24,2020-03-22,Kathryn Wong,"Nguyen, Simmons and Johnson",408,Elective
+1362,2162,Arthritis,2021-06-25,2021-07-16,Amy Perry,"Buck and Delgado, Rich",140,Emergency
+1363,2163,Obesity,2022-04-10,2022-04-28,Joe Hicks,Snyder Ltd,494,Emergency
+1364,2164,Obesity,2020-01-26,2020-02-19,Aaron Johnson,"Patton and Mclaughlin, Barr",192,Emergency
+1365,2165,Diabetes,2021-06-26,2021-06-27,Margaret Massey,Olson LLC,293,Emergency
+1366,2166,Obesity,2022-03-21,2022-03-30,Pamela Miller,"Foley, Williams Gonzales and",387,Emergency
+1367,2167,Cancer,2022-11-01,2022-11-18,Christopher King,Melton Ltd,207,Emergency
+1368,2168,Obesity,2022-10-11,2022-11-06,Debbie Peters,Baker PLC,314,Urgent
+1369,2169,Obesity,2019-06-13,2019-07-12,William Paul,Oconnor and Sons,382,Elective
+1370,2170,Arthritis,2020-09-13,2020-10-13,Dustin Russell,"Schmitt and Montgomery, Barber",147,Urgent
+1371,2171,Cancer,2022-05-26,2022-06-25,Mr. Jimmy Gonzales,"and Miller Montoya, Small",120,Urgent
+1372,2172,Cancer,2021-07-07,2021-07-17,Nicole Johnson,"Travis Graham and Whitehead,",326,Urgent
+1373,2173,Diabetes,2023-12-21,2024-01-11,Michael Mcdaniel,Thomas Ltd,407,Emergency
+1374,2174,Arthritis,2021-01-30,2021-02-26,John Dixon,LLC Allen,102,Emergency
+1375,2175,Diabetes,2022-07-06,2022-07-11,James Murphy,King Group,211,Urgent
+1376,2176,Arthritis,2022-10-12,2022-11-11,Jason Hernandez,Lamb-Hansen,315,Urgent
+1377,2177,Arthritis,2023-04-26,2023-05-16,Lisa Thompson,PLC Haney,192,Elective
+1378,2178,Cancer,2020-02-06,2020-02-14,Tanya Gutierrez,Moss-Jones,107,Urgent
+1379,2179,Obesity,2019-09-21,2019-10-06,Christopher Stevens,"Meyer Bishop and Wallace,",359,Urgent
+1380,2180,Cancer,2020-03-11,2020-03-14,Anne Alvarez,Black and Sons,458,Emergency
+1381,2181,Cancer,2022-04-30,2022-05-12,Sonya Fletcher,Davis-Bell,440,Urgent
+1382,2182,Arthritis,2020-04-09,2020-04-11,Donald Maynard,"Hill, Murphy and Stewart",396,Emergency
+1383,2183,Diabetes,2020-10-05,2020-10-14,Jessica Byrd,"Bryant and Thomas, Smith",253,Elective
+1384,2184,Asthma,2019-12-28,2020-01-05,George Thompson,Sons and Dawson,107,Elective
+1385,2185,Asthma,2023-09-05,2023-09-14,Lisa Small,"Paul Watts and Perkins,",236,Emergency
+1386,2186,Obesity,2022-08-12,2022-09-01,Tonya Dodson,Williams-Gordon,245,Urgent
+1387,2187,Diabetes,2024-02-17,2024-02-18,William Scott,"and Chapman Payne, Werner",142,Emergency
+1388,2188,Asthma,2019-05-21,2019-06-18,Robert Evans,"Thomas, Green and Barron",181,Urgent
+1389,2189,Arthritis,2019-11-30,2019-12-22,Francis Stout,Lambert-Brandt,433,Emergency
+1390,2190,Diabetes,2023-01-29,2023-02-04,Jasmine Jimenez,Group Sparks,237,Elective
+1391,2191,Cancer,2019-06-21,2019-07-11,Robert Martinez,Inc Swanson,310,Urgent
+1392,2192,Asthma,2023-06-17,2023-07-17,Nathaniel Williams,"Mclaughlin, and Tucker Francis",435,Urgent
+1393,2193,Obesity,2022-07-24,2022-07-28,Michelle Shepard,Inc Copeland,120,Emergency
+1394,2194,Arthritis,2022-01-28,2022-02-18,Andrea Mitchell,Ltd Smith,127,Elective
+1395,2195,Arthritis,2022-07-31,2022-08-28,Marie Glass,Brown LLC,194,Elective
+1396,2196,Cancer,2023-05-05,2023-05-28,Ryan Fisher,"Hodges Brown, Munoz and",135,Elective
+1397,2197,Asthma,2020-08-31,2020-09-28,Heather Petty,Robinson-Ritter,192,Urgent
+1398,2198,Obesity,2022-05-13,2022-06-05,Nicole Stevenson,"Green, Howell and Jordan",140,Emergency
+1399,2199,Cancer,2019-12-04,2019-12-30,Monica Costa,PLC Garcia,155,Emergency
+1400,2200,Cancer,2023-04-06,2023-04-21,Joseph Copeland,"Fox, and Lucas Cain",376,Emergency
+1401,2201,Hypertension,2022-10-08,2022-11-06,Daniel Mayer,and Lee Sons,368,Urgent
+1402,2202,Asthma,2023-07-22,2023-08-11,Christian Allen,Petty-Lloyd,195,Elective
+1403,2203,Cancer,2021-10-19,2021-11-01,Amy Gonzales,Kelly PLC,324,Urgent
+1404,2204,Arthritis,2021-12-05,2021-12-11,Tracy Sandoval,Conley-Wood,155,Emergency
+1405,2205,Diabetes,2023-09-24,2023-10-06,Daniel James,Choi PLC,179,Emergency
+1406,2206,Hypertension,2021-12-03,2021-12-14,Kerry Johnson,Yu-Bryant,212,Urgent
+1407,2207,Arthritis,2020-02-06,2020-02-16,Brian Strong,LLC Chavez,422,Elective
+1408,2208,Hypertension,2023-07-30,2023-08-11,Christopher Barnes,"Mills and Young, Perry",102,Emergency
+1409,2209,Hypertension,2020-03-25,2020-04-07,Adam Gray,Sims-Castro,252,Emergency
+1410,2210,Arthritis,2021-02-25,2021-03-15,Michael Thomas,Gonzalez LLC,353,Urgent
+1411,2211,Hypertension,2020-10-25,2020-11-14,Reginald Williams,"Hall and Montgomery King,",131,Elective
+1412,2212,Asthma,2021-08-07,2021-08-26,Ryan Tran,Ingram-Collins,116,Elective
+1413,2213,Diabetes,2023-01-21,2023-02-07,Lauren Hines,Watkins Group,448,Urgent
+1414,2214,Diabetes,2023-07-30,2023-08-23,Jerry Farley,Group Smith,121,Urgent
+1415,2215,Obesity,2023-09-25,2023-10-04,Cameron Smith,Carpenter PLC,390,Elective
+1416,2216,Diabetes,2020-03-29,2020-04-19,Kelly Spencer,Sons and Davis,153,Emergency
+1417,2217,Diabetes,2023-08-10,2023-08-30,Michael Russell,"Ellis, and Smith Black",323,Emergency
+1418,2218,Cancer,2023-06-04,2023-06-20,Stephen Davis,Aguilar-Moreno,152,Urgent
+1419,2219,Obesity,2021-03-26,2021-04-25,Joseph Lee,Inc Howard,321,Emergency
+1420,2220,Arthritis,2020-11-15,2020-12-06,Krista Hess,Goodwin-Lawrence,244,Emergency
+1421,2221,Arthritis,2019-05-12,2019-05-16,Eddie Williams,PLC Hoffman,306,Urgent
+1422,2222,Arthritis,2019-05-20,2019-06-15,Ellen Brown,Acosta Group,145,Urgent
+1423,2223,Cancer,2024-01-03,2024-01-26,Stefanie Martinez,"Murray, Gilbert and Crawford",498,Elective
+1424,2224,Arthritis,2020-05-17,2020-05-23,Lauren Stevens,Group Blake,134,Emergency
+1425,2225,Hypertension,2022-10-03,2022-10-31,Jacob Soto,"Price, Neal and Mcpherson",474,Elective
+1426,2226,Asthma,2020-09-24,2020-09-26,Lisa Carrillo,Group Davis,249,Elective
+1427,2227,Diabetes,2019-10-12,2019-10-31,Heather Santiago,"Sellers and Nelson, Anderson",275,Urgent
+1428,2228,Obesity,2022-03-11,2022-03-28,Janet Holt,Gordon-Foster,281,Urgent
+1429,2229,Obesity,2021-11-03,2021-12-03,Danielle Turner,Boyd Ltd,353,Elective
+1430,2230,Obesity,2023-01-21,2023-02-14,Amanda Grant,Cole Inc,194,Emergency
+1431,2231,Obesity,2020-02-14,2020-03-02,Jeffrey Wilkinson,Matthews Group,147,Elective
+1432,2232,Asthma,2023-08-17,2023-08-19,Dr. Michael Peters,PLC Clarke,228,Urgent
+1433,2233,Hypertension,2020-08-30,2020-09-01,Christopher Griffin,Graham-Smith,283,Elective
+1434,2234,Obesity,2020-05-06,2020-05-15,Daniel Lucero,Reynolds and Sons,116,Emergency
+1435,2235,Hypertension,2024-03-25,2024-03-30,Eileen Sanchez,Adams-Kim,452,Elective
+1436,2236,Cancer,2020-11-08,2020-11-16,Mitchell Kerr,Sons and Good,219,Elective
+1437,2237,Cancer,2019-09-09,2019-09-23,Amanda Simmons,"Howell, Young Potts and",185,Urgent
+1438,2238,Asthma,2019-05-29,2019-06-27,Thomas Jenkins,"Martinez, Reed Watts and",497,Emergency
+1439,2239,Cancer,2021-02-22,2021-03-16,David Chan,LLC Massey,325,Elective
+1440,2240,Obesity,2021-05-01,2021-05-26,Bruce Moss,Lewis-Fletcher,411,Emergency
+1441,2241,Cancer,2022-05-04,2022-05-17,Jamie Williamson,"and Harmon Brown, Cabrera",318,Elective
+1442,2242,Obesity,2023-06-27,2023-07-09,Crystal Schwartz,Wagner LLC,176,Emergency
+1443,2243,Hypertension,2023-05-05,2023-05-18,Sarah Stafford,Inc Johnson,145,Urgent
+1444,2244,Asthma,2019-09-22,2019-09-26,Anthony Atkins,Inc Taylor,478,Emergency
+1445,2245,Cancer,2023-10-22,2023-11-16,Brenda Clements,Steele-Robinson,252,Elective
+1446,2246,Hypertension,2021-09-02,2021-09-09,Tammy Walker,"Berry and Fischer, Wells",174,Elective
+1447,2247,Obesity,2021-06-30,2021-07-29,Brian Hicks III,Benson-Cook,202,Urgent
+1448,2248,Cancer,2024-01-28,2024-02-01,Monica Richardson,Montes-Evans,375,Urgent
+1449,2249,Diabetes,2022-05-19,2022-05-28,Melissa Tyler,Ortega Ltd,262,Urgent
+1450,2250,Arthritis,2022-09-21,2022-10-08,Jessica Hoffman PhD,"and Rose Stewart, Davis",372,Elective
+1451,2251,Arthritis,2020-12-06,2020-12-11,Elizabeth Smith,Melendez LLC,363,Elective
+1452,2252,Obesity,2023-04-07,2023-05-05,Heidi Miller,Vazquez-Brown,381,Urgent
+1453,2253,Diabetes,2022-10-30,2022-11-15,Crystal Cortez,Warren-Bowman,441,Emergency
+1454,2254,Hypertension,2019-11-12,2019-12-05,Anthony Sanchez,"Brown Reed Robinson, and",280,Urgent
+1455,2255,Arthritis,2020-08-23,2020-09-15,Anna Crane,Ltd Peterson,115,Emergency
+1456,2256,Hypertension,2021-01-11,2021-01-22,Mark Adams,Moore-Taylor,176,Elective
+1457,2257,Cancer,2019-10-17,2019-11-08,Daniel Molina,Stewart-Dominguez,465,Urgent
+1458,2258,Obesity,2019-05-09,2019-06-02,Andrea Roach,Lamb-Herrera,471,Urgent
+1459,2259,Hypertension,2020-06-20,2020-07-01,Damon Hayes,and Sons Morrison,454,Urgent
+1460,2260,Cancer,2020-07-21,2020-08-18,Vincent Bell,Ellis-Roberson,140,Emergency
+1461,2261,Asthma,2019-05-22,2019-06-07,Nicholas Obrien,"and Glover Christensen, Jackson",105,Emergency
+1462,2262,Hypertension,2019-09-15,2019-10-11,Elijah Potts,"Alvarez Austin Snyder, and",438,Emergency
+1463,2263,Diabetes,2019-12-23,2020-01-07,Christina Webb,Erickson-Rodriguez,230,Emergency
+1464,2264,Cancer,2020-07-25,2020-08-11,Donna Dunn,"and Daniel Bryan Brown,",334,Urgent
+1465,2265,Diabetes,2019-11-15,2019-12-07,Sarah Davis,Sons and Sanchez,216,Emergency
+1466,2266,Diabetes,2020-09-15,2020-09-18,Patty Day,Costa LLC,256,Elective
+1467,2267,Hypertension,2023-08-08,2023-09-01,Matthew Smith,Coleman-Aguilar,327,Emergency
+1468,2268,Asthma,2021-05-23,2021-06-20,Christopher Prince,PLC Morrison,322,Elective
+1469,2269,Asthma,2020-07-22,2020-08-12,Glenda Jones,Jones-Graham,258,Urgent
+1470,2270,Cancer,2022-06-01,2022-06-21,Raymond Watson,Ltd Brown,406,Elective
+1471,2271,Diabetes,2024-01-01,2024-01-14,Dawn Herman,"Bell and Davis Ross,",140,Elective
+1472,2272,Asthma,2024-04-25,2024-05-25,Mr. Matthew Luna,"Allen Garcia and Wolf,",376,Elective
+1473,2273,Asthma,2019-08-30,2019-09-06,Derek Cruz,"Lin Chan, and Moreno",182,Emergency
+1474,2274,Cancer,2023-03-03,2023-03-22,Daniel Padilla,"Dennis, and Hood Guerra",248,Urgent
+1475,2275,Obesity,2020-01-16,2020-02-03,Sydney Garcia,Inc Mercer,286,Emergency
+1476,2276,Arthritis,2024-03-15,2024-03-20,Alexander Mcintosh,Garrett PLC,373,Elective
+1477,2277,Diabetes,2022-10-12,2022-11-06,Alexandria Harris,Rollins-Garrett,144,Elective
+1478,2278,Hypertension,2020-03-01,2020-03-06,Jacob Cabrera,"Medina, and Allen Wilkins",360,Elective
+1479,2279,Hypertension,2022-05-25,2022-06-02,Christopher Patel,LLC Smith,361,Elective
+1480,2280,Hypertension,2021-05-04,2021-05-11,Matthew Brown,Martin Group,477,Elective
+1481,2281,Hypertension,2023-06-20,2023-06-24,Alex Davis,"Hayes and Miller, Sawyer",473,Urgent
+1482,2282,Obesity,2020-01-09,2020-02-06,Megan Cohen,"and Phelps Burke Fields,",217,Emergency
+1483,2283,Arthritis,2024-01-29,2024-02-20,Victoria Horton,Inc Smith,379,Elective
+1484,2284,Cancer,2021-10-14,2021-11-01,Joshua Graham,"and Smith Conway, Byrd",229,Elective
+1485,2285,Cancer,2020-01-11,2020-02-10,Joseph Johnson,LLC Roberts,351,Elective
+1486,2286,Diabetes,2021-08-24,2021-08-25,David Lee,Sons Gonzalez and,234,Urgent
+1487,2287,Diabetes,2020-12-07,2020-12-10,Michael Thomas,"Johnson Kirby and Richard,",470,Urgent
+1488,2288,Diabetes,2021-12-13,2022-01-01,Wesley Mclaughlin,LLC Ware,459,Urgent
+1489,2289,Cancer,2024-01-03,2024-01-16,Jenna Thomas,"Thomas and Nguyen, King",266,Emergency
+1490,2290,Asthma,2019-11-29,2019-12-24,Angela Clayton,Bruce-Thomas,253,Urgent
+1491,2291,Asthma,2019-09-08,2019-09-23,Jose Wiggins,"Baldwin, and Roberts Ray",394,Urgent
+1492,2292,Arthritis,2021-01-12,2021-02-04,Lisa Hart,Horton-Hines,157,Elective
+1493,2293,Obesity,2020-10-09,2020-11-07,Jay Wagner,"and Lewis, Hardy Cooper",242,Urgent
+1494,2294,Cancer,2023-09-24,2023-10-10,Justin Joyce,Moore Group,383,Elective
+1495,2295,Hypertension,2022-10-04,2022-10-11,Nicole Craig,Nelson-Hawkins,252,Urgent
+1496,2296,Asthma,2019-06-24,2019-06-25,Taylor Gregory,LLC Martinez,224,Elective
+1497,2297,Arthritis,2022-03-22,2022-04-01,Mark Potts,Ross LLC,168,Urgent
+1498,2298,Cancer,2023-04-30,2023-05-30,Raven Turner,Graves LLC,319,Emergency
+1499,2299,Cancer,2024-02-06,2024-02-27,Jeremy Johnson,"Cowan Cardenas Allen, and",259,Elective
+1500,2300,Arthritis,2024-04-09,2024-05-01,Lisa Adams,PLC Mann,308,Emergency
+1501,2301,Arthritis,2021-12-01,2021-12-18,Paul Hale,Inc Lopez,241,Urgent
+1502,2302,Arthritis,2020-10-03,2020-10-30,Laura Morrow,LLC Gonzalez,336,Urgent
+1503,2303,Asthma,2023-01-06,2023-01-07,Angela Brown,Lee-White,279,Elective
+1504,2304,Arthritis,2022-02-25,2022-02-26,Amber Martinez,Rodriguez-Beck,498,Urgent
+1505,2305,Diabetes,2019-09-19,2019-10-01,George Gilbert,King-Garza,426,Emergency
+1506,2306,Diabetes,2020-05-13,2020-05-25,Amy Murillo,"and Nelson Blake, Gutierrez",187,Elective
+1507,2307,Hypertension,2019-06-14,2019-07-07,Richard Martin,Willis-Dixon,278,Elective
+1508,2308,Diabetes,2021-04-29,2021-05-16,Nicole Cunningham,"Arnold, Steele Scott and",369,Urgent
+1509,2309,Diabetes,2023-11-07,2023-12-05,Michael Owens,Sharp-Greer,452,Emergency
+1510,2310,Diabetes,2020-05-13,2020-06-07,Sharon Jones,"Jones, Valentine Pacheco and",337,Urgent
+1511,2311,Obesity,2020-07-14,2020-07-23,Christopher Burke,Burns LLC,297,Urgent
+1512,2312,Diabetes,2021-10-12,2021-10-13,Brianna Powers,"Floyd and Williams Stephenson,",465,Elective
+1513,2313,Obesity,2020-10-23,2020-11-15,Mr. Brendan Young,"Smith, Singh and Gonzales",183,Emergency
+1514,2314,Hypertension,2024-03-03,2024-03-27,Pedro Stewart,Smith-Smith,405,Urgent
+1515,2315,Arthritis,2020-03-11,2020-04-07,Shelley Miller,"Jenkins, Jenkins and Patterson",280,Elective
+1516,2316,Diabetes,2023-08-29,2023-09-08,Christopher Harris,"Duran Mendoza and Scott,",193,Emergency
+1517,2317,Obesity,2020-06-17,2020-07-05,Kenneth Brown,Frye Group,287,Emergency
+1518,2318,Diabetes,2023-02-26,2023-03-28,Travis Johnson,Harding-Adams,461,Urgent
+1519,2319,Arthritis,2021-02-08,2021-02-12,Michael Mcdowell,Lopez Group,215,Urgent
+1520,2320,Cancer,2022-01-08,2022-01-26,Kathy Murray,Powell Inc,162,Emergency
+1521,2321,Cancer,2023-02-10,2023-03-10,Alexander Williams,Duran-Scott,450,Urgent
+1522,2322,Diabetes,2020-09-03,2020-09-24,Rachel Duran,LLC Fletcher,297,Emergency
+1523,2323,Hypertension,2019-05-14,2019-05-15,Alexandra Howard,Smith-Hicks,404,Emergency
+1524,2324,Asthma,2023-06-02,2023-06-27,Denise Rivera,LLC Dickerson,101,Elective
+1525,2325,Hypertension,2023-02-01,2023-02-28,Matthew Lopez,Guerrero Group,309,Urgent
+1526,2326,Hypertension,2022-10-06,2022-10-23,Jason Williams,"and Gardner Torres, Rosario",275,Emergency
+1527,2327,Diabetes,2024-04-30,2024-05-19,Thomas Schwartz,Wilson Sons and,301,Urgent
+1528,2328,Arthritis,2020-05-15,2020-05-21,Thomas Newton,PLC Rivera,128,Elective
+1529,2329,Diabetes,2024-04-17,2024-04-22,Pamela Harris,PLC Holmes,271,Emergency
+1530,2330,Obesity,2019-09-17,2019-10-17,Sherri Hill,"Taylor Mcintosh and Ross,",303,Emergency
+1531,2331,Hypertension,2019-06-16,2019-06-30,Joseph Cole,Anderson-Miller,482,Emergency
+1532,2332,Asthma,2021-05-04,2021-05-15,Michelle Wheeler,Martin-Terry,238,Emergency
+1533,2333,Cancer,2022-01-06,2022-01-09,Amy Kennedy,Inc Meyer,119,Urgent
+1534,2334,Diabetes,2020-08-12,2020-09-07,Dustin Mcdaniel,PLC Phillips,120,Emergency
+1535,2335,Hypertension,2022-09-21,2022-09-29,Angela Melton,"Schneider and Hopkins Oconnor,",220,Urgent
+1536,2336,Arthritis,2022-10-04,2022-10-07,Kathleen Davis,Bauer Inc,354,Urgent
+1537,2337,Obesity,2023-10-23,2023-11-18,Jennifer Bennett,Cowan Inc,313,Urgent
+1538,2338,Asthma,2022-07-04,2022-07-30,John Bush,Burns-Callahan,425,Elective
+1539,2339,Obesity,2022-03-31,2022-04-21,Sheila Schwartz,Moore-Smith,379,Emergency
+1540,2340,Hypertension,2020-03-03,2020-03-15,Mrs. Stephanie Miller,"Taylor Johnson, Beasley and",324,Urgent
+1541,2341,Hypertension,2021-01-08,2021-01-28,Mike Carter,"Young Wright Davis, and",189,Elective
+1542,2342,Diabetes,2021-08-17,2021-09-07,Eric Haynes,"Wood and Murphy Jones,",110,Emergency
+1543,2343,Hypertension,2024-02-14,2024-02-18,Victoria Cox,"Gonzalez and Stevens Ruiz,",411,Urgent
+1544,2344,Hypertension,2021-07-08,2021-07-21,Kimberly Bernard,Willis-Mcgee,450,Emergency
+1545,2345,Diabetes,2019-08-29,2019-09-21,Bob Vega,Williams-Meza,212,Urgent
+1546,2346,Obesity,2023-07-20,2023-08-14,Ryan Porter,"King Weiss, and West",193,Urgent
+1547,2347,Diabetes,2019-10-10,2019-10-27,Deborah Mccarthy,Benson PLC,116,Urgent
+1548,2348,Hypertension,2019-11-12,2019-11-16,Gail Armstrong,"Morgan and Wilcox Barnett,",199,Urgent
+1549,2349,Asthma,2020-03-09,2020-04-03,Angela Massey,Rubio LLC,352,Emergency
+1550,2350,Hypertension,2021-08-23,2021-09-18,Ana Thomas,"Lee Chambers, and Foley",473,Emergency
+1551,2351,Asthma,2023-10-10,2023-10-15,Ian Davenport,Hurley Ltd,453,Emergency
+1552,2352,Arthritis,2021-03-10,2021-03-12,Michelle Clark,PLC Trujillo,104,Urgent
+1553,2353,Arthritis,2022-09-07,2022-09-29,James Chen,Henson-Harmon,414,Emergency
+1554,2354,Hypertension,2023-07-04,2023-07-17,Vanessa Mclaughlin,Jacobs-Howell,456,Emergency
+1555,2355,Arthritis,2022-06-21,2022-06-28,Allen Mcintosh,Williams PLC,183,Elective
+1556,2356,Cancer,2019-07-05,2019-07-15,Briana Pittman,Martin PLC,491,Elective
+1557,2357,Hypertension,2020-02-10,2020-02-14,Ronald Crawford,"Mata Norman, Holmes and",384,Emergency
+1558,2358,Arthritis,2022-09-12,2022-09-19,David Taylor,Brown LLC,162,Urgent
+1559,2359,Asthma,2021-06-14,2021-07-01,Brandon Crawford,Ward-Crosby,363,Urgent
+1560,2360,Cancer,2021-02-09,2021-03-09,Jordan Martinez,Wong-Booth,281,Urgent
+1561,2361,Cancer,2023-11-16,2023-12-03,Sara Simmons,"and Valencia Flores, Byrd",257,Emergency
+1562,2362,Asthma,2021-03-21,2021-03-25,Timothy Guerra,Collins-Gutierrez,145,Elective
+1563,2363,Diabetes,2021-06-23,2021-07-23,Sara Thomas,"Cameron Black Davis, and",403,Urgent
+1564,2364,Obesity,2023-05-14,2023-05-27,Brian Holmes,Group Rivera,288,Urgent
+1565,2365,Obesity,2024-02-01,2024-02-21,Robert Wyatt,PLC Davis,236,Elective
+1566,2366,Arthritis,2023-06-20,2023-07-08,Jacob Deleon,Ltd Taylor,193,Emergency
+1567,2367,Asthma,2019-12-05,2019-12-06,Craig Hunt,"Anderson, Smith Smith and",406,Emergency
+1568,2368,Asthma,2021-11-22,2021-12-02,Wanda Sanchez,"and Walker Smith Cannon,",255,Emergency
+1569,2369,Asthma,2023-07-29,2023-08-14,Scott Kennedy,Williams LLC,273,Emergency
+1570,2370,Obesity,2019-05-24,2019-06-16,Cynthia Sexton,Ayers-Alvarez,301,Urgent
+1571,2371,Cancer,2020-10-27,2020-11-11,Julian Hernandez,"Walsh Alexander, and Dennis",168,Emergency
+1572,2372,Obesity,2020-09-18,2020-10-09,Robin Schwartz,Nelson PLC,369,Elective
+1573,2373,Arthritis,2020-05-16,2020-05-26,Luis Franklin,Group Kim,304,Elective
+1574,2374,Obesity,2020-05-15,2020-06-11,Alejandro Pearson,Hess Sons and,355,Urgent
+1575,2375,Obesity,2021-06-26,2021-06-30,Mary Jackson,"Cardenas, and Fields Nichols",441,Elective
+1576,2376,Asthma,2021-02-10,2021-02-16,Samantha Eaton,"Fisher Kirk, and Becker",456,Urgent
+1577,2377,Obesity,2020-05-23,2020-06-22,Brian Hobbs,Jenkins-Jackson,210,Urgent
+1578,2378,Cancer,2020-09-23,2020-10-16,Chris May,"Jackson Hammond and Garcia,",208,Elective
+1579,2379,Arthritis,2023-06-23,2023-06-27,Mary Richardson,Inc Miller,138,Emergency
+1580,2380,Hypertension,2021-10-21,2021-10-24,David Moore,LLC Smith,473,Elective
+1581,2381,Hypertension,2022-09-27,2022-10-05,Karen Oconnor,Schroeder-Walker,384,Urgent
+1582,2382,Arthritis,2020-11-12,2020-12-09,Tasha Meyer,"Mcguire and Wheeler, Morris",128,Urgent
+1583,2383,Asthma,2023-10-30,2023-11-25,Jose Smith,Washington-Sanchez,326,Urgent
+1584,2384,Diabetes,2022-01-20,2022-02-15,Janet Elliott,Dawson-Baker,409,Urgent
+1585,2385,Cancer,2021-12-14,2022-01-05,Paul Harding,LLC Perez,359,Emergency
+1586,2386,Arthritis,2022-04-13,2022-04-22,Mr. Zachary Williams,Sons and Olson,397,Elective
+1587,2387,Obesity,2024-03-27,2024-03-31,Troy Williams,Bell-Thomas,431,Emergency
+1588,2388,Cancer,2024-03-18,2024-03-21,Dennis Cabrera,Thompson-Thomas,302,Urgent
+1589,2389,Arthritis,2023-01-06,2023-01-28,Cassidy Thompson,"Kelly Johnson, Parker and",434,Elective
+1590,2390,Cancer,2019-09-03,2019-09-05,Michelle Perez,"Tanner Smith Miller, and",127,Urgent
+1591,2391,Asthma,2023-02-09,2023-03-03,Joy Lewis,"Johnson and Doyle, Collins",169,Emergency
+1592,2392,Hypertension,2022-03-31,2022-04-03,Candice Cardenas,Inc Taylor,329,Urgent
+1593,2393,Obesity,2019-12-15,2020-01-05,Melanie Cook,Inc Williams,427,Emergency
+1594,2394,Arthritis,2022-03-12,2022-03-20,Theodore Ramos,King-Henry,340,Urgent
+1595,2395,Diabetes,2023-03-04,2023-03-14,Rodney Hall,"Cruz and Hahn, Gibbs",448,Urgent
+1596,2396,Hypertension,2019-08-25,2019-09-23,Sonya Miller,"and Higgins Mckay, Cruz",458,Elective
+1597,2397,Obesity,2022-04-27,2022-05-13,Victoria Lara,Johnson-Mitchell,257,Emergency
+1598,2398,Diabetes,2024-01-29,2024-02-26,Kelly Watson,"Vincent, Walker Parsons and",232,Elective
+1599,2399,Diabetes,2021-03-13,2021-03-18,Kari Ramos,Collins-Mcdonald,367,Urgent
+1600,2400,Arthritis,2023-11-28,2023-12-07,Sydney Robbins,Kelly-Tapia,135,Emergency
+1601,2401,Asthma,2020-05-25,2020-05-30,Bobby Becker,Williams-Peterson,427,Elective
+1602,2402,Hypertension,2022-02-01,2022-02-20,Daniel Watkins,LLC Merritt,140,Urgent
+1603,2403,Diabetes,2020-02-06,2020-02-08,Karen Ramirez,Ryan-Miller,374,Emergency
+1604,2404,Obesity,2024-02-08,2024-03-08,Craig Cooper,Mcintosh-Cantu,266,Urgent
+1605,2405,Hypertension,2023-02-09,2023-02-13,Erin Oconnell,PLC Hill,184,Elective
+1606,2406,Cancer,2020-12-15,2020-12-23,Carlos Jennings,"and Perkins, Long Herring",175,Urgent
+1607,2407,Asthma,2024-02-29,2024-03-16,Kimberly Freeman,"Russell, and Barnett Williams",182,Emergency
+1608,2408,Hypertension,2024-02-18,2024-03-11,Mrs. Lisa Lucas DVM,Lambert-Richardson,217,Urgent
+1609,2409,Hypertension,2023-07-02,2023-07-17,Rachel Wallace,"Morgan, Stephenson and Frazier",332,Emergency
+1610,2410,Diabetes,2020-05-30,2020-06-19,Laura Washington,"Taylor Reyes and Bowers,",261,Urgent
+1611,2411,Asthma,2021-04-16,2021-04-17,Jamie Bright,PLC Gaines,380,Emergency
+1612,2412,Hypertension,2021-09-16,2021-10-15,Paul Chen,"and Neal Vargas, Welch",357,Elective
+1613,2413,Hypertension,2021-07-23,2021-08-13,Susan Clark,Howe-Mitchell,222,Elective
+1614,2414,Arthritis,2021-03-12,2021-04-07,Cheryl Maxwell,Becker LLC,335,Urgent
+1615,2415,Diabetes,2019-05-26,2019-06-18,Thomas Harding,Vargas-Walker,482,Urgent
+1616,2416,Obesity,2023-11-01,2023-11-19,Jessica Lawrence,Henderson-Cruz,169,Urgent
+1617,2417,Hypertension,2022-06-11,2022-06-15,Jose Strickland,Holt-Hale,460,Elective
+1618,2418,Arthritis,2022-03-11,2022-04-09,Lee Richard,"and Cohen Nelson, Davidson",419,Urgent
+1619,2419,Asthma,2023-04-03,2023-04-16,Margaret Booker,Brooks PLC,387,Elective
+1620,2420,Obesity,2021-03-24,2021-04-11,Jimmy Savage,and Sons Curry,212,Elective
+1621,2421,Obesity,2021-07-09,2021-07-26,Heather Fuller,Group Owens,323,Elective
+1622,2422,Asthma,2021-01-20,2021-02-09,Debra Everett,Group Peters,381,Emergency
+1623,2423,Diabetes,2020-05-22,2020-06-14,Walter Jacobs,"Vang, and Cook Moore",166,Emergency
+1624,2424,Hypertension,2022-09-19,2022-10-02,Breanna Simmons,Sons and Lewis,351,Elective
+1625,2425,Arthritis,2023-08-12,2023-08-17,Matthew Harrison,"Haynes Lopez and Simon,",259,Urgent
+1626,2426,Obesity,2020-08-09,2020-09-01,Emily Molina,Walker Sons and,335,Elective
+1627,2427,Arthritis,2023-06-19,2023-07-13,Pamela Williams,"and Leon Anderson, Arnold",356,Emergency
+1628,2428,Asthma,2019-09-03,2019-09-27,Angela Garcia,Santana-Thomas,329,Emergency
+1629,2429,Hypertension,2022-10-16,2022-10-25,Amy Nguyen,Hayes Ltd,438,Urgent
+1630,2430,Asthma,2021-10-31,2021-11-26,Kim Dean,Baker-Gill,279,Elective
+1631,2431,Diabetes,2022-08-19,2022-09-10,Curtis Hopkins,Cook-Fischer,228,Urgent
+1632,2432,Obesity,2023-08-09,2023-09-07,Tara Robinson DDS,Garcia-Nichols,357,Urgent
+1633,2433,Asthma,2020-12-02,2020-12-16,Kevin Green,LLC Baker,465,Emergency
+1634,2434,Cancer,2019-08-23,2019-09-02,Dr. Jennifer Weeks,Gallegos Ltd,431,Emergency
+1635,2435,Diabetes,2021-09-14,2021-09-16,Joy Rojas,"Nash Stevenson and Martinez,",369,Emergency
+1636,2436,Cancer,2020-04-21,2020-05-21,Leslie Cook,Miller-Bell,351,Urgent
+1637,2437,Asthma,2023-08-07,2023-08-28,Ashley Petersen,"Gray and Harris, Oneal",143,Urgent
+1638,2438,Cancer,2020-07-13,2020-07-29,Daniel Barnes,Ltd Carter,133,Urgent
+1639,2439,Asthma,2019-07-31,2019-08-11,Tara Smith,Sons Hodges and,204,Emergency
+1640,2440,Hypertension,2022-05-11,2022-05-29,Jennifer Taylor,Henderson and Sons,237,Elective
+1641,2441,Cancer,2021-02-03,2021-02-28,Martin Arnold,"Frey and Leon Espinoza,",182,Urgent
+1642,2442,Diabetes,2023-11-23,2023-11-27,Kerri Wright,Barnett LLC,253,Elective
+1643,2443,Hypertension,2023-01-31,2023-02-21,Jonathan Fields,Ramos-Simon,178,Emergency
+1644,2444,Hypertension,2024-04-20,2024-04-29,David Hayes,Cook-Hurst,211,Urgent
+1645,2445,Cancer,2023-11-20,2023-12-10,Juan Andrews,Ramirez-Hebert,179,Emergency
+1646,2446,Arthritis,2019-07-05,2019-07-24,Clifford Fuller,"Frank Hernandez, Taylor and",376,Emergency
+1647,2447,Arthritis,2019-06-02,2019-06-19,Kimberly Anderson,Parker-Petersen,242,Elective
+1648,2448,Cancer,2020-04-06,2020-04-11,Nicholas Fuller,"Medina, Wright and Shaffer",419,Urgent
+1649,2449,Diabetes,2022-04-05,2022-04-12,Ryan Hall,"and Grant Hamilton Edwards,",396,Urgent
+1650,2450,Obesity,2019-06-26,2019-07-21,Keith Bates,PLC Hunt,292,Urgent
+1651,2451,Cancer,2023-03-15,2023-04-14,Brenda Ramsey,"and Webb Robinson, Hicks",361,Urgent
+1652,2452,Hypertension,2022-08-26,2022-09-05,Emma Kramer,"Collins Woodward Martinez, and",260,Elective
+1653,2453,Hypertension,2020-02-06,2020-02-18,Adrienne Rodriguez,"Hale Garner, Schultz and",167,Elective
+1654,2454,Asthma,2024-03-19,2024-03-26,Maurice Cox,Inc Anderson,386,Elective
+1655,2455,Obesity,2022-07-07,2022-07-14,Daniel Smith,"Garcia Duncan Peters, and",246,Elective
+1656,2456,Diabetes,2024-01-19,2024-02-08,Aaron Manning,"and English Sanders, Wilcox",293,Emergency
+1657,2457,Diabetes,2022-01-13,2022-02-03,Donna Jones,Moore-Myers,452,Emergency
+1658,2458,Cancer,2020-04-26,2020-04-28,Charles Daniel,and Reeves Sons,406,Emergency
+1659,2459,Asthma,2023-12-21,2024-01-20,Christian Arnold,"Walker, and Webb Morton",413,Elective
+1660,2460,Hypertension,2020-01-04,2020-01-19,Christopher Zuniga,"Thompson Ritter Austin, and",162,Emergency
+1661,2461,Arthritis,2020-02-08,2020-02-14,Jeffrey Carr,"and Moyer Powell, Padilla",369,Elective
+1662,2462,Diabetes,2022-04-29,2022-05-13,Sean White,Nelson-Edwards,437,Elective
+1663,2463,Arthritis,2020-04-05,2020-04-20,Kurt Scott,LLC English,448,Elective
+1664,2464,Arthritis,2019-12-02,2019-12-09,Robert Johnson,Jones-Lee,447,Emergency
+1665,2465,Asthma,2021-03-19,2021-04-08,Zachary Crawford,Reed-Medina,495,Elective
+1666,2466,Asthma,2023-10-07,2023-10-08,Jasmine Zimmerman,Inc Stevens,362,Emergency
+1667,2467,Obesity,2021-09-10,2021-10-08,Christopher Stokes,"Rodriguez and Becker Holmes,",460,Urgent
+1668,2468,Asthma,2021-10-14,2021-10-29,Charles Moore,"Jacobs Owens Smith, and",445,Emergency
+1669,2469,Diabetes,2023-10-24,2023-10-29,Brenda White,Davis-Nguyen,106,Urgent
+1670,2470,Arthritis,2022-12-28,2023-01-15,Steven Mills,"Moore Cooper, Wilson and",261,Urgent
+1671,2471,Diabetes,2023-12-31,2024-01-04,Dorothy Simmons,"and Salazar, Gonzales Jones",493,Emergency
+1672,2472,Asthma,2022-02-07,2022-02-23,Theresa Martin,Hunt Inc,259,Urgent
+1673,2473,Hypertension,2020-06-12,2020-06-14,Steve Hood,PLC Cox,445,Urgent
+1674,2474,Diabetes,2022-10-16,2022-10-28,Darlene Mills,"Welch Carr and Kennedy,",335,Emergency
+1675,2475,Cancer,2022-01-11,2022-01-15,Maria Morales,Group Stein,130,Emergency
+1676,2476,Asthma,2022-11-13,2022-11-16,John King,Taylor Inc,247,Elective
+1677,2477,Arthritis,2022-07-24,2022-08-14,Nicole Parker,Kidd Inc,492,Urgent
+1678,2478,Obesity,2019-06-25,2019-07-10,Adrienne Matthews,"Hurst, Thompson and Walls",464,Urgent
+1679,2479,Asthma,2020-06-19,2020-07-08,Thomas Miranda,Black-Stevens,500,Urgent
+1680,2480,Diabetes,2020-02-06,2020-02-24,Jill Nelson,"Collins and Murray Taylor,",464,Elective
+1681,2481,Hypertension,2023-12-17,2024-01-12,Kimberly Malone,"Wilson Whitney Henderson, and",361,Urgent
+1682,2482,Cancer,2022-08-05,2022-08-11,Destiny Nichols,"Vaughan, Adams and Garcia",185,Urgent
+1683,2483,Asthma,2020-09-28,2020-10-05,Michael Johnson,Vazquez and Sons,232,Urgent
+1684,2484,Obesity,2020-09-16,2020-10-13,Mark Ewing,"Aguilar Mullins and Schmidt,",330,Elective
+1685,2485,Hypertension,2020-01-27,2020-02-21,Michael Collins,Rivera-Norton,291,Emergency
+1686,2486,Asthma,2020-06-11,2020-06-16,Angelica Chavez,"Williams, and Howard Meyer",231,Emergency
+1687,2487,Arthritis,2019-12-04,2020-01-02,Cassandra Knight,Robbins-Wiggins,412,Emergency
+1688,2488,Diabetes,2020-12-05,2020-12-18,Lisa Davenport,"and Hess, Nguyen Everett",478,Emergency
+1689,2489,Cancer,2021-05-22,2021-06-08,Donna Brown,Holland-Brown,301,Urgent
+1690,2490,Asthma,2022-06-02,2022-06-07,Christopher Jones,Santiago PLC,373,Urgent
+1691,2491,Arthritis,2022-07-31,2022-08-22,Elizabeth Mccoy,Hensley-Shepard,213,Urgent
+1692,2492,Obesity,2019-08-16,2019-09-05,Desiree Thornton,Maldonado-White,383,Emergency
+1693,2493,Diabetes,2022-02-08,2022-03-03,Scott York,"Mcmahon, and Steele Rose",443,Urgent
+1694,2494,Diabetes,2021-03-23,2021-04-22,Lauren Mendoza,"Holmes, Vasquez Sanchez and",426,Urgent
+1695,2495,Cancer,2021-02-17,2021-02-18,Stephanie Brown,Hall-Johnson,110,Urgent
+1696,2496,Diabetes,2019-06-01,2019-06-18,Janet Pratt,PLC Jacobs,328,Urgent
+1697,2497,Obesity,2020-09-24,2020-09-26,Sara Page,Williams-Hill,494,Emergency
+1698,2498,Cancer,2019-08-01,2019-08-26,Thomas Gonzalez,Petty Ltd,344,Emergency
+1699,2499,Arthritis,2021-05-31,2021-06-22,John Potter,Lopez Inc,268,Urgent
+1700,2500,Diabetes,2022-09-15,2022-09-19,Debbie Johnson,PLC Conway,287,Emergency
+1701,2501,Obesity,2020-11-19,2020-12-14,Brett Young,"Thompson and Miller, Allen",327,Urgent
+1702,2502,Asthma,2019-07-27,2019-08-09,Isaiah Foster,Copeland LLC,373,Elective
+1703,2503,Obesity,2021-06-30,2021-07-01,Ryan Kim,PLC Doyle,243,Emergency
+1704,2504,Hypertension,2022-03-21,2022-04-18,Joseph Koch,"Day Myers, Mayer and",181,Urgent
+1705,2505,Asthma,2024-04-22,2024-05-10,Emma Costa,Gutierrez Inc,295,Emergency
+1706,2506,Hypertension,2021-08-27,2021-09-01,Brian Warren,"Thomas and Hogan Robertson,",273,Urgent
+1707,2507,Arthritis,2022-10-17,2022-11-06,Michelle Brown,Johnson-Taylor,253,Emergency
+1708,2508,Hypertension,2024-03-09,2024-04-02,Emily Aguilar,"Warren, Wood Miller and",475,Urgent
+1709,2509,Cancer,2023-06-04,2023-07-03,Danielle Villanueva,Fields Inc,105,Urgent
+1710,2510,Arthritis,2020-08-04,2020-08-11,Curtis Gonzalez,Group Sellers,457,Elective
+1711,2511,Diabetes,2022-12-26,2023-01-20,Chelsea Alvarado,Ltd Ortega,388,Elective
+1712,2512,Hypertension,2021-06-19,2021-06-20,Nancy Matthews,Williams LLC,254,Elective
+1713,2513,Hypertension,2021-11-29,2021-12-27,Joseph Howell,"and Greer, Dalton Williams",472,Urgent
+1714,2514,Arthritis,2019-07-14,2019-08-06,Heidi White,Ltd Thompson,312,Emergency
+1715,2515,Obesity,2019-08-15,2019-08-27,Latasha Wiggins,Bartlett LLC,305,Emergency
+1716,2516,Cancer,2021-03-16,2021-04-09,Eric Hudson,Curtis PLC,268,Emergency
+1717,2517,Hypertension,2023-02-14,2023-03-02,Gary Ramos,"Gomez, Tucker Collins and",354,Elective
+1718,2518,Obesity,2022-05-31,2022-06-24,Stephanie Melendez,Arroyo-Taylor,141,Elective
+1719,2519,Hypertension,2023-03-31,2023-04-12,Stacie Andrade,Thompson-Brown,476,Elective
+1720,2520,Hypertension,2021-03-22,2021-03-30,Michael Thomas,Johnson-Mckinney,201,Elective
+1721,2521,Cancer,2021-11-16,2021-11-21,Derek Gonzalez,Austin-Johnson,148,Urgent
+1722,2522,Hypertension,2022-10-26,2022-11-16,Mary Henry,Jacobs-Thompson,130,Emergency
+1723,2523,Obesity,2020-10-30,2020-11-28,Michele Roy,"and Johnson Morales, Smith",254,Urgent
+1724,2524,Obesity,2023-05-03,2023-05-05,Glenn Riggs,Alvarado PLC,299,Emergency
+1725,2525,Arthritis,2021-01-21,2021-02-15,Teresa May MD,Glass Sons and,219,Emergency
+1726,2526,Asthma,2023-12-11,2023-12-14,Audrey Fleming,Lin-Alexander,407,Elective
+1727,2527,Obesity,2020-12-18,2021-01-09,Andrea White,"Jackson, Phillips and Dennis",217,Urgent
+1728,2528,Asthma,2022-06-20,2022-07-19,Corey Gallegos,Hodges PLC,475,Urgent
+1729,2529,Asthma,2020-12-02,2020-12-04,Angela Carlson,Berg-Hanson,473,Emergency
+1730,2530,Cancer,2024-03-05,2024-04-04,Gregory James,"Curry Miller and Padilla,",386,Emergency
+1731,2531,Arthritis,2023-03-07,2023-03-30,Heather Williams,Warner-James,431,Elective
+1732,2532,Hypertension,2021-12-10,2021-12-12,Blake Thomas,"Cross Johnson, and Foster",188,Emergency
+1733,2533,Diabetes,2019-07-13,2019-08-02,David Sanchez,Odom-Oneal,117,Emergency
+1734,2534,Diabetes,2020-08-11,2020-08-27,Clarence Hamilton,PLC Jones,144,Elective
+1735,2535,Diabetes,2022-03-04,2022-03-24,Mary Jacobs,"Doyle Mccullough Reyes, and",208,Elective
+1736,2536,Asthma,2020-06-03,2020-06-24,John Carrillo,Ltd Davis,372,Emergency
+1737,2537,Obesity,2023-12-30,2024-01-06,Laurie Johnson,and Sons Lewis,474,Emergency
+1738,2538,Hypertension,2020-06-04,2020-06-14,Tina Francis,Pineda-Daniels,316,Elective
+1739,2539,Cancer,2019-10-21,2019-10-31,Jamie Green,Murphy PLC,175,Urgent
+1740,2540,Cancer,2021-06-04,2021-06-24,Willie Bonilla,"Zamora, Glass Brooks and",243,Emergency
+1741,2541,Diabetes,2020-11-30,2020-12-08,Steven Moore,"Walker, Wallace and Ware",163,Elective
+1742,2542,Obesity,2023-10-08,2023-10-18,Karen White,Fischer-Powers,168,Emergency
+1743,2543,Hypertension,2022-06-17,2022-06-29,Andrew Bryant,Jones LLC,458,Emergency
+1744,2544,Cancer,2021-02-28,2021-03-04,John Cox,Mccann-Smith,443,Elective
+1745,2545,Asthma,2022-07-19,2022-07-31,Mitchell Ayala,"Williams Thomas and Hernandez,",191,Elective
+1746,2546,Diabetes,2020-06-17,2020-06-23,Krista Brown,Burke-Dominguez,391,Emergency
+1747,2547,Diabetes,2024-03-29,2024-04-10,Amy Melendez,"Riley Erickson and Cunningham,",258,Emergency
+1748,2548,Hypertension,2022-08-01,2022-08-10,Jennifer Watson,"Williams and Frye Castaneda,",139,Elective
+1749,2549,Asthma,2022-12-19,2022-12-31,Ryan Collins,"Merritt, and Young King",317,Elective
+1750,2550,Cancer,2023-11-30,2023-12-27,Stephen Woods,"Duncan Harmon, and Joseph",102,Urgent
+1751,2551,Hypertension,2020-07-12,2020-07-25,Scott Costa,"Johnson Smith Carey, and",275,Emergency
+1752,2552,Obesity,2023-11-13,2023-11-28,Kimberly Johnson,"Smith Harris, Smith and",320,Elective
+1753,2553,Cancer,2020-04-14,2020-05-12,Christopher Thompson,Swanson PLC,128,Elective
+1754,2554,Cancer,2019-06-08,2019-06-23,Melissa Miller,Perez-Sheppard,336,Urgent
+1755,2555,Asthma,2019-07-01,2019-07-09,Mariah Wall,Miller-Cervantes,312,Elective
+1756,2556,Hypertension,2023-03-23,2023-04-02,Marvin Wolfe,"Chaney Gaines White, and",311,Elective
+1757,2557,Asthma,2024-01-01,2024-01-27,Sean Soto DVM,Baldwin LLC,297,Urgent
+1758,2558,Cancer,2023-07-23,2023-08-08,Bethany Smith,Garrison-Rodriguez,163,Emergency
+1759,2559,Cancer,2022-08-03,2022-08-18,Shawn Russell,Inc Gonzalez,415,Emergency
+1760,2560,Arthritis,2021-08-12,2021-08-19,Molly Russell,"Pollard, Logan Mckee and",303,Urgent
+1761,2561,Obesity,2021-12-07,2021-12-13,Allen Estes,"Thomas, Bauer and Moore",298,Emergency
+1762,2562,Hypertension,2020-10-22,2020-11-10,Anthony Daniels,Stark-Walker,248,Emergency
+1763,2563,Asthma,2020-01-13,2020-01-29,Robert Bailey,"and Lee Nguyen Gonzalez,",112,Elective
+1764,2564,Hypertension,2023-04-21,2023-05-11,Donald Hendrix,Collins-Gilbert,307,Urgent
+1765,2565,Obesity,2023-12-30,2024-01-23,William Roberts,Gonzales Sons and,245,Urgent
+1766,2566,Arthritis,2019-10-16,2019-10-20,Teresa Olson,Group Jacobs,444,Emergency
+1767,2567,Cancer,2023-05-17,2023-05-21,Audrey Williams,Williams-Combs,396,Urgent
+1768,2568,Obesity,2019-10-30,2019-11-04,Gina Coffey,Wright PLC,485,Emergency
+1769,2569,Asthma,2022-03-20,2022-04-04,Jennifer Johnson,Munoz-Swanson,308,Urgent
+1770,2570,Asthma,2021-12-29,2021-12-30,William Waters,Sons and Madden,266,Elective
+1771,2571,Hypertension,2022-09-18,2022-10-16,Julia Dominguez,Lee-Casey,288,Emergency
+1772,2572,Diabetes,2022-03-04,2022-03-21,Veronica Smith,"Juarez Sims, Henry and",312,Emergency
+1773,2573,Diabetes,2021-11-13,2021-12-04,David Kelley,Gibson LLC,159,Emergency
+1774,2574,Cancer,2019-05-18,2019-05-22,Aaron Fox,"Clark, and Cobb Parsons",353,Emergency
+1775,2575,Asthma,2021-11-10,2021-11-17,Robert Hartman,PLC Garner,140,Emergency
+1776,2576,Hypertension,2021-03-16,2021-04-02,Dorothy Gonzalez,Holden Inc,353,Emergency
+1777,2577,Asthma,2022-11-07,2022-11-24,Jordan Gordon,Ltd Houston,451,Emergency
+1778,2578,Hypertension,2020-01-12,2020-01-26,Robert Carter,Hayes-Walton,158,Elective
+1779,2579,Diabetes,2023-02-28,2023-03-11,Marcus Warren,Ltd Austin,451,Urgent
+1780,2580,Obesity,2022-06-03,2022-06-22,William Hunter,Nguyen-Hart,379,Elective
+1781,2581,Diabetes,2019-11-21,2019-12-09,Randy Sexton,"and Johns Spencer, George",476,Elective
+1782,2582,Obesity,2024-04-18,2024-04-24,Rita Sandoval,Stevens-Howard,403,Urgent
+1783,2583,Obesity,2021-01-26,2021-02-20,Crystal Smith,"and Cooper Potter, Landry",469,Emergency
+1784,2584,Asthma,2019-09-09,2019-10-08,Sarah Hernandez,Brown-Hughes,148,Elective
+1785,2585,Cancer,2019-11-14,2019-11-24,Christopher Barnett DDS,"Bell Peterson and Hall,",315,Emergency
+1786,2586,Arthritis,2022-12-02,2022-12-11,Laura Taylor,Flores-Franco,321,Urgent
+1787,2587,Diabetes,2020-05-17,2020-05-20,Patricia Hart,"and Mcknight, Wilson Acevedo",322,Emergency
+1788,2588,Hypertension,2020-12-16,2021-01-08,Michelle Evans,"Mendez, Rodriguez and Smith",139,Urgent
+1789,2589,Obesity,2021-08-19,2021-09-05,Paula Gray,Williams Inc,213,Urgent
+1790,2590,Diabetes,2020-10-10,2020-11-03,Clayton Thomas,Davis-Sanchez,205,Elective
+1791,2591,Arthritis,2022-08-08,2022-09-03,Amy Garcia,Ryan-Moore,175,Emergency
+1792,2592,Diabetes,2019-07-31,2019-08-12,Amanda Obrien,Wood Group,123,Emergency
+1793,2593,Obesity,2020-05-27,2020-06-07,Crystal Faulkner,"Carter, Carter Evans and",427,Urgent
+1794,2594,Hypertension,2022-07-10,2022-07-31,Trevor Farrell,"Richards and Campbell, Lee",312,Emergency
+1795,2595,Obesity,2021-08-31,2021-09-03,Hannah Barrett,"Fuller, and Rios Murphy",281,Urgent
+1796,2596,Diabetes,2022-08-27,2022-09-04,Caitlin Davis,"and Underwood, Benjamin Baker",101,Elective
+1797,2597,Obesity,2020-03-30,2020-04-15,Nicole Perez,Patterson-Barber,249,Urgent
+1798,2598,Asthma,2020-10-31,2020-11-20,David Morales,Shepard Ltd,220,Emergency
+1799,2599,Diabetes,2023-09-27,2023-10-15,Ann Alvarez,Carter-Bell,459,Emergency
+1800,2600,Arthritis,2020-04-26,2020-04-27,Linda Lutz,"Wood and Cummings Blankenship,",386,Emergency
+1801,2601,Arthritis,2021-08-09,2021-09-08,Mike Moore,"Bates Gomez, and Larson",312,Elective
+1802,2602,Arthritis,2022-03-27,2022-03-30,Mrs. Hannah Davis MD,Baker-Duffy,342,Urgent
+1803,2603,Diabetes,2024-02-27,2024-03-04,Natalie Bauer,"Moore, Jenkins and Bolton",296,Emergency
+1804,2604,Hypertension,2023-03-22,2023-04-03,Darlene Carr,Ltd Orozco,434,Urgent
+1805,2605,Obesity,2023-10-28,2023-11-21,Jerry Ward,Humphrey-Burton,292,Elective
+1806,2606,Asthma,2024-04-06,2024-04-20,Christina Baker,Floyd Group,224,Urgent
+1807,2607,Obesity,2020-02-27,2020-03-05,Robert May,Hayes LLC,347,Urgent
+1808,2608,Hypertension,2021-07-26,2021-08-07,Scott Collins,"Stevens, and Keller Martin",289,Elective
+1809,2609,Diabetes,2021-02-24,2021-03-24,Pamela Bauer,Mullins PLC,483,Urgent
+1810,2610,Cancer,2021-02-13,2021-02-17,Evelyn Hinton,Bell-Santana,189,Elective
+1811,2611,Hypertension,2020-10-15,2020-10-16,Erin Ross,Gardner-Ross,402,Urgent
+1812,2612,Hypertension,2022-03-20,2022-04-06,Shawn Miller,Inc Herrera,352,Emergency
+1813,2613,Diabetes,2024-01-07,2024-01-25,John Woodard,"Fuller Perez Scott, and",493,Emergency
+1814,2614,Obesity,2023-02-26,2023-03-14,Allison Smith,"Wright, Holmes and Mason",162,Emergency
+1815,2615,Cancer,2020-06-02,2020-07-02,Haley Williams,"Moyer Mcbride Cole, and",408,Elective
+1816,2616,Obesity,2020-12-04,2020-12-23,Jaclyn Coleman,Pearson PLC,493,Elective
+1817,2617,Diabetes,2024-03-04,2024-03-12,Cynthia Williams,Wagner-Herrera,299,Urgent
+1818,2618,Asthma,2023-09-04,2023-09-19,James Webb,Malone Group,201,Emergency
+1819,2619,Hypertension,2023-01-15,2023-01-30,Kyle Brown,Patel-Hanna,163,Emergency
+1820,2620,Hypertension,2022-10-09,2022-10-20,Jared Schmitt,Smith-Parker,116,Elective
+1821,2621,Arthritis,2020-09-22,2020-09-26,Jasmine Lawrence,Inc Butler,477,Urgent
+1822,2622,Arthritis,2022-12-20,2023-01-06,Sarah Wade,"Gross and Meyer, Smith",457,Elective
+1823,2623,Diabetes,2020-10-27,2020-11-18,Angela Price,Gray-Howard,134,Urgent
+1824,2624,Hypertension,2021-10-12,2021-10-16,Kathleen Humphrey,Norton-Phillips,464,Elective
+1825,2625,Arthritis,2023-07-20,2023-08-10,Walter Erickson,LLC Simpson,203,Urgent
+1826,2626,Asthma,2023-04-11,2023-04-17,Jacob Marshall,Ltd Larson,485,Urgent
+1827,2627,Obesity,2021-05-08,2021-06-03,David Harding,"Brown, and Smith Hebert",337,Urgent
+1828,2628,Obesity,2019-12-16,2020-01-13,Luke Santiago,and Sons Bruce,476,Urgent
+1829,2629,Diabetes,2023-12-27,2023-12-28,Elizabeth Boone,"Hull Davidson Garcia, and",175,Emergency
+1830,2630,Obesity,2022-02-09,2022-02-15,Patricia Poole,"Taylor, Ross and Jones",312,Urgent
+1831,2631,Hypertension,2022-02-28,2022-03-16,Courtney Gonzalez,Ellison and Sons,123,Urgent
+1832,2632,Cancer,2022-04-21,2022-04-22,Amy Miles,"Leonard, Jacobson Schmidt and",277,Elective
+1833,2633,Diabetes,2021-02-09,2021-02-27,Troy Lyons,Wallace PLC,388,Urgent
+1834,2634,Hypertension,2023-01-23,2023-01-30,Tiffany Myers,King-Anderson,478,Elective
+1835,2635,Cancer,2019-11-08,2019-11-29,Alex Herrera,Johnson-Dodson,207,Urgent
+1836,2636,Arthritis,2021-06-30,2021-07-09,Stacey Oconnell,LLC Stone,277,Elective
+1837,2637,Diabetes,2019-07-26,2019-07-27,Shannon Rocha,Evans Inc,490,Urgent
+1838,2638,Obesity,2021-12-28,2022-01-26,Nicholas Reed,Long-Santos,331,Elective
+1839,2639,Diabetes,2023-12-21,2023-12-28,David Schmidt,Mitchell and Sons,170,Emergency
+1840,2640,Hypertension,2020-12-23,2021-01-05,Michael Middleton,"Hernandez and Martin Blackwell,",116,Elective
+1841,2641,Obesity,2021-01-27,2021-02-20,Tracy Johnson DDS,"Perry Bryant, Byrd and",317,Emergency
+1842,2642,Obesity,2019-08-10,2019-08-21,Todd Cox,"and Browning Merritt, Gonzalez",259,Urgent
+1843,2643,Arthritis,2021-04-28,2021-05-08,Deanna Gonzalez,Harper-Hicks,464,Elective
+1844,2644,Arthritis,2024-03-05,2024-03-16,Scott Turner,Davis Inc,463,Emergency
+1845,2645,Cancer,2022-07-01,2022-07-20,Brianna Allen,"Curry and Gonzales, Thompson",200,Emergency
+1846,2646,Asthma,2024-02-17,2024-03-06,Cindy Herrera,Sons and Nguyen,272,Emergency
+1847,2647,Obesity,2023-12-15,2024-01-11,Christopher Anderson,"Hill, Fernandez and Sullivan",168,Emergency
+1848,2648,Obesity,2023-05-14,2023-06-08,Andrew Garcia,Newton-Jones,279,Urgent
+1849,2649,Arthritis,2023-02-02,2023-02-05,Robert Moore,"Boyd, and Brown Guerrero",341,Emergency
+1850,2650,Diabetes,2021-06-19,2021-07-04,Yvonne Decker,"Patterson, and Lawrence Leblanc",428,Emergency
+1851,2651,Arthritis,2022-10-28,2022-11-06,Tiffany Moody,Campos-Martinez,457,Elective
+1852,2652,Cancer,2023-07-17,2023-08-09,Laura Hunt,"Heath Moore Jones, and",480,Elective
+1853,2653,Hypertension,2020-10-17,2020-10-29,Brenda Rodriguez,"and Parker Jackson Gilbert,",284,Urgent
+1854,2654,Cancer,2023-11-19,2023-12-04,Victoria Gallagher,Scott-Sexton,166,Urgent
+1855,2655,Arthritis,2020-08-24,2020-08-26,Jason Allen,Massey-Mitchell,338,Elective
+1856,2656,Obesity,2024-03-09,2024-03-15,Richard Nelson,Parker-Hodges,130,Emergency
+1857,2657,Cancer,2020-05-29,2020-06-10,Joseph Good,"and Jackson Mccall, Kelly",204,Emergency
+1858,2658,Diabetes,2019-11-28,2019-12-07,Ian Tyler,Molina Group,145,Emergency
+1859,2659,Cancer,2022-07-01,2022-07-18,Cameron Johnson,Williams Inc,189,Elective
+1860,2660,Obesity,2024-01-30,2024-02-19,Marie Case,Ltd Ward,131,Emergency
+1861,2661,Arthritis,2022-09-16,2022-10-02,Amanda Ortega,Braun-Stuart,375,Urgent
+1862,2662,Asthma,2024-02-01,2024-02-13,Danielle Henderson,"Montgomery and Howe Perez,",294,Emergency
+1863,2663,Asthma,2021-01-20,2021-02-05,Jeremy Wells,"Gutierrez, Martinez and Johnson",107,Urgent
+1864,2664,Asthma,2022-08-27,2022-09-05,Karen Eaton,"Robinson, Weaver Taylor and",352,Urgent
+1865,2665,Cancer,2023-01-02,2023-01-10,Charlene Lewis,Ltd Phillips,499,Emergency
+1866,2666,Diabetes,2022-09-01,2022-09-21,Connor Simmons,"Padilla Lewis, Anderson and",414,Elective
+1867,2667,Arthritis,2022-03-26,2022-04-21,Paul Kaiser,Morgan-Perez,146,Urgent
+1868,2668,Hypertension,2020-01-16,2020-01-24,Jeffrey Salazar,LLC Castillo,135,Emergency
+1869,2669,Obesity,2024-01-30,2024-02-14,Sara Campbell,Smith PLC,486,Emergency
+1870,2670,Hypertension,2021-11-24,2021-12-06,James Booker,"Allen, Chaney Rice and",395,Urgent
+1871,2671,Cancer,2021-10-10,2021-10-12,Elizabeth Herrera,"Moore, Munoz and Dunlap",358,Elective
+1872,2672,Asthma,2021-05-13,2021-06-12,Michael Johnson,Inc Travis,204,Emergency
+1873,2673,Obesity,2021-11-08,2021-11-23,Reginald Jimenez,"Pearson Escobar, and Harper",225,Urgent
+1874,2674,Arthritis,2021-08-31,2021-09-16,Lacey Russell,Singh-Hebert,426,Emergency
+1875,2675,Diabetes,2022-12-10,2022-12-25,Joe Bennett,"Barton, and Howe Rivera",202,Elective
+1876,2676,Asthma,2022-03-01,2022-03-30,Julia Melendez,Patterson-Sexton,384,Urgent
+1877,2677,Hypertension,2023-08-24,2023-09-13,Brett Schaefer,Freeman-Simon,435,Emergency
+1878,2678,Hypertension,2020-09-16,2020-10-03,Allison Campbell,"Adkins Knapp and Richards,",442,Emergency
+1879,2679,Asthma,2021-06-19,2021-06-24,Lydia Gallegos,"and Pineda Allen, Jackson",268,Elective
+1880,2680,Obesity,2021-01-12,2021-01-27,Paul Woodard,Ltd Martinez,279,Urgent
+1881,2681,Diabetes,2023-08-08,2023-08-28,Scott Porter,Ltd Brown,320,Elective
+1882,2682,Arthritis,2022-05-10,2022-05-17,Robert Jimenez,Rice-Donaldson,120,Emergency
+1883,2683,Asthma,2022-03-28,2022-03-30,Brittany Hunt,"Smith and Mann Spencer,",181,Urgent
+1884,2684,Obesity,2019-05-08,2019-05-13,Corey Webb,Moss-Mathews,169,Emergency
+1885,2685,Obesity,2023-01-29,2023-02-23,Pamela Anderson,Blanchard-Adams,157,Elective
+1886,2686,Cancer,2021-10-25,2021-10-28,Danielle Wagner,Sheppard-Rivera,339,Urgent
+1887,2687,Diabetes,2019-10-18,2019-11-08,Jesse Waters,Smith PLC,440,Elective
+1888,2688,Diabetes,2022-05-22,2022-06-09,Kaitlyn Bates,Klein Inc,193,Emergency
+1889,2689,Diabetes,2023-10-30,2023-11-10,Bethany Hardy,Jackson-Thomas,422,Urgent
+1890,2690,Cancer,2020-07-24,2020-08-04,Alexis Brown,Group Graham,201,Emergency
+1891,2691,Obesity,2019-09-22,2019-10-18,Eric Mendoza,Potter-Fernandez,320,Emergency
+1892,2692,Cancer,2019-08-15,2019-09-10,Debbie Fernandez,Green PLC,172,Elective
+1893,2693,Cancer,2023-11-18,2023-11-21,Paul Key,Andrews PLC,326,Emergency
+1894,2694,Cancer,2022-06-29,2022-07-13,Aaron Walker,Sons Lam and,305,Emergency
+1895,2695,Hypertension,2023-08-07,2023-08-19,Joan Washington,"and Foster, Allen Valdez",361,Urgent
+1896,2696,Obesity,2021-09-05,2021-10-01,Matthew Kane,"Welch Bryan Rodriguez, and",117,Emergency
+1897,2697,Arthritis,2024-02-25,2024-03-05,Melissa Holland,Lewis-James,221,Urgent
+1898,2698,Obesity,2022-07-27,2022-08-24,Sarah Jackson,Johnson-Hines,451,Urgent
+1899,2699,Cancer,2019-10-13,2019-11-08,John Johnson,"Delgado, and Mcdonald Berry",237,Elective
+1900,2700,Arthritis,2024-03-29,2024-04-14,Jeff Lin,"Brooks, Nguyen Sellers and",266,Urgent
+1901,2701,Hypertension,2023-02-25,2023-02-26,Anna Buckley,"and Thompson Moore, Torres",421,Urgent
+1902,2702,Arthritis,2022-06-21,2022-07-15,Morgan Rasmussen,Hardy PLC,111,Urgent
+1903,2703,Diabetes,2021-03-27,2021-04-10,Robin Brown,"Gregory, Rosario and Bruce",500,Elective
+1904,2704,Asthma,2024-02-07,2024-02-27,John Sanders,Sons Cox and,102,Elective
+1905,2705,Cancer,2021-09-04,2021-10-02,Christina Perry,"Jones, and Moore Carter",371,Emergency
+1906,2706,Hypertension,2019-08-31,2019-09-18,Michael Johnson,PLC Hodge,170,Urgent
+1907,2707,Cancer,2019-08-03,2019-08-06,Amber Valdez,Moore-Pierce,164,Elective
+1908,2708,Diabetes,2022-09-06,2022-10-03,Richard Davis,PLC Santana,152,Elective
+1909,2709,Diabetes,2020-11-06,2020-11-07,Jeremiah Bender,LLC Smith,432,Emergency
+1910,2710,Diabetes,2020-10-01,2020-10-12,David Navarro,Gomez and Sons,488,Urgent
+1911,2711,Hypertension,2020-08-18,2020-09-01,James Payne,Martinez-Farley,198,Emergency
+1912,2712,Obesity,2023-08-24,2023-09-12,Mark Lee,Macdonald Group,166,Urgent
+1913,2713,Diabetes,2021-08-23,2021-09-15,Ashley Thomas,and Ochoa Sons,269,Emergency
+1914,2714,Cancer,2019-11-13,2019-12-13,Kimberly Decker,Johnson-Lopez,469,Urgent
+1915,2715,Arthritis,2022-12-04,2023-01-01,Brian Elliott,Howard-Pitts,445,Elective
+1916,2716,Cancer,2019-09-26,2019-10-17,George Hartman,and Sons Trujillo,491,Urgent
+1917,2717,Asthma,2023-06-09,2023-06-20,Jonathan Austin,"and Delgado Allen, Wilson",309,Urgent
+1918,2718,Asthma,2020-08-23,2020-09-11,Angel Smith,Moody-Lee,370,Emergency
+1919,2719,Hypertension,2020-07-31,2020-08-08,Ashley English,"Gonzalez Burch, and Diaz",329,Emergency
+1920,2720,Obesity,2021-07-25,2021-08-03,Stephanie Diaz,"Valencia Molina, Lopez and",443,Urgent
+1921,2721,Cancer,2024-01-18,2024-02-01,Mary Mathis,Cruz-Jimenez,168,Emergency
+1922,2722,Diabetes,2021-11-09,2021-11-27,Yolanda Harris,Banks-Martin,278,Elective
+1923,2723,Diabetes,2022-07-05,2022-07-31,Dylan Hernandez,"Eaton and Ryan, Allen",326,Elective
+1924,2724,Obesity,2022-10-19,2022-11-08,Matthew Johnson,and Sons Powell,225,Emergency
+1925,2725,Asthma,2021-05-09,2021-06-03,Arthur Barker,"Lopez Carter and Campos,",455,Emergency
+1926,2726,Hypertension,2022-04-16,2022-05-12,Laura Russo,James-Mcintyre,274,Elective
+1927,2727,Hypertension,2023-05-24,2023-05-31,Adam May,LLC Cole,253,Urgent
+1928,2728,Obesity,2020-12-08,2021-01-01,Jeff Perez,Allen-Ortiz,457,Elective
+1929,2729,Hypertension,2021-03-20,2021-03-21,Alejandra Clark,Friedman LLC,462,Elective
+1930,2730,Asthma,2019-06-10,2019-06-23,Dawn Harding,Rogers-Smith,426,Elective
+1931,2731,Arthritis,2022-11-08,2022-11-11,Robert Day,"and Smith Wang, Pham",399,Emergency
+1932,2732,Hypertension,2021-10-20,2021-10-30,Alexander Stewart,Terrell-Powell,232,Elective
+1933,2733,Diabetes,2023-07-16,2023-08-09,Christopher Bentley,LLC Brown,252,Elective
+1934,2734,Obesity,2021-02-21,2021-03-18,Juan Barnett,Williams-Maldonado,122,Emergency
+1935,2735,Diabetes,2022-10-19,2022-11-13,Ryan Johnson,Saunders-Thomas,444,Urgent
+1936,2736,Hypertension,2022-01-23,2022-01-25,Christopher Fitzpatrick,Williams Group,127,Urgent
+1937,2737,Obesity,2022-11-02,2022-11-24,Sarah Hill,Bradley PLC,154,Elective
+1938,2738,Obesity,2019-07-13,2019-07-19,John Martin,"Tucker, and Ramirez Patterson",200,Elective
+1939,2739,Cancer,2020-08-07,2020-08-29,Michaela West,Lee-Livingston,228,Urgent
+1940,2740,Cancer,2019-06-24,2019-07-21,Jacqueline Phelps,"Rodriguez, Taylor Conway and",497,Emergency
+1941,2741,Cancer,2023-07-24,2023-08-16,Matthew Nguyen,"Hudson Harrison, Cooper and",109,Emergency
+1942,2742,Diabetes,2024-03-31,2024-04-05,Melissa Reyes,PLC Adams,307,Emergency
+1943,2743,Asthma,2024-03-17,2024-03-23,Marcus Turner,"Gill, and Casey Martinez",379,Emergency
+1944,2744,Obesity,2024-04-01,2024-04-23,Robert Gill,Blevins-Douglas,283,Elective
+1945,2745,Arthritis,2022-11-06,2022-12-01,Patrick Parrish,"and Campbell, Wiley Cook",426,Elective
+1946,2746,Hypertension,2024-01-29,2024-02-26,Maureen Salazar,Tucker-Brown,413,Elective
+1947,2747,Hypertension,2019-10-27,2019-11-23,Jeffrey Taylor,"Hicks Kidd and Allen,",156,Emergency
+1948,2748,Cancer,2022-07-04,2022-07-05,Sherry Torres,Williams-Howell,441,Elective
+1949,2749,Arthritis,2020-09-03,2020-09-24,Sara Crawford,Washington and Sons,102,Elective
+1950,2750,Obesity,2023-06-03,2023-06-15,Kimberly Tucker,Moss Group,121,Emergency
+1951,2751,Obesity,2022-09-03,2022-09-30,Diana Martinez,"Mcknight Perry Rivera, and",344,Urgent
+1952,2752,Obesity,2022-07-13,2022-07-21,Nancy Watson,Richardson-Powell,456,Urgent
+1953,2753,Hypertension,2020-06-11,2020-06-28,Mary Miller,"Reese Adams, Lara and",151,Emergency
+1954,2754,Hypertension,2019-06-03,2019-06-04,Brenda Torres MD,Inc Huynh,372,Elective
+1955,2755,Arthritis,2019-09-09,2019-10-09,Daniel Pennington,Lopez Group,318,Elective
+1956,2756,Hypertension,2022-07-27,2022-08-21,James Osborn,Group Turner,165,Urgent
+1957,2757,Obesity,2021-05-14,2021-06-02,Lauren Brown,Graham Group,308,Emergency
+1958,2758,Obesity,2022-11-15,2022-11-17,Stacey Armstrong,Calhoun LLC,499,Emergency
+1959,2759,Cancer,2020-02-27,2020-03-28,Benjamin Thomas,Ward-Jordan,307,Elective
+1960,2760,Obesity,2022-03-10,2022-04-04,John Day,Roberts-Sexton,410,Elective
+1961,2761,Cancer,2020-04-14,2020-05-13,Steven Ortiz,Group Powell,320,Urgent
+1962,2762,Obesity,2019-06-11,2019-07-01,Dawn Rodriguez,Rogers LLC,155,Urgent
+1963,2763,Cancer,2024-01-14,2024-02-08,Lauren Lowe,"Davis Maddox Harris, and",212,Urgent
+1964,2764,Asthma,2022-08-09,2022-08-27,Scott Meyer,Wright-Walker,244,Emergency
+1965,2765,Hypertension,2021-09-19,2021-09-29,Evan George,"Thomas and Lambert, Young",347,Emergency
+1966,2766,Arthritis,2023-05-27,2023-06-21,James Bray,Smith-Ewing,491,Elective
+1967,2767,Cancer,2020-08-08,2020-09-04,Eric Bowen,LLC Hayes,466,Emergency
+1968,2768,Cancer,2022-03-08,2022-04-02,Christine Hines,Gonzalez Ltd,386,Emergency
+1969,2769,Asthma,2021-06-26,2021-07-15,Michael Miller,Travis-Watkins,369,Emergency
+1970,2770,Hypertension,2023-01-28,2023-02-22,Adrian Jacobs PhD,"and Pittman Thomas, Stein",171,Emergency
+1971,2771,Arthritis,2024-03-21,2024-04-09,Allison Roberson,"Lopez, Rodriguez Hodges and",329,Emergency
+1972,2772,Cancer,2021-09-04,2021-09-22,Susan Reid,Bentley Ltd,180,Emergency
+1973,2773,Obesity,2022-03-28,2022-04-08,Patrick Morales,"Pratt and Keller, Davis",104,Urgent
+1974,2774,Asthma,2023-10-10,2023-11-02,Michael Burns,Buck PLC,436,Elective
+1975,2775,Asthma,2019-08-31,2019-09-10,Mark Lawson,"Williams Evans Myers, and",173,Elective
+1976,2776,Diabetes,2024-03-14,2024-04-03,Cynthia Martin,Riddle LLC,377,Emergency
+1977,2777,Obesity,2020-04-17,2020-05-10,Lynn Miller,Medina-Hubbard,163,Emergency
+1978,2778,Obesity,2023-12-18,2023-12-22,Julie Jones,Jenkins PLC,426,Emergency
+1979,2779,Diabetes,2020-09-05,2020-09-17,Amanda Fowler,"and Yates Serrano, Henderson",216,Elective
+1980,2780,Diabetes,2023-10-10,2023-10-22,Russell Serrano,Murillo-Warner,480,Emergency
+1981,2781,Hypertension,2021-11-03,2021-11-25,Thomas White,"and Fitzgerald, Sharp Cooke",160,Emergency
+1982,2782,Arthritis,2022-01-22,2022-01-29,Dr. Matthew Hamilton MD,Smith-Carter,223,Emergency
+1983,2783,Obesity,2023-02-24,2023-03-20,Daniel Flowers,Hernandez-Patton,378,Elective
+1984,2784,Cancer,2022-10-13,2022-11-08,John Gaines,Evans-Torres,389,Urgent
+1985,2785,Asthma,2019-12-28,2020-01-01,Jennifer Gray,"and Neal Barrett, Bailey",337,Urgent
+1986,2786,Diabetes,2020-09-17,2020-09-21,Erik Woods,Hernandez-Valdez,116,Elective
+1987,2787,Obesity,2023-05-08,2023-05-18,Carol Moore,Smith-Nguyen,123,Emergency
+1988,2788,Arthritis,2022-11-03,2022-11-13,Hailey Jackson,Wilson-Torres,300,Elective
+1989,2789,Hypertension,2021-09-02,2021-10-02,Joseph Miranda,"Burton and Curry, Parker",333,Emergency
+1990,2790,Cancer,2021-02-13,2021-03-02,Jason Wallace,"Patterson Mann, Williamson and",463,Urgent
+1991,2791,Diabetes,2022-03-08,2022-04-04,James Thomas,"Velasquez, Bullock and Maldonado",380,Elective
+1992,2792,Diabetes,2020-07-22,2020-08-10,Amanda Allen,Spence Sons and,247,Emergency
+1993,2793,Cancer,2022-12-18,2023-01-14,Frank Stephens,Sparks-Smith,357,Emergency
+1994,2794,Diabetes,2022-08-06,2022-08-27,David Walker,"Brown, and Stone Perez",201,Emergency
+1995,2795,Asthma,2019-07-10,2019-07-30,Karen Rodriguez MD,Inc Banks,453,Emergency
+1996,2796,Diabetes,2019-11-15,2019-12-02,Christine Singleton,PLC Reese,418,Emergency
+1997,2797,Hypertension,2023-01-26,2023-02-08,Sarah Lawrence,"Porter, Woods Miller and",378,Urgent
+1998,2798,Asthma,2021-03-08,2021-03-20,Allison Ruiz,Wagner-Sanchez,109,Urgent
+1999,2799,Obesity,2021-01-23,2021-02-19,Phillip Green,"Wilson and Hood, Robinson",156,Emergency
+2000,2800,Hypertension,2022-04-28,2022-05-21,Richard Hernandez,"Smith Holland, and Hogan",361,Elective
+2001,2801,Diabetes,2021-11-12,2021-11-18,Ryan Lewis,Simpson-Jennings,310,Emergency
+2002,2802,Diabetes,2021-01-13,2021-01-26,Kyle Johnson,Owens-Cole,380,Urgent
+2003,2803,Diabetes,2020-08-24,2020-08-28,Carly Johnston,"and Weaver, Lee Baxter",238,Elective
+2004,2804,Hypertension,2021-02-04,2021-02-17,Kevin Harris,Walker Ltd,126,Urgent
+2005,2805,Diabetes,2024-02-12,2024-02-17,John Moody,"Edwards, Daniels Garcia and",104,Elective
+2006,2806,Hypertension,2021-08-23,2021-09-01,Peggy Underwood,Hernandez-Wood,370,Emergency
+2007,2807,Asthma,2023-12-26,2023-12-29,Angela Taylor,Mccormick-Morales,477,Urgent
+2008,2808,Cancer,2019-06-18,2019-06-23,Elizabeth Fields,Inc Santos,335,Emergency
+2009,2809,Cancer,2020-06-22,2020-07-12,Michael Stone,Group Greer,420,Elective
+2010,2810,Diabetes,2020-04-03,2020-04-26,Daniel Ball,Gonzales-Snyder,313,Emergency
+2011,2811,Diabetes,2022-07-31,2022-08-02,Vanessa Whitaker,Beard-Michael,322,Urgent
+2012,2812,Obesity,2021-10-01,2021-10-29,Emily Roberson,"Leon Mcfarland Wise, and",255,Emergency
+2013,2813,Obesity,2020-09-13,2020-10-06,Angel Hawkins,and Sons Bryan,205,Elective
+2014,2814,Obesity,2023-11-11,2023-12-09,Megan Wright,"Coleman, and Berry Davis",245,Emergency
+2015,2815,Cancer,2021-05-20,2021-05-23,Kimberly Hawkins,Reed-Gibson,184,Elective
+2016,2816,Arthritis,2021-08-21,2021-09-04,Jamie Ortega,Rios Group,481,Emergency
+2017,2817,Asthma,2021-04-14,2021-04-18,Diane Hood,Inc Duran,372,Elective
+2018,2818,Arthritis,2024-04-03,2024-04-06,Denise Hernandez,"and Patel Owens Dominguez,",487,Urgent
+2019,2819,Asthma,2023-07-29,2023-08-19,Wendy Castillo,PLC Lewis,241,Urgent
+2020,2820,Diabetes,2020-10-14,2020-10-30,Kathryn Guerra,"Berry and Clark Shaw,",145,Elective
+2021,2821,Cancer,2023-06-12,2023-06-19,Melissa Weeks,"Allen Parker and Estes,",198,Elective
+2022,2822,Hypertension,2021-08-31,2021-09-11,Scott Reed,"Hogan Malone, and Gray",355,Emergency
+2023,2823,Obesity,2019-11-13,2019-12-09,Alejandro Cole,Ltd Martin,157,Elective
+2024,2824,Cancer,2022-05-10,2022-06-04,John White,"Contreras Myers and Young,",407,Emergency
+2025,2825,Diabetes,2022-07-30,2022-08-04,Noah Moore,Inc Valenzuela,298,Elective
+2026,2826,Asthma,2019-07-28,2019-08-02,Frank Quinn DVM,Knox-Esparza,104,Urgent
+2027,2827,Arthritis,2022-05-10,2022-05-12,Thomas Jones,"Rodriguez and Sanders, Luna",109,Emergency
+2028,2828,Cancer,2023-02-04,2023-02-28,John Long,"Miller Bailey, and Anderson",317,Elective
+2029,2829,Cancer,2020-10-14,2020-11-06,Stephanie Farmer,Hancock-Galloway,457,Elective
+2030,2830,Diabetes,2024-03-22,2024-04-14,Tammy Cisneros,Vasquez-Carr,442,Emergency
+2031,2831,Arthritis,2021-12-20,2021-12-22,Benjamin Taylor,Gomez-Spencer,384,Elective
+2032,2832,Arthritis,2020-03-21,2020-04-20,Nichole Rodriguez,Sweeney LLC,151,Urgent
+2033,2833,Asthma,2023-02-24,2023-03-03,Vincent Young,and Patton Sons,388,Elective
+2034,2834,Diabetes,2022-10-13,2022-10-25,Roger Serrano,Lewis-Henry,200,Emergency
+2035,2835,Arthritis,2022-07-28,2022-08-13,Jared Prince,"Rowe, Stone and Patterson",140,Urgent
+2036,2836,Cancer,2020-04-05,2020-04-07,Emily Joseph,Bell-Morgan,130,Elective
+2037,2837,Hypertension,2021-12-06,2021-12-30,Toni Parker,Alvarado-Martin,221,Emergency
+2038,2838,Diabetes,2024-01-22,2024-01-25,Jenna Larson,Thomas-Adams,379,Emergency
+2039,2839,Cancer,2019-06-05,2019-07-05,Joseph Dixon,Cortez-Cannon,363,Emergency
+2040,2840,Diabetes,2019-06-25,2019-07-22,Adam Richard,Burch-Hernandez,112,Elective
+2041,2841,Obesity,2023-10-31,2023-11-05,Julie Taylor,Cochran-Hart,188,Emergency
+2042,2842,Hypertension,2024-04-08,2024-05-07,Derrick Martinez,Wood Ltd,203,Elective
+2043,2843,Hypertension,2023-04-28,2023-05-12,Maurice Dunn,White Group,267,Urgent
+2044,2844,Hypertension,2022-04-24,2022-05-04,Jesus Mitchell,Jackson-Brennan,453,Elective
+2045,2845,Obesity,2021-11-02,2021-11-04,Gerald Chase,Smith Sons and,142,Emergency
+2046,2846,Cancer,2019-05-11,2019-05-12,Dr. Joseph Mitchell,"and Walsh, Floyd Owens",313,Urgent
+2047,2847,Hypertension,2021-11-30,2021-12-01,Denise Chase,Howard-Bates,302,Urgent
+2048,2848,Hypertension,2023-10-21,2023-10-24,Edward Burgess,"and Perez, Graham Herrera",481,Urgent
+2049,2849,Arthritis,2021-12-12,2021-12-28,Pamela Clayton,Medina-Palmer,375,Elective
+2050,2850,Diabetes,2020-11-11,2020-11-29,Heather Miller,and Nelson Sons,212,Urgent
+2051,2851,Diabetes,2023-10-29,2023-11-12,Sharon Perez,"Patterson Jones and Hernandez,",200,Urgent
+2052,2852,Diabetes,2024-02-07,2024-02-16,Gail Roman,Jackson Inc,128,Urgent
+2053,2853,Diabetes,2022-06-15,2022-07-06,Mary King,"Woodard, and Martin Baker",282,Urgent
+2054,2854,Diabetes,2021-10-16,2021-11-08,Jennifer Jones,"Ramsey and Malone Sanford,",424,Elective
+2055,2855,Hypertension,2020-10-08,2020-11-07,Christian Dawson,"and Perry Leach, Alexander",104,Urgent
+2056,2856,Cancer,2022-08-10,2022-08-30,Sarah Lopez,Sons and Bowman,137,Elective
+2057,2857,Hypertension,2019-11-15,2019-12-10,Angela Ramirez,"and Garza Martin Holloway,",332,Emergency
+2058,2858,Arthritis,2020-06-01,2020-06-05,James Barnes,"Holland Brown, and York",266,Emergency
+2059,2859,Asthma,2024-01-08,2024-01-09,Melvin Montgomery,Ltd Weber,488,Urgent
+2060,2860,Arthritis,2023-12-25,2024-01-11,Caroline Castillo,"Tran Wright and Vasquez,",227,Elective
+2061,2861,Asthma,2022-11-01,2022-12-01,Cheryl Lane,Atkinson Ltd,119,Elective
+2062,2862,Asthma,2022-07-02,2022-07-11,Brittany Harding,and Brown Sons,296,Emergency
+2063,2863,Obesity,2021-12-08,2021-12-14,Daniel Contreras,Simpson Inc,473,Emergency
+2064,2864,Hypertension,2022-01-22,2022-02-16,Jacob Garcia,Edwards PLC,282,Urgent
+2065,2865,Hypertension,2020-03-13,2020-04-01,Dana Page,"Perez and Ho, Riley",486,Emergency
+2066,2866,Obesity,2019-08-03,2019-08-15,Tara Ruiz,Ltd Curry,322,Urgent
+2067,2867,Obesity,2019-09-13,2019-10-13,Mitchell Franklin,Group Young,224,Emergency
+2068,2868,Diabetes,2020-12-23,2021-01-03,Alexander Moore,"Edwards, Fry and Lopez",219,Emergency
+2069,2869,Arthritis,2019-07-06,2019-07-24,Bailey Foster,Ferguson-Cole,500,Urgent
+2070,2870,Diabetes,2021-01-14,2021-01-30,Anthony Allen,"Santos and Blake Wood,",285,Emergency
+2071,2871,Asthma,2020-08-02,2020-08-17,Amy Roberts,Inc Robinson,149,Urgent
+2072,2872,Obesity,2023-10-01,2023-10-13,Susan Brown,Matthews-Mcbride,385,Urgent
+2073,2873,Cancer,2022-08-11,2022-09-09,Alexandra Pena,Wright Sons and,280,Urgent
+2074,2874,Asthma,2020-05-12,2020-05-24,Andrew Alvarez,Owens-Douglas,217,Urgent
+2075,2875,Cancer,2020-06-19,2020-07-12,Eric Shields,Sons Miller and,344,Urgent
+2076,2876,Asthma,2019-09-11,2019-09-18,Melanie Watson,Frost Inc,483,Emergency
+2077,2877,Asthma,2022-01-15,2022-02-03,Russell Cox,"and Baird, Simmons Peters",387,Emergency
+2078,2878,Diabetes,2022-03-29,2022-04-10,Brenda Chavez,Higgins Inc,358,Urgent
+2079,2879,Diabetes,2019-11-04,2019-11-26,Ryan Hamilton,"Gates Underwood, Coleman and",316,Emergency
+2080,2880,Asthma,2022-10-28,2022-11-03,Justin Harris,"Hobbs Schneider, and Walter",209,Emergency
+2081,2881,Obesity,2023-05-17,2023-06-08,Michelle Mcdonald,Miller-Wilson,299,Emergency
+2082,2882,Asthma,2021-01-14,2021-02-09,Pamela Williams,Brown LLC,487,Elective
+2083,2883,Arthritis,2022-12-30,2023-01-15,Angela Sweeney,Benitez-Nguyen,310,Emergency
+2084,2884,Hypertension,2021-10-13,2021-10-17,Cheryl Hamilton,Terry Ltd,310,Urgent
+2085,2885,Hypertension,2021-01-30,2021-01-31,Wendy Montgomery,"Foley Nelson, and Thompson",206,Emergency
+2086,2886,Hypertension,2021-06-21,2021-07-19,Maurice Ramos,Long-Golden,379,Emergency
+2087,2887,Arthritis,2019-11-21,2019-12-18,Kenneth Robbins,Inc Edwards,227,Emergency
+2088,2888,Cancer,2022-05-11,2022-06-03,Curtis Evans,Johnson-Stewart,157,Elective
+2089,2889,Diabetes,2023-01-05,2023-01-12,Aaron Pace,Clark-Rivers,495,Urgent
+2090,2890,Cancer,2019-06-05,2019-06-18,Jonathan White,Mccoy-Luna,325,Emergency
+2091,2891,Hypertension,2020-07-13,2020-08-10,Joe Jacobs DVM,"and Mahoney Johnson Vasquez,",347,Urgent
+2092,2892,Cancer,2021-09-15,2021-09-22,Laura Sweeney,Smith Inc,139,Emergency
+2093,2893,Cancer,2020-10-18,2020-11-12,Anita Johnson,"and Swanson Proctor Daniels,",302,Emergency
+2094,2894,Obesity,2020-11-04,2020-11-17,Collin Gaines,Inc Jones,236,Urgent
+2095,2895,Cancer,2022-10-12,2022-11-07,Amy Pearson,Austin-Galvan,352,Emergency
+2096,2896,Obesity,2023-06-13,2023-07-06,Mary Moore,"and Meadows, Thomas Vaughn",347,Emergency
+2097,2897,Obesity,2022-04-10,2022-05-03,Audrey Luna,"Brown, and Perez Osborne",436,Emergency
+2098,2898,Arthritis,2020-09-16,2020-10-08,Justin Perry,Larson-Townsend,472,Elective
+2099,2899,Cancer,2020-06-18,2020-06-19,Katie Silva,"and Green Garza Ware,",242,Emergency
+2100,2900,Cancer,2020-08-28,2020-09-20,Paige Carpenter,May-Rodriguez,489,Elective
+2101,2901,Diabetes,2021-02-12,2021-03-14,Lisa Burns,Hahn-Rollins,186,Elective
+2102,2902,Obesity,2022-09-07,2022-09-21,Cody Galvan,Anderson-Oconnor,160,Elective
+2103,2903,Cancer,2020-08-21,2020-08-25,Scott Bell,Rodgers Inc,336,Urgent
+2104,2904,Obesity,2021-03-13,2021-04-08,Karen Lee,Terrell-Stewart,397,Elective
+2105,2905,Diabetes,2023-12-20,2024-01-09,Julia Reyes,"Thompson, and Ruiz Vance",258,Emergency
+2106,2906,Hypertension,2019-10-19,2019-11-06,Maria Parker,Clark-Leon,499,Elective
+2107,2907,Obesity,2021-07-27,2021-08-20,Yvonne Santana,Burton-Hernandez,483,Emergency
+2108,2908,Obesity,2021-05-03,2021-06-02,Ashley Johnson,Wilson Ltd,120,Urgent
+2109,2909,Hypertension,2021-09-12,2021-10-03,Timothy Gomez,and Brewer Sons,303,Emergency
+2110,2910,Obesity,2023-06-10,2023-06-20,James Bryan,Randall-Castaneda,163,Emergency
+2111,2911,Arthritis,2019-08-12,2019-08-20,Amy Mcdonald,Inc Griffin,340,Emergency
+2112,2912,Asthma,2023-07-24,2023-07-30,James Blair,"Long Riley Lewis, and",296,Emergency
+2113,2913,Diabetes,2019-11-03,2019-11-29,Destiny Hooper,"Lopez Stanley, and Perez",370,Urgent
+2114,2914,Asthma,2020-05-05,2020-05-11,Ricky Mccormick,Fry LLC,102,Emergency
+2115,2915,Diabetes,2022-02-01,2022-02-11,William Gonzalez,Henry Inc,491,Elective
+2116,2916,Obesity,2021-11-18,2021-12-13,Brandon Mejia,Williams Ltd,209,Urgent
+2117,2917,Cancer,2020-01-27,2020-02-18,Meagan Jordan,"Wilson and Kelley, Fitzgerald",240,Elective
+2118,2918,Arthritis,2019-12-05,2019-12-20,Melinda Smith,Vang Group,368,Emergency
+2119,2919,Arthritis,2023-03-20,2023-04-04,Meghan Hardin,Group Alexander,296,Urgent
+2120,2920,Obesity,2019-11-01,2019-11-27,Alyssa Rivas,Wilson-Smith,142,Elective
+2121,2921,Cancer,2023-10-26,2023-11-16,Jennifer Miller,Inc Cannon,108,Elective
+2122,2922,Arthritis,2022-09-27,2022-10-04,Steven Parrish,"Collins Cooper Thompson, and",375,Emergency
+2123,2923,Obesity,2021-10-20,2021-10-28,Kaylee Smith,"Williams, Rice Barnes and",218,Elective
+2124,2924,Asthma,2019-09-26,2019-10-23,David Hubbard,Lee-Brennan,145,Urgent
+2125,2925,Diabetes,2022-06-20,2022-06-29,Sandra Gonzales,Greene-Barnett,413,Urgent
+2126,2926,Arthritis,2023-10-21,2023-10-28,Lisa Williams,Howard-Meyer,198,Urgent
+2127,2927,Asthma,2019-05-11,2019-05-17,Patrick Robbins,Brown LLC,473,Urgent
+2128,2928,Asthma,2021-01-02,2021-01-24,Brandon Mercado,"Jones Lopez, and Ali",102,Emergency
+2129,2929,Cancer,2022-09-24,2022-09-25,Roberta Garcia,PLC Williams,354,Elective
+2130,2930,Obesity,2023-10-17,2023-10-30,Kevin Oliver,PLC Smith,142,Urgent
+2131,2931,Hypertension,2023-09-12,2023-09-27,Sydney Mcbride,Stone Ltd,387,Urgent
+2132,2932,Asthma,2021-12-22,2022-01-13,Maria Brown PhD,"Washington, Moran and Le",389,Emergency
+2133,2933,Cancer,2023-02-25,2023-03-25,Darren Walters,Fernandez-Mahoney,140,Urgent
+2134,2934,Cancer,2023-06-19,2023-07-05,Shane Gates,LLC Cooley,458,Emergency
+2135,2935,Cancer,2019-07-13,2019-08-12,Alex Thomas,Gonzalez Sons and,433,Emergency
+2136,2936,Hypertension,2022-03-01,2022-03-03,Heather Taylor,Group Beck,297,Urgent
+2137,2937,Asthma,2020-10-04,2020-10-29,Samantha Banks,Lowe-Bruce,168,Urgent
+2138,2938,Obesity,2021-02-25,2021-03-26,Patricia Wagner,Best-Ramsey,455,Urgent
+2139,2939,Obesity,2023-12-19,2023-12-25,Kathleen Lawrence,"Smith, Miller Rosario and",377,Emergency
+2140,2940,Obesity,2022-05-29,2022-06-18,Savannah Herrera,PLC Mendez,483,Urgent
+2141,2941,Diabetes,2020-07-22,2020-08-08,Erin Martinez,LLC Lee,221,Emergency
+2142,2942,Cancer,2021-10-30,2021-11-08,Seth Kennedy,Bowman-Young,175,Emergency
+2143,2943,Obesity,2020-06-05,2020-06-10,Brandon Dixon,and Sons Holmes,455,Elective
+2144,2944,Obesity,2023-10-13,2023-11-06,Elizabeth Nixon,Shaw Inc,289,Emergency
+2145,2945,Cancer,2020-06-12,2020-06-22,Jordan Bruce,Floyd LLC,122,Emergency
+2146,2946,Diabetes,2023-06-27,2023-07-04,Amber Bailey,Morris-Rowe,480,Elective
+2147,2947,Cancer,2020-08-29,2020-09-02,Sheena Weaver,LLC Wood,255,Urgent
+2148,2948,Hypertension,2021-07-14,2021-07-16,Preston Lewis,Sims-Mullins,214,Elective
+2149,2949,Arthritis,2022-09-01,2022-09-10,Brady Johnson,Barker and Sons,472,Elective
+2150,2950,Asthma,2019-08-06,2019-08-16,Kyle Lucas,Ltd Wright,337,Urgent
+2151,2951,Arthritis,2019-06-18,2019-07-16,Blake Pope,"Jimenez, Green and Wright",460,Urgent
+2152,2952,Diabetes,2022-05-01,2022-05-23,Ashley Walters,"Rice, Thompson Williams and",242,Urgent
+2153,2953,Arthritis,2019-11-21,2019-11-30,Brian Taylor,Barnes-Norris,500,Urgent
+2154,2954,Diabetes,2022-04-12,2022-05-10,Christopher Green,Lee-Edwards,160,Urgent
+2155,2955,Cancer,2024-02-20,2024-03-18,Tonya Cobb,Medina-Campos,445,Urgent
+2156,2956,Arthritis,2023-12-07,2023-12-31,Scott Smith,Smith Group,286,Elective
+2157,2957,Asthma,2023-11-13,2023-11-23,Heather Church,Davis-Freeman,431,Urgent
+2158,2958,Cancer,2021-12-24,2022-01-17,Jacqueline Bowman,Price-Keller,117,Urgent
+2159,2959,Obesity,2023-06-04,2023-07-01,Mrs. Victoria Sanchez MD,LLC Wilson,389,Emergency
+2160,2960,Hypertension,2019-05-14,2019-05-21,Linda Peterson,Fox-Campos,357,Elective
+2161,2961,Diabetes,2021-07-18,2021-07-21,Julie Nelson,Jones-George,138,Urgent
+2162,2962,Diabetes,2021-12-21,2022-01-07,Christopher Page,Hall Group,428,Urgent
+2163,2963,Obesity,2022-07-28,2022-08-07,Kevin Paul,"and Merritt Turner, Sanders",256,Urgent
+2164,2964,Diabetes,2023-11-20,2023-11-21,Madeline Lewis,Bennett Group,328,Elective
+2165,2965,Arthritis,2023-12-18,2024-01-10,Cassandra Cain,Johnson LLC,155,Elective
+2166,2966,Arthritis,2020-03-31,2020-04-15,David Simmons,"Hebert and Morgan, Wilson",484,Elective
+2167,2967,Arthritis,2021-01-06,2021-01-18,Dennis Gutierrez,"Wright Miller Gonzalez, and",331,Emergency
+2168,2968,Hypertension,2023-08-21,2023-08-24,Jack Reilly,"and Mayo Chen, Murray",296,Urgent
+2169,2969,Arthritis,2023-02-02,2023-02-08,Curtis Li,Bailey-Buckley,381,Emergency
+2170,2970,Obesity,2023-10-10,2023-10-30,Joseph Young,Peters-Bentley,107,Elective
+2171,2971,Diabetes,2022-03-31,2022-04-16,Danielle Robinson,"Martinez, Sullivan Bowers and",343,Elective
+2172,2972,Cancer,2019-12-20,2019-12-27,Melvin Harmon,Wright-Schmidt,245,Emergency
+2173,2973,Arthritis,2024-02-22,2024-03-06,Tracy Bowman,Sons and Patton,342,Elective
+2174,2974,Arthritis,2024-04-15,2024-05-09,Leah Guerra,Jennings Group,194,Elective
+2175,2975,Cancer,2020-11-23,2020-12-07,Adam Perez,"Sandoval Cook and Gutierrez,",303,Emergency
+2176,2976,Obesity,2019-08-08,2019-08-12,Justin Cameron,Mason-Moore,483,Emergency
+2177,2977,Cancer,2023-08-22,2023-08-27,Eric Simpson,"Parker, and Parker Macdonald",319,Urgent
+2178,2978,Arthritis,2022-05-17,2022-05-25,Joseph Price,Inc Jensen,203,Elective
+2179,2979,Asthma,2023-03-09,2023-03-28,Debra Johnson,Ltd Potts,137,Elective
+2180,2980,Cancer,2021-05-03,2021-05-17,Catherine Joseph,Smith-Miller,220,Elective
+2181,2981,Cancer,2022-09-25,2022-10-25,Amanda Miller,"and Allen Anderson, Rivera",467,Urgent
+2182,2982,Hypertension,2023-09-12,2023-09-15,Dr. Rachel Hudson,"Logan Smith Vaughn, and",332,Emergency
+2183,2983,Hypertension,2019-07-28,2019-08-04,Gina Curry,PLC Harrison,255,Urgent
+2184,2984,Arthritis,2020-07-25,2020-08-12,Christopher Scott,"Harris Jackson Pearson, and",299,Urgent
+2185,2985,Obesity,2024-02-24,2024-02-29,Pamela Harris,Bell-Hernandez,257,Urgent
+2186,2986,Arthritis,2023-01-25,2023-01-26,Krystal Bowman,Chavez-Chapman,462,Emergency
+2187,2987,Hypertension,2021-09-30,2021-10-07,Michelle Simmons,Stephens Group,151,Urgent
+2188,2988,Obesity,2022-02-07,2022-02-19,Jeffrey Haley,Bush-Rodgers,363,Urgent
+2189,2989,Diabetes,2020-06-25,2020-07-10,Joshua Jones,"Wade Savage, Harrington and",132,Emergency
+2190,2990,Cancer,2021-01-11,2021-02-03,Daryl Oconnor,"Butler Mathis and Mooney,",231,Emergency
+2191,2991,Obesity,2024-03-16,2024-03-18,Tyler Pearson,Burns-Smith,459,Emergency
+2192,2992,Cancer,2021-09-19,2021-10-18,Katrina Martin,"Cook and Craig, Herrera",190,Urgent
+2193,2993,Arthritis,2020-12-11,2020-12-12,Sharon Morris,Serrano Group,189,Urgent
+2194,2994,Cancer,2023-02-11,2023-03-02,Erika Gordon,"and Gentry Rich, King",180,Urgent
+2195,2995,Hypertension,2024-04-06,2024-04-23,Mike Riley,Davila-Harding,435,Elective
+2196,2996,Arthritis,2022-04-18,2022-04-22,David Sims,"Ortega, Taylor Berry and",192,Urgent
+2197,2997,Diabetes,2024-04-30,2024-05-16,Joseph Smith,"Cabrera Barnes, Harper and",156,Elective
+2198,2998,Arthritis,2023-03-01,2023-03-05,Sandra Key,Williams Inc,319,Urgent
+2199,2999,Hypertension,2022-06-20,2022-06-29,Jessica Perez,Chen-Garrett,248,Urgent
+2200,3000,Obesity,2020-10-30,2020-11-29,Maria Jones,Johnson PLC,407,Emergency
